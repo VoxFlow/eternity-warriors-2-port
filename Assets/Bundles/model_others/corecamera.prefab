@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1625686019651934
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 4783230756122194}
+  - 111: {fileID: 111123097062627552}
+  m_Layer: 0
+  m_Name: corecamera
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4783230756122194
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1625686019651934}
+  m_LocalRotation: {x: 6.657903E-08, y: 5.960464E-08, z: -3.9684192E-15, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+--- !u!111 &111123097062627552
+Animation:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1625686019651934}
+  m_Enabled: 1
+  m_Animation: {fileID: 7400000, guid: d6ee42af19318d24e922047dbd6d3adf, type: 2}
+  m_Animations:
+  - {fileID: 7400000, guid: d6ee42af19318d24e922047dbd6d3adf, type: 2}
+  - {fileID: 7400000, guid: d286cb2da968378448c623947b5f4d25, type: 2}
+  - {fileID: 7400000, guid: 9d373345a3e70114eaf01c7a185dcbf8, type: 2}
+  - {fileID: 7400000, guid: 407e3c23320ca804992fa0d02bfcc3ba, type: 2}
+  - {fileID: 7400000, guid: b31cb175e7146034e8bbbe62896b9246, type: 2}
+  m_WrapMode: 0
+  m_PlayAutomatically: 1
+  m_AnimatePhysics: 0
+  m_CullingType: 0
+  m_UserAABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1625686019651934}
+  m_IsPrefabParent: 1
+  m_IsExploded: 0

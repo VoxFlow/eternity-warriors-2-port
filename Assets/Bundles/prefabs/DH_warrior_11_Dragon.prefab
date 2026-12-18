@@ -1,0 +1,154 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1327994810158408
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 4211246166645943}
+  - 114: {fileID: 114978670683425518}
+  - 114: {fileID: 114438946164117624}
+  m_Layer: 0
+  m_Name: DH_warrior_11_Dragon
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1430459331122360
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 4304758054641471}
+  - 33: {fileID: 33737536019986772}
+  - 23: {fileID: 23796780825837448}
+  - 111: {fileID: 111087936329982612}
+  m_Layer: 0
+  m_Name: DH_warrior_11_Dragon
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4211246166645943
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1327994810158408}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 4304758054641471}
+  m_Father: {fileID: 0}
+--- !u!114 &114978670683425518
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1327994810158408}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50d127013ce926f0a93988cd51175732, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  _equipType: 0
+  _modelList:
+  - _name: node_head
+    _model: {fileID: 1430459331122360}
+  _equipData: {fileID: 0}
+--- !u!114 &114438946164117624
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1327994810158408}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67af60ce3c4388cf03cba18d79227009, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  Mass: 0
+  _bodyMaterial: {fileID: 0}
+  _bodyRender: {fileID: 0}
+  _bodyMaterials:
+  - {fileID: 2100000, guid: 01b4a35b95e936e40bd3911407d4a7a6, type: 2}
+  _bodyRenders:
+  - {fileID: 23796780825837448}
+  thisTransform: {fileID: 0}
+  thisObject: {fileID: 0}
+  _baseDamageType: 0
+  _baseDefenceType: 0
+  _baseValue: 0
+  _attributeList: {fileID: 11400000, guid: a1c8c1d941e0e944a92a626c014e52b4, type: 2}
+--- !u!4 &4304758054641471
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1430459331122360}
+  m_LocalRotation: {x: -0.62729394, y: 0, z: 0, w: 0.7787826}
+  m_LocalPosition: {x: -3.1245492E-07, y: 1.9463997, z: 0.040417947}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 4211246166645943}
+--- !u!33 &33737536019986772
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1430459331122360}
+  m_Mesh: {fileID: 4300000, guid: ad7862b5b70e1574291454b17f911aa6, type: 2}
+--- !u!23 &23796780825837448
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1430459331122360}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_LightmapIndex: 255
+  m_LightmapTilingOffset: {x: 1, y: 1, z: 0, w: 0}
+  m_Materials:
+  - {fileID: 2100000, guid: 01b4a35b95e936e40bd3911407d4a7a6, type: 2}
+  m_SubsetIndices:
+  m_StaticBatchRoot: {fileID: 0}
+  m_UseLightProbes: 0
+  m_LightProbeAnchor: {fileID: 0}
+  m_ScaleInLightmap: 1
+--- !u!111 &111087936329982612
+Animation:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1430459331122360}
+  m_Enabled: 1
+  m_Animation: {fileID: 0}
+  m_Animations: []
+  m_WrapMode: 0
+  m_PlayAutomatically: 1
+  m_AnimatePhysics: 0
+  m_CullingType: 0
+  m_UserAABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1327994810158408}
+  m_IsPrefabParent: 1
+  m_IsExploded: 0

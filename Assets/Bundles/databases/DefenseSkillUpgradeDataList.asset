@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 216a45065e1d7644bebbe21cd8a5e160, type: 3}
+  m_Name: DefenseSkillUpgradeDataList
+  m_EditorClassIdentifier:
+  _defenseDamage:
+  - _skill_attr_lv: 0
+    _damageScale: 0.5
+    _damageScalePVP: 0.5
+  - _skill_attr_lv: 1
+    _damageScale: 0.8
+    _damageScalePVP: 0.8
+  - _skill_attr_lv: 2
+    _damageScale: 1
+    _damageScalePVP: 1
+  - _skill_attr_lv: 3
+    _damageScale: 1.2
+    _damageScalePVP: 1.2
+  - _skill_attr_lv: 4
+    _damageScale: 2.5
+    _damageScalePVP: 1.5
+  _defenseRage:
+  - _skill_attr_lv: 0
+    _rage: 15
+    _rage_recover: 1
+    _rage_prepare_cost_pvp: 5
+  - _skill_attr_lv: 1
+    _rage: 12
+    _rage_recover: 1
+    _rage_prepare_cost_pvp: 4
+  - _skill_attr_lv: 2
+    _rage: 12
+    _rage_recover: 2
+    _rage_prepare_cost_pvp: 4
+  - _skill_attr_lv: 3
+    _rage: 8
+    _rage_recover: 2
+    _rage_prepare_cost_pvp: 3
+  - _skill_attr_lv: 4
+    _rage: 8
+    _rage_recover: 3
+    _rage_prepare_cost_pvp: 3
+  _defenseSpecial:
+  - _skill_attr_lv: 0
+    _clipParryClose: 5
+    _clipParryProjectile: 5
+    _bt_idx_close: 0
+    _bt_idx_far: 1
+    _bullet_damage: 1
+    _bullet_damage_pvp: 0.2
+  - _skill_attr_lv: 1
+    _clipParryClose: 6
+    _clipParryProjectile: 5
+    _bt_idx_close: 0
+    _bt_idx_far: 1
+    _bullet_damage: 1
+    _bullet_damage_pvp: 0.2
+  - _skill_attr_lv: 2
+    _clipParryClose: 6
+    _clipParryProjectile: 6
+    _bt_idx_close: 0
+    _bt_idx_far: 1
+    _bullet_damage: 1
+    _bullet_damage_pvp: 0.3
+  - _skill_attr_lv: 3
+    _clipParryClose: 6
+    _clipParryProjectile: 6
+    _bt_idx_close: 0
+    _bt_idx_far: 1
+    _bullet_damage: 1.5
+    _bullet_damage_pvp: 0.4
+  - _skill_attr_lv: 4
+    _clipParryClose: 8
+    _clipParryProjectile: 9
+    _bt_idx_close: 0
+    _bt_idx_far: 1
+    _bullet_damage: 1.5
+    _bullet_damage_pvp: 0.5

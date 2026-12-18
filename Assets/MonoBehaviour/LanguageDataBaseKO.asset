@@ -1,0 +1,2432 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5f79921028f2e949b841be399aa49eb, type: 3}
+  m_Name: LanguageDataBaseKO
+  m_EditorClassIdentifier:
+  stringTable:
+  - key: IDS_LOOT
+    text: '{0}{1}{2} 발견'
+  - key: IDS_LEVELUP
+    text: '{0} 레벨 달성! 체력 증가!'
+  - key: IDS_ACHIEVEMENT
+    text: .
+  - key: IDS_CHEST
+    text: .
+  - key: IDS_REVIVE
+    text: '부활하지 않을 경우의 손실:'
+  - key: IDS_INFO_MC_DEAD
+    text: 플레이어 사망!
+  - key: IDS_INFO_LOSE_WARNING
+    text: '부활하지 않을 경우 드는 비용:'
+  - key: IDS_BUTTON_GIVE_UP
+    text: 포기
+  - key: IDS_BUTTON_REVIVE
+    text: 부활
+  - key: IDS_POPUP_EXIT
+    text: 포기하시겠습니까? 수집한 노획물을 모두 잃게 됩니다.
+  - key: IDS_POPUP_BU_HC
+    text: 보석이 부족합니다.추가 구매하시겠습니까?
+  - key: IDS_POPUP_BU_SC
+    text: 코인이 부족합니다.추가 구매하시겠습니까?
+  - key: IDS_BUTTON_YES
+    text: 예
+  - key: IDS_BUTTON_NO
+    text: 아니오
+  - key: IDS_BUTTON_OK
+    text: 확인
+  - key: IDS_BUTTON_UPGRADE
+    text: 업그레이드
+  - key: IDS_BUTTON_EQUIP
+    text: 장비
+  - key: IDS_BUTTON_SALVAGE
+    text: .
+  - key: IDS_BUTTON_SELL
+    text: 판매
+  - key: IDS_POPUP_SALVAGE
+    text: .
+  - key: IDS_POPUP_SALVAGE_RESULT
+    text: .
+  - key: IDS_HINT_SALVAGE
+    text: .
+  - key: IDS_TITLE_COMPLETE_LEVEL
+    text: 클리어!
+  - key: IDS_TITLE_TIMEUP
+    text: .
+  - key: IDS_BUTTON_INVENTORY
+    text: 인벤토리
+  - key: IDS_BUTTON_NEXT_LEVEL
+    text: 다음
+  - key: IDS_TITLE_FAILED
+    text: 실패했습니다!
+  - key: IDS_KILL_BOSS
+    text: 보스를 물리쳤습니다!
+  - key: IDS_AS_CANCEL_TITLE
+    text: 취소
+  - key: IDS_AS_CANCEL_TEXT
+    text: 확실합니까?
+  - key: IDS_AS_BUTTON_ONE
+    text: 예
+  - key: IDS_AS_BUTTON_TWO
+    text: 확인
+  - key: IDS_AS_CHECK_VERSION
+    text: 버전 체크 중
+  - key: IDS_AS_MISSING_FILES_TITLE
+    text: 없습니다!
+  - key: IDS_AS_MISSING_FILES_TEXT
+    text: 파일이 없습니다!
+  - key: IDS_AS_MISSING_FILES_BUTTON_ONE
+    text: 확인
+  - key: IDS_AS_NO_INTERNET_TITLE
+    text: 탐지된 연결 없음
+  - key: IDS_AS_NO_INTERNET_TEXT
+    text: 확실합니까?
+  - key: IDS_AS_NO_INTERNET_BUTTON_ONE
+    text: 확인
+  - key: IDS_AS_CONNECTION_ERROR_TITLE
+    text: 오류
+  - key: IDS_AS_CONNECTION_ERROR_TEXT
+    text: 연결 오류가 발생했습니다. 다시 시도하십시오.
+  - key: IDS_AS_CONNECTION_ERROR_BUTTON_ONE
+    text: 확인
+  - key: IDS_AS_UPDATE_REQUIRED_TITLE
+    text: .
+  - key: IDS_AS_UPDATE_REQUIRED_TEXT
+    text: 확실합니까?
+  - key: IDS_AS_UPDATE_REQUIRED_BUTTON_ONE
+    text: 확인
+  - key: IDS_AS_UPDATE_AVAILABLE_TITLE
+    text: 새 버전!
+  - key: IDS_AS_UPDATE_AVAILABLE_TEXT
+    text: 새 버전으로 플레이할 수 있습니다! 지금 상점에서 다운로드하세요!
+  - key: IDS_AS_UPDATE_AVAILABLE_BUTTON_ONE
+    text: 다운로드하는 중...
+  - key: IDS_AS_UPDATE_AVAILABLE_BUTTON_TWO
+    text: 건너뛰기
+  - key: IDS_AS_DOWNLOADING_TEXT
+    text: 다운로드하는 중...
+  - key: IDS_AS_LOADING_TEXT
+    text: 불러오는 중...
+  - key: IDS_DOOR_OPEN
+    text: 길이 열렸습니다!
+  - key: IDS_ATTACK
+    text: 공격 +{0}
+  - key: IDS_FIRE_ATT
+    text: 화염 공격 +{0}
+  - key: IDS_POSION_ATT
+    text: 독 공격 +{0}
+  - key: IDS_THUNDER_ATT
+    text: 번개 공격 +{0}
+  - key: IDS_ICE_ATT
+    text: 얼음 공격 +{0}
+  - key: IDS_CRIT_RATE
+    text: 치명타율 +{0}
+  - key: IDS_CRIT_DAMAGE
+    text: 치명타 대미지 +{0}
+  - key: IDS_EXP_ADD
+    text: .
+  - key: IDS_RAGE_RESTORE
+    text: .
+  - key: IDS_MANA_RESTORE
+    text: .
+  - key: IDS_HP_RESTORE
+    text: .
+  - key: IDS_RUN_SPEED_P
+    text: .
+  - key: IDS_HP
+    text: HP +{0}
+  - key: IDS_MANA
+    text: .
+  - key: IDS_FIRE_RESIST
+    text: 화염 저항 +{0}
+  - key: IDS_POSION_RESIST
+    text: 독 저항 +{0}
+  - key: IDS_THUNDER_RESIST
+    text: 번개 저항 +{0}
+  - key: IDS_ICE_RESIST
+    text: 얼음 저항 +{0}
+  - key: IDS_DEF
+    text: 방어력 +{0}
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1
+    text: 무딘 도끼
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1_A
+    text: 통나무 도끼
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1_B
+    text: 도살자의 도끼
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1_C
+    text: 견습생의 액스
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1_D
+    text: 전사의 액스
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2
+    text: 야만인의 액스
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2_A
+    text: 철 도끼
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2_B
+    text: 구리 도끼
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2_C
+    text: 쇠 도끼
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2_D
+    text: 은 도끼
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3
+    text: 피 도끼
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3_A
+    text: 아크 액스
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3_B
+    text: 고대의 도끼
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3_C
+    text: 약탈의 도끼
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3_D
+    text: 화염 도끼
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4
+    text: 앨리트 액스
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4_A
+    text: 더블 액스
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4_B
+    text: 초퍼 액스
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4_C
+    text: 위퍼 액스
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4_D
+    text: 운명의 도끼
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1
+    text: 스파이크 리퍼
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1_A
+    text: 죽음의 리퍼
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1_B
+    text: 악몽의 리퍼
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1_C
+    text: 블랙 리퍼
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1_D
+    text: 심판의 리퍼
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2
+    text: 악마의 리퍼
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2_A
+    text: 용암의 리퍼
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2_B
+    text: 옥의 리퍼
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2_C
+    text: 악의 리퍼
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2_D
+    text: 사신의 리퍼
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1
+    text: 피어싱 소드
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1_A
+    text: 퍼니셔 소드
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1_B
+    text: 죽음의 소드
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1_C
+    text: 인페르노 소드
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1_D
+    text: 신성한 소드
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2
+    text: 소울 소드
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2_A
+    text: 유령 소드
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2_B
+    text: 고대의 소드
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2_C
+    text: 위퍼 소드
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2_D
+    text: 군주의 소드
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5
+    text: 골든 액스
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5_A
+    text: 퍼니셔 액스
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5_B
+    text: 인페르노 액스
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5_C
+    text: 영광의 액스
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5_D
+    text: 전쟁 액스
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6
+    text: 유령 액스
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6_A
+    text: 악마 액스
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6_B
+    text: 소울 액스
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6_C
+    text: 뼈 액스
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6_D
+    text: 저주의 액스
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7
+    text: 절단의 액스
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7_A
+    text: 내세의 액스
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7_B
+    text: 스카라브 액스
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7_C
+    text: 업화의 액스
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7_D
+    text: 미스틱 액스
+  - key: IDS_NAME_ARMOR_DH_WARRIOR0
+    text: 투구 없음
+  - key: IDS_NAME_ARMOR_DH_WARRIOR1
+    text: 전사 투구
+  - key: IDS_NAME_ARMOR_DH_WARRIOR2
+    text: 거인 투구
+  - key: IDS_NAME_ARMOR_DH_WARRIOR3
+    text: 왕족 투구
+  - key: IDS_NAME_ARMOR_DH_WARRIOR4
+    text: 전투 투구
+  - key: IDS_NAME_ARMOR_DH_WARRIOR5
+    text: 암살자 투구
+  - key: IDS_NAME_ARMOR_DH_WARRIOR6
+    text: 군주 투구
+  - key: IDS_NAME_ARMOR_DH_WARRIOR7
+    text: 용비늘 투구
+  - key: IDS_NAME_ARMOR_DH_WARRIOR8
+    text: 악마 투구
+  - key: IDS_NAME_ARMOR_DS_WARRIOR1
+    text: 전사 견갑
+  - key: IDS_NAME_ARMOR_DS_WARRIOR2
+    text: 거인 견갑
+  - key: IDS_NAME_ARMOR_DS_WARRIOR3
+    text: 왕족 견갑
+  - key: IDS_NAME_ARMOR_DS_WARRIOR4
+    text: 전투 견갑
+  - key: IDS_NAME_ARMOR_DS_WARRIOR5
+    text: 암살자 견갑
+  - key: IDS_NAME_ARMOR_DS_WARRIOR6
+    text: 군주 견갑
+  - key: IDS_NAME_ARMOR_DS_WARRIOR7
+    text: 용비늘 견갑
+  - key: IDS_NAME_ARMOR_DS_WARRIOR8
+    text: 악마 견갑
+  - key: IDS_NAME_ARMOR_DB_WARRIOR1
+    text: 전사 요대
+  - key: IDS_NAME_ARMOR_DB_WARRIOR2
+    text: 거인 요대
+  - key: IDS_NAME_ARMOR_DB_WARRIOR3
+    text: 왕족 요대
+  - key: IDS_NAME_ARMOR_DB_WARRIOR4
+    text: 전투 요대
+  - key: IDS_NAME_ARMOR_DB_WARRIOR5
+    text: 암살자 요대
+  - key: IDS_NAME_ARMOR_DB_WARRIOR6
+    text: 군주 요대
+  - key: IDS_NAME_ARMOR_DB_WARRIOR7
+    text: 용비늘 요대
+  - key: IDS_NAME_ARMOR_DB_WARRIOR8
+    text: 악마 요대
+  - key: IDS_NAME_ARMOR_DA_WARRIOR1
+    text: 전사 비갑
+  - key: IDS_NAME_ARMOR_DA_WARRIOR2
+    text: 거인 비갑
+  - key: IDS_NAME_ARMOR_DA_WARRIOR3
+    text: 완족 비갑
+  - key: IDS_NAME_ARMOR_DA_WARRIOR4
+    text: 전투 비갑
+  - key: IDS_NAME_ARMOR_DA_WARRIOR5
+    text: 암살자 비갑
+  - key: IDS_NAME_ARMOR_DA_WARRIOR6
+    text: 군주 비갑
+  - key: IDS_NAME_ARMOR_DA_WARRIOR7
+    text: 용비늘 비갑
+  - key: IDS_NAME_ARMOR_DA_WARRIOR8
+    text: 악마 비갑
+  - key: IDS_NAME_ARMOR_DL_WARRIOR1
+    text: 전사 대퇴갑
+  - key: IDS_NAME_ARMOR_DL_WARRIOR2
+    text: 거인 대퇴갑
+  - key: IDS_NAME_ARMOR_DL_WARRIOR3
+    text: 왕족 대퇴갑
+  - key: IDS_NAME_ARMOR_DL_WARRIOR4
+    text: 전투 대퇴갑
+  - key: IDS_NAME_ARMOR_DL_WARRIOR5
+    text: 암살자 대퇴갑
+  - key: IDS_NAME_ARMOR_DL_WARRIOR6
+    text: 군주 대퇴갑
+  - key: IDS_NAME_ARMOR_DL_WARRIOR7
+    text: 용비늘 대퇴갑
+  - key: IDS_NAME_ARMOR_DL_WARRIOR8
+    text: 악마 대퇴갑
+  - key: IDS_NAME_ARMOR_DH_WARRIOR9
+    text: 파라오 투구
+  - key: IDS_NAME_ARMOR_DS_WARRIOR9
+    text: 파라오 견갑
+  - key: IDS_NAME_ARMOR_DB_WARRIOR9
+    text: 파라오 요대
+  - key: IDS_NAME_ARMOR_DA_WARRIOR9
+    text: 파라오 비갑
+  - key: IDS_NAME_ARMOR_DL_WARRIOR9
+    text: 파라오 대퇴갑
+  - key: IDS_NAME_ELEMENT_LEVEL1
+    text: 1 레벨 원소
+  - key: IDS_NAME_ELEMENT_LEVEL2
+    text: 2 레벨 원소
+  - key: IDS_NAME_ELEMENT_LEVEL3
+    text: 3 레벨 원소
+  - key: IDS_NAME_ELEMENT_LEVEL4
+    text: 4 레벨 원소
+  - key: IDS_NAME_ELEMENT_LEVEL5
+    text: 5 레벨 원소
+  - key: IDS_NAME_DRUG_HP
+    text: 체력 포션
+  - key: IDS_NAME_DRUG_MANA
+    text: .
+  - key: IDS_NAME_DRUG_RAGE
+    text: 분노 포션
+  - key: IDS_TUTORIAL_MOVE_FORWARD
+    text: 왼쪽을 터치해 방향패널로 이동하십시오.
+  - key: IDS_TUTORIAL_CLEAR_YOUR_WAY
+    text: 공격 버튼을 눌러 무기를 사용하십시오.
+  - key: IDS_TUTORIAL_GOOD_JOB
+    text: 잘했습니다!
+  - key: IDS_TUTORIAL_LET_FIGHT
+    text: 악마를 해치우고 현재 스테이지 클리어하십시오.
+  - key: IDS_TUTORIAL_USE_SKILL
+    text: 특수 스킬 버튼을 길게 누르십시오.
+  - key: IDS_TUTORIAL_KILL_ALL
+    text: 악마를 해치우고 다음 스테이지로 가십시오.
+  - key: IDS_TUTORIAL_OPEN_INVENTORY
+    text: 인벤토리를 열고 장비를 확인하십시오.
+  - key: IDS_TUTORIAL_CLICK_SALVAGE
+    text: .
+  - key: IDS_TUTORIAL_ELEMENT_IS_FOR_WEAPON_UPGRADE
+    text: .
+  - key: IDS_TUTORIAL_UPGRADE_YOUR_WEAPON
+    text: 무기를 업그레이드해 더 강하게 만드십시오.
+  - key: IDS_TUTORIAL_BUY_LIFE_POTION
+    text: .
+  - key: IDS_TUTORIAL_BACK_TO_BATTLE
+    text: .
+  - key: IDS_TUTORIAL_GO_TO_NEXT_LEVEL
+    text: .
+  - key: IDS_TUTORIAL_USE_LIFE_POTION
+    text: .
+  - key: IDS_TUTORIAL_REVIVE_BY_GEMS
+    text: .
+  - key: IDS_NAME_DRUG_HP_10
+    text: 체력 포션 × 10
+  - key: IDS_NAME_DRUG_RAGE_10
+    text: 분노 포션 × 10
+  - key: IDS_NAME_GEMS
+    text: 보석 {0} 개
+  - key: IDS_NAME_COINS
+    text: 코인 {0} 개
+  - key: IDS_TUTORIAL_OPEN_TREASURE_CHEST
+    text: 상자를 치고 보물을 찾으십시오.
+  - key: IDS_TUTORIAL_LEVEL_CLEAR
+    text: 클리어
+  - key: IDS_TUTORIAL_YOU_HAVE_GOT
+    text: '획득:'
+  - key: IDS_NAME_GEMS_110
+    text: 보석 110 개
+  - key: IDS_NAME_COINS_5500
+    text: 코인 5500 개
+  - key: IDS_NAME_GEMS_260
+    text: 보석 260 개
+  - key: IDS_NAME_COINS_13000
+    text: 코인 13000 개
+  - key: IDS_NAME_GEMS_640
+    text: 보석 640 개
+  - key: IDS_NAME_COINS_32000
+    text: 코인 32000 개
+  - key: IDS_NAME_GEMS_2000
+    text: 보석 2000 개
+  - key: IDS_NAME_COINS_100000
+    text: 코인 100000 개
+  - key: IDS_NAME_GEMS_5200
+    text: 보석 5200 개
+  - key: IDS_NAME_COINS_260000
+    text: 코인 260000 개
+  - key: IDS_IAP_PURCHASE_SUCCESSFUL
+    text: 구매를 완료했습니다!
+  - key: IDS_IAP_PURCHASE_FAILED
+    text: 구매에 실패했습니다!
+  - key: IDS_MAP_TOWER1
+    text: 언데드의 탑
+  - key: IDS_MAP_TOWER2
+    text: 전율의 피난처
+  - key: IDS_MAP_DUNGEON1
+    text: 거미 둥지
+  - key: IDS_MAP_DUNGEON2
+    text: 헬파이어
+  - key: IDS_MAP_DUNGEON3
+    text: 잊혀진 무덤
+  - key: IDS_MAP_DUNGEON5
+    text: 보스 러쉬
+  - key: IDS_MAP_FLOOR1
+    text: 스테이지 1
+  - key: IDS_MAP_FLOOR2
+    text: 스테이지 2
+  - key: IDS_MAP_FLOOR3
+    text: 스테이지 3
+  - key: IDS_MAP_FLOOR4
+    text: 스테이지 4
+  - key: IDS_MAP_FLOOR5
+    text: 스테이지 5
+  - key: IDS_MAP_FLOOR6
+    text: 스테이지 6
+  - key: IDS_MAP_FLOOR7
+    text: 스테이지 7
+  - key: IDS_MAP_FLOOR8
+    text: 스테이지 8
+  - key: IDS_MAP_FLOOR9
+    text: 스테이지 9
+  - key: IDS_MAP_FLOOR10
+    text: 스테이지 10
+  - key: IDS_MAP_ENDLESS
+    text: 던전
+  - key: IDS_BUTTON_SINGLE_PLAY
+    text: 싱글
+  - key: IDS_BUTTON_MULTI_PLAY
+    text: 멀티플레이
+  - key: IDS_BUTTON_SHOP
+    text: 상점
+  - key: IDS_BUTTON_INVENTORY
+    text: 인벤토리
+  - key: IDS_BUTTON_LOBBY
+    text: 대기실
+  - key: IDS_BUTTON_CREATE
+    text: 만들기
+  - key: IDS_BUTTON_QUICK_JOIN
+    text: .
+  - key: IDS_BUTTON_NORMAL
+    text: 보통
+  - key: IDS_BUTTON_HARD
+    text: 어려움
+  - key: IDS_BUTTON_LEVEL_SELECT
+    text: .
+  - key: IDS_BUTTON_LOADING
+    text: 불러오는 중...
+  - key: IDS_BUTTON_NEXT
+    text: 다음
+  - key: IDS_BUTTON_SCORE
+    text: .
+  - key: IDS_BUTTON_RANK
+    text: 순위
+  - key: IDS_BUTTON_BONUS
+    text: 보너스
+  - key: IDS_BUTTON_OPEN_INVENTORY
+    text: .
+  - key: IDS_BUTTON_SELECT_THIS_WEAPON
+    text: .
+  - key: IDS_BUTTON_SURE_TO_SALVAGE_THIS_ITEM
+    text: .
+  - key: IDS_BUTTON_ELEMENT_FOR_UPGRADE
+    text: .
+  - key: IDS_BUTTON_UPGRADE_YOUR_WEAPON
+    text: .
+  - key: IDS_BUTTON_BUY_SOMETHING
+    text: 다른 체력 포션을 사보십시오.
+  - key: IDS_BUTTON_BUY_HEALTH_POTION
+    text: 포션을 탭하여 구매하십시오.
+  - key: IDS_BUTTON_START_YOU_TRIP
+    text: 좋습니다! 이제 전투로 돌아가겠습니다!
+  - key: IDS_GUEST
+    text: 손님
+  - key: IDS_LEVEL_LIMIT
+    text: 레벨 {0}
+  - key: IDS_SKILL_UNLOCK_BLOCK
+    text: '[#ffff00]새 스킬 잠금 해제: 막기'
+  - key: IDS_SKILL_BLOCK
+    text: 막기
+  - key: IDS_APP_TEXT1
+    text: 본 기기에서 앱 내부 결제가 비활성화되어 있습니다. 구매를 하려면 이 기능을 활성시켜야 합니다.
+  - key: IDS_COPYRIGHT
+    text: (c) 2012.Glu Mobile Inc. All rights reserved  Eternity Warriors 2, Glu, the g-man logo are the trademarks and/or registered trademarks of Glu Mobile Inc. and its affiliates in the United States and/or other jurisdictions. Your use of Eternity Warriors 2 is subject to Glu Mobile's Terms of Use (www.glu.com/terms) and Privacy Policy. (www.glu.com/privacy)
+  - key: IDS_NEXT_FLOOR
+    text: 다음 구역을 불러오는 중...
+  - key: IDS_YOU_GET
+    text: '수집:'
+  - key: IDS_NEW_ATTRIBUTE
+    text: '새 능력치 :'
+  - key: IDS_SELECT_TOWER
+    text: 탭하여 장소를 선택
+  - key: IDS_LOAD_NEXT_AREA
+    text: 다음 구역을 불러오는 중...
+  - key: IDS_FILTER_SINGLE
+    text: 한 손
+  - key: IDS_FILTER_HEAVY
+    text: 무거움
+  - key: IDS_FILTER_HELM
+    text: 투구
+  - key: IDS_FILTER_SHOULDER
+    text: 견갑
+  - key: IDS_FILTER_CHEST
+    text: 요대
+  - key: IDS_FILTER_ARMS
+    text: 비갑
+  - key: IDS_FILTER_LEGS
+    text: 대퇴갑
+  - key: IDS_FILTER_ELEMENT
+    text: 원소
+  - key: IDS_FILTER_POTIONS
+    text: 포션
+  - key: IDS_FILTER_WEAPON
+    text: 무기
+  - key: IDS_FILTER_IAP
+    text: 은행
+  - key: IDS_FILTER_FEATURED
+    text: 특별
+  - key: IDS_IAP_BUY_GEMS
+    text: 보석 {0} 개를 구매하시겠습니까?
+  - key: IDS_IAP_BUY_COIN
+    text: 코인 {0} 개를 구매하시겠습니까?
+  - key: IDS_IAP_FOR
+    text: ':'
+  - key: IDS_MULTI_FAILED
+    text: 실패했습니다!
+  - key: IDS_MULTI_CONNECTING
+    text: 연결하는 중...
+  - key: IDS_MULTI_CANNOT_CONNECT_TO_SERVER
+    text: 서버에 연결할 수 없습니다.
+  - key: IDS_MULTI_RETRY
+    text: 재시도
+  - key: IDS_MULTI_DISCONNECTED_FROM_SERVER
+    text: 서버와의 연결이 끊김
+  - key: IDS_MULTI_FAILED_CREATE_GAME
+    text: 게임 생성 실패
+  - key: IDS_MULTI_FAILED_JOIN_GAME
+    text: 게임에 참가하지 못함
+  - key: IDS_MULTI_FAILED_QUICK_JOIN_GAME
+    text: .
+  - key: IDS_BUTTON_CLOSE
+    text: 닫기
+  - key: IDS_MULTI_CHECK_NETWORK
+    text: 네트워크를 확인하는 중
+  - key: IDS_MULTI_FAILED_CONNECT_NETWORK
+    text: 네트워크 연결 실패
+  - key: IDS_MULTI_NEW_UPDATE
+    text: 멀티플레이 모드를 하려면 업데이트가 필요합니다. 업데이트하시겠습니까?
+  - key: IDS_INVENTORY_FULL
+    text: '인벤토리에 새 아이템을 넣을 공간이 충분하지 않습니다. 하위 아이템이 선택되어 판매되었으며, 획득 금액은 다음과 같습니다:'
+  - key: IDS_DIED_CAMERA
+    text: 카메라
+  - key: IDS_UPGRADE_SUCCESS
+    text: 성공!
+  - key: IDS_UPGRADE_FAIL
+    text: 실패!
+  - key: IDS_PAUSE_TITLE
+    text: 게임 일시 중지
+  - key: IDS_PAUSE_BUTTON_RESUME
+    text: 계속하기
+  - key: IDS_PAUSE_BUTTON_MAIN_MENU
+    text: 주 메뉴
+  - key: IDS_EQUIPPED
+    text: 장비함
+  - key: IDS_YOU_OWN
+    text: '업그레이드 결과:'
+  - key: IDS_COST
+    text: 비용
+  - key: IDS_LV
+    text: 레벨
+  - key: IDS_WAITING
+    text: 대기 중
+  - key: IDS_ROOM
+    text: '{0}님의 방'
+  - key: IDS_FREE
+    text: 무료
+  - key: IDS_FEATURED
+    text: 특별
+  - key: IDS_REQUIRE_LV
+    text: '필요 레벨:'
+  - key: IDS_OWN
+    text: '소유:'
+  - key: IDS_BUTTON_NEXT_FLOOR
+    text: 다음 스테이지
+  - key: IDS_MODE
+    text: 모드
+  - key: IDS_QUICK
+    text: 빠른
+  - key: IDS_JOIN
+    text: 참가
+  - key: IDS_START
+    text: 시작
+  - key: IDS_TAP_TO_EXIT
+    text: 아무데나 탭하여 나가기
+  - key: IDS_COMPARE
+    text: 비교
+  - key: IDS_SCORE
+    text:
+  - key: IDS_RANK
+    text: 순위
+  - key: IDS_BONUS
+    text: '보너스:'
+  - key: IDS_ONLY_BUY
+    text: 한 번에 {0}개의 체력 포션만 보유 가능.
+  - key: IDS_NAME_MONSTER_ZOMBIE_DEFAULT
+    text:
+  - key: IDS_NAME_MONSTER_ZOMBIE_POISON
+    text:
+  - key: IDS_NAME_MONSTER_ZOMBIE_GIANT
+    text: 레어 좀비
+  - key: IDS_NAME_MONSTER_SKELETON_DEFAULT
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_AXE1
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_AXE2
+    text:
+  - key: IDS_NAME_MONSTER_SPIDER_TINY
+    text:
+  - key: IDS_NAME_MONSTER_SPIDER_SMALL
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER_FIRE
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER_ICE
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER_THUNDER
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER_POISON
+    text:
+  - key: IDS_NAME_MONSTER_GOAT_AXE
+    text:
+  - key: IDS_NAME_MONSTER_GOAT_SPEAR
+    text:
+  - key: IDS_NAME_MONSTER_WIZARD_GOAT
+    text:
+  - key: IDS_NAME_MONSTER_WIZARD_GOAT_ICE
+    text:
+  - key: IDS_NAME_MONSTER_ZOMBIE_PLUS
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_PLUS
+    text:
+  - key: IDS_NAME_ELITE_SKELETON_GIANT
+    text: 자이언트 스켈레톤
+  - key: IDS_NAME_ELITE_DEMON_WARRIOR_DEFAULT
+    text: 악마 전사
+  - key: IDS_NAME_ELITE_GUARD_DEFAULT
+    text: 가드
+  - key: IDS_NAME_ELITE_GUARD
+    text: 스트롱 가드
+  - key: IDS_NAME_ELITE_DEMON_WARRIOR
+    text: 엘리트 악마 가드
+  - key: IDS_NAME_ELITE_SPIDER_HUGE
+    text: 거대 거미
+  - key: IDS_NAME_ELITE_DEMON_WARRIOR_HAMMER
+    text: 악마 전사 왕
+  - key: IDS_NAME_ELITE_MINOTAUR
+    text: 엘리트 미노타우르스
+  - key: IDS_NAME_ELITE_SKELETON_ARCHER_ICE
+    text: 엘리트 스켈리톤 얼음 궁수
+  - key: IDS_NAME_ELITE_GOAT_SPEAR
+    text: 엘리트 앤틸롭 창병
+  - key: IDS_NAME_ELITE_WIZARD_GOAT_ICE
+    text: 엘리트 앤틸롭 얼음 마법사
+  - key: IDS_NAME_ELITE_GUARD_YETI
+    text: 엘리트 가드 설인
+  - key: IDS_NAME_ELITE_ANUBIS_WARRIOR
+    text: 엘리트 아누비스 전사
+  - key: IDS_NAME_ELITE_AMMIT_WIZARD
+    text: 엘리트 아밋 마법사
+  - key: IDS_NAME_ELITE_SKELETON_ARCHER_FIRE
+    text: 엘리트 스켈레톤 궁수
+  - key: IDS_NAME_UNIQUE_ZOMBIE_GUARD
+    text: 좀비 가드
+  - key: IDS_NAME_UNIQUE_GUARD
+    text: 슈퍼 가드
+  - key: IDS_NAME_UNIQUE_MINOTAUR
+    text: 미노타우르스 가드
+  - key: IDS_NAME_UNIQUE_SHADOW_WARRIOR
+    text: 어둠의 전사
+  - key: IDS_NAME_BOSS_D3_SKELETON_AXE_GAINT
+    text: 신전 가디언
+  - key: IDS_NAME_BOSS_D3_SPIDER_HUGE
+    text: 죽음의 거미줄
+  - key: IDS_NAME_BOSS_D3_MINOTAUR_SKELETON
+    text: 부활한 제물
+  - key: IDS_NAME_BOSS_D3_COBRA_WARRIOR
+    text: 코브라 군주
+  - key: IDS_NAME_RARE_GUARD
+    text: 희귀한 가드
+  - key: IDS_NAME_RARE_DEMON_WARRIOR_DEFAULT
+    text: 희귀한 악마 전사
+  - key: IDS_NAME_RARE_ZOMBIE_DEFAULT
+    text: 희귀한 좀비
+  - key: IDS_NAME_RARE_ZOMBIE_POISON
+    text: 희귀한 독 좀비
+  - key: IDS_NAME_RARE_SKELETON_AXE2
+    text: 희귀한 거대 도끼 스켈레톤
+  - key: IDS_NAME_RARE_SPIDER
+    text: 희귀한 거미
+  - key: IDS_NAME_RARE_ZOMBIE_GUARD
+    text: 희귀한 좀비 가드
+  - key: IDS_NAME_RARE_DEMON_WARRIOR_HAMMAR
+    text: 희귀한 악마 전사 왕
+  - key: IDS_NAME_RARE_SKELETON_ARCHER
+    text: 희귀한 해골 스켈레톤
+  - key: IDS_NAME_RARE_GOAT_SPEAR
+    text: 희귀한 앤틸롭 창병
+  - key: IDS_NAME_RARE_WIZARD_GOAT
+    text: 희귀한 영양 마법사
+  - key: IDS_NAME_BARREL
+    text:
+  - key: IDS_NAME_POTTERY
+    text:
+  - key: IDS_NAME_CHEST
+    text:
+  - key: IDS_POPUP_BACK_TO_MAIN_MENU
+    text: 포기하고 주 메뉴로 돌아가시겠습니까?
+  - key: IDS_POPUP_SELL
+    text: '{0} 아이템을 판매하시겠습니까?'
+  - key: IDS_ATTRIBUTE_COUNT
+    text: '{0} 능력치'
+  - key: IDS_DUNGEON
+    text: 던전
+  - key: IDS_POPUP_UNLOCK_DUNHEON
+    text: 새 던전을 잠금 해제했습니다!
+  - key: IDS_WAVE
+    text: 총공세
+  - key: IDS_CLEARED
+    text: 완료
+  - key: IDS_ATTRIBUTE_TITLE
+    text: '능력치:'
+  - key: IDS_WARNING_LOSE_CONNECTION
+    text: '[#ff0000]경고! 연결이 끊길 수 있음!'
+  - key: IDS_DUNGEON_INFO
+    text: 강력한 보물로 악마를 물리치십시오!
+  - key: IDS_INFO_LOSE_WARNING_MULTI
+    text: '팁: 카메라 버튼을 클릭하여 다른 플레이어를 볼 수 있습니다.'
+  - key: IDS_ENDLESS
+    text: 무한
+  - key: IDS_MASSAGE_CREATING_ROOM
+    text: 방을 생성하는 중...
+  - key: IDS_POPUP_DISCONNECTED_WITH_HOST
+    text: 호스트와의 연결이 끊겼습니다
+  - key: IDS_POPUP_MAINMENU
+    text: 포기하시겠습니까? 획득한 아이템을 모두 잃게 됩니다.
+  - key: IDS_MASSAGE_NO_ROOM_LIST
+    text: 사용 가능한 방 없음
+  - key: IDS_LOBBY
+    text: 대기실
+  - key: IDS_DAY
+    text: 일
+  - key: IDS_DAYS
+    text: 일
+  - key: IDS_HOUR
+    text: '시간 '
+  - key: IDS_MINUTE
+    text: 분
+  - key: IDS_LIMIT
+    text: 제한됨
+  - key: IDS_SALE_OFF
+    text: 꺼짐
+  - key: IDS_NEW
+    text: 신규
+  - key: IDS_XP
+    text: '[#00ffff]+{0} 경험치'
+  - key: IDS_RAGE
+    text: '[#ffff00]+{0} 분노'
+  - key: IDS_SKILL_DASH
+    text: 돌진
+  - key: IDS_SKILL_DEFENSE
+    text: 막기
+  - key: IDS_SKILL_CHARGE
+    text: 돌격
+  - key: IDS_SKILL_DAMAGE
+    text: 대미지
+  - key: IDS_SKILL_RAGE
+    text: 분노
+  - key: IDS_SKILL_SPECIAL
+    text: 특수
+  - key: IDS_SKILL_DASH_DAMAGE_DES1
+    text: 총 대미지가 15% 증가합니다.
+  - key: IDS_SKILL_DASH_DAMAGE_DES2
+    text: 총 대미지가 35% 증가합니다.
+  - key: IDS_SKILL_DASH_DAMAGE_DES3
+    text: 총 대미지가 55% 증가합니다.
+  - key: IDS_SKILL_DASH_DAMAGE_DES4
+    text: 총 대미지가 100% 증가합니다.
+  - key: IDS_SKILL_DASH_RAGE_DES1
+    text: 분노 게이지의 소모가 15% 감소합니다.
+  - key: IDS_SKILL_DASH_RAGE_DES2
+    text: 분노 게이지의 소모가 25% 감소합니다.
+  - key: IDS_SKILL_DASH_RAGE_DES3
+    text: 분노 게이지의 소모가 40% 감소합니다.
+  - key: IDS_SKILL_DASH_RAGE_DES4
+    text: 분노 게이지의 소모가 80% 감소합니다.
+  - key: IDS_SKILL_DASH_SPECIAL_DES1
+    text: 돌진 공격에 강력한 스핀 이동이 추가됩니다.
+  - key: IDS_SKILL_DASH_SPECIAL_DES2
+    text: 돌진 공격으로 멀리 이동하면서 적을 더 강하게 공격할 수 있습니다.
+  - key: IDS_SKILL_DASH_SPECIAL_DES3
+    text: 돌진 공격에 강력한 그라운드 스매시가 추가됩니다.
+  - key: IDS_SKILL_DASH_SPECIAL_DES4
+    text: 그라운드 스매시는 모든 목표를 불태우며, 5초 동안 200%의 무기 대미지를 입힙니다.
+  - key: IDS_SKILL_DEFENSE_DAMAGE_DES1
+    text: 쳐내기 공격이 추가로 30%의 무기 대미지를 가합니다.
+  - key: IDS_SKILL_DEFENSE_DAMAGE_DES2
+    text: 쳐내기 공격이 추가로 50%의 무기 대미지를 가합니다.
+  - key: IDS_SKILL_DEFENSE_DAMAGE_DES3
+    text: 쳐내기 공격이 추가로 70%의 무기 대미지를 가합니다.
+  - key: IDS_SKILL_DEFENSE_DAMAGE_DES4
+    text: 쳐내기 공격이 추가로 200%의 무기 대미지를 가합니다.
+  - key: IDS_SKILL_DEFENSE_RAGE_DES1
+    text: 방어 시 분노 비용이 20% 감소합니다.
+  - key: IDS_SKILL_DEFENSE_RAGE_DES2
+    text: 성공적으로 쳐내기 공격을 하면 분노 게이지가 4 증가합니다.
+  - key: IDS_SKILL_DEFENSE_RAGE_DES3
+    text: 방어시 분노 게이지의 소모가 45% 감소합니다.
+  - key: IDS_SKILL_DEFENSE_RAGE_DES4
+    text: 성공적으로 쳐내기 공격을 하면 분노 게이지가 4 증가합니다.
+  - key: IDS_SKILL_DEFENSE_SPECIAL_DES1
+    text: 근접 공격을 쳐낸 후 검날의 물결을 사용하십시오!
+  - key: IDS_SKILL_DEFENSE_SPECIAL_DES2
+    text: 원거리 공격을 쳐낸 후 검날의 물결을 사용하십시오!
+  - key: IDS_SKILL_DEFENSE_SPECIAL_DES3
+    text: 검날의 물결 대미지를 50% 증가시키십시오!
+  - key: IDS_SKILL_DEFENSE_SPECIAL_DES4
+    text: 공격을 쳐내면서 검날의 물결을 두 번 사용하십시오!
+  - key: IDS_SKILL_CHARGE_DAMAGE_DES1
+    text: 파괴의 물결 대미지를 35% 증가시키십시오.
+  - key: IDS_SKILL_CHARGE_DAMAGE_DES2
+    text: 파괴의 물결 대미지를 65% 증가시키십시오.
+  - key: IDS_SKILL_CHARGE_DAMAGE_DES3
+    text: 파괴의 물결 대미지를 100% 증가시키십시오.
+  - key: IDS_SKILL_CHARGE_DAMAGE_DES4
+    text: 파괴의 물결 대미지를 135% 증가시키십시오.
+  - key: IDS_SKILL_CHARGE_RAGE_DES1
+    text: 분노 게이지 소비를 15% 감소시키십시오.
+  - key: IDS_SKILL_CHARGE_RAGE_DES2
+    text: 분노 게이지 소비를 30% 감소시키십시오.
+  - key: IDS_SKILL_CHARGE_RAGE_DES3
+    text: 분노 게이지 소비를 45% 감소시키십시오.
+  - key: IDS_SKILL_CHARGE_RAGE_DES4
+    text: 분노 게이지 소비를 70% 감소시키십시오.
+  - key: IDS_SKILL_CHARGE_SPECIAL_DES1
+    text: 파괴의 물결이 적을 5 초 동안 기절시킵니다!
+  - key: IDS_SKILL_CHARGE_SPECIAL_DES2
+    text: 파괴의 물결을 2번 일으키고, 한 번에 더 많은 적들에게 더 큰 대미지를 입히십시오!
+  - key: IDS_SKILL_CHARGE_SPECIAL_DES3
+    text: 충전 시간을 50% 감소시켜 2초 만에 충전됩니다.
+  - key: IDS_SKILL_CHARGE_SPECIAL_DES4
+    text: 파괴의 물결이 2번 추가되고, 5초 동안 추가로 150%의 무기 대미지를 입힙니다!
+  - key: IDS_PLAYERS_ONLINE
+    text: '{0}명의 플레이어가 온라인'
+  - key: IDS_SKILL
+    text: 스킬
+  - key: IDS_LOST_PLAYER
+    text: '{0}님이 나가셨습니다.'
+  - key: IDS_QUEST_KILL_ENEMY
+    text: '{0} {1} 마리 해치우기'
+  - key: IDS_QUEST_FINISH_FLOOR1
+    text: 언데드의 탑 클리어
+  - key: IDS_QUEST_FINISH_FLOOR2
+    text: 전율의 피난처 클리어
+  - key: IDS_QUEST_FINISH_FLOOR3
+    text: 거미 둥지 클리어
+  - key: IDS_QUEST_FINISH_FLOOR4
+    text: 헬파이어 클리어
+  - key: IDS_QUEST_COLLECT_COINS
+    text: 전투에서 코인 {0} 개 획득
+  - key: IDS_QUEST_LEVEL_UP
+    text: '{0} 레벨 달성'
+  - key: IDS_QUEST_UPGRADE
+    text: 무기를 {0} 번 업그레이드
+  - key: IDS_QUEST_MULTI_PLAYER
+    text: 멀티플레이 게임을 {0} 번 플레이
+  - key: IDS_QUEST_SKILL_UPGRADE
+    text: 스킬을 {0} 번 업그레이드
+  - key: IDS_QUEST_FLOOR_CLEAR
+    text: '{0} 개의 스테이지 클리어'
+  - key: IDS_QUEST_COMBO
+    text: 콤보 등급 {0}에 도달
+  - key: IDS_QUEST_LEAVE_TIME
+    text: '[#ff0000]{0}[#ffffff]초 뒤에 이 지역을 벗어납니다.'
+  - key: IDS_TUTORIAL_SELECT_SKILL_POINT
+    text: .
+  - key: IDS_TUTORIAL_UNLOCK_ATTACK_SEQUENCE
+    text: 돌진 스킬을 업그레이드하여 새로운 액션을 잠금 해제합니다.
+  - key: IDS_TUTORIAL_SKILL_UPGRADE
+    text: 좋습니다. 업그레이드한 스킬을 전투에서 활용해봅시다!
+  - key: IDS_TUTORIAL_UPGRADE_WEAPON_HC
+    text: 보석을 사용하여 100%의 업그레이드 성공률을 달성하십시오.
+  - key: IDS_TUTORIAL_FAILURE_UPGRADE_WEAPON
+    text: 악마들은 강합니다. 무기를 업그레이드하여 도전해 보세요.
+  - key: IDS_TUTORIAL_FAILURE_UPGRADE_SKILL
+    text: 더 강해지려면 스킬을 업그레이드하세요!
+  - key: IDS_TUTORIAL_FAILURE_SHOP
+    text: 상점에서 더 강한 포션과 무기를 선택해 패배를 피하십시오!
+  - key: IDS_TUTORIAL_SUCCESS_TOWER_UNLOCK
+    text: '{0}의 잠금이 해제되었습니다. 새로운 도전이 기다리고 있습니다!'
+  - key: IDS_TUTORIAL_SUCCESS_SKILL_UNLOCK
+    text: 새 {0} 스킬의 잠금이 해제되었습니다! 지금 업그레이드하여 더 큰 힘을 얻으십시오!
+  - key: IDS_TUTORIAL_SUCCESS_SHOP
+    text: 강력한 적이 옵니다! 전투 전에 준비가 필요할지도 모릅니다...
+  - key: IDS_BUTTON_LET_US_GO
+    text: 자, 갑시다!
+  - key: IDS_BUTTON_BACK
+    text: 전투로
+  - key: IDS_TAPJOY_CLAIM_HC
+    text: 축하합니다. 제안을 완료하였습니다.
+  - key: IDS_NAME_RARE_SKELETON_ARCHER_FIRE_LAVA
+    text: 용암 해골 스켈레톤
+  - key: IDS_NAME_RARE_SKELETON_ARCHER_ICE_LAVA
+    text: 용암 해골 스켈레톤
+  - key: IDS_NAME_RARE_WIZARD_GOAT_LAVA
+    text: 용암 마법사 앤틸롭
+  - key: IDS_NAME_RARE_SPIDER_HUGE_LAVA
+    text: 용암 거대 거미
+  - key: IDS_NAME_DAS_WARRIOR_1AA
+    text: 듀얼 액스
+  - key: IDS_NAME_DAS_WARRIOR_1AA_A
+    text: 듀얼 해커
+  - key: IDS_NAME_DAS_WARRIOR_1AA_B
+    text: 듀얼 리퍼
+  - key: IDS_NAME_DAS_WARRIOR_1AA_C
+    text: 트윈 클리버
+  - key: IDS_NAME_DAS_WARRIOR_1AA_D
+    text: 트윈 맹글러
+  - key: IDS_NAME_DAS_WARRIOR_2SS
+    text: 듀얼 소드
+  - key: IDS_NAME_DAS_WARRIOR_2SS_A
+    text: 듀얼 브랜드
+  - key: IDS_NAME_DAS_WARRIOR_2SS_B
+    text: 듀얼 블레이드
+  - key: IDS_NAME_DAS_WARRIOR_2SS_C
+    text: 트윈 슬래셔
+  - key: IDS_NAME_DAS_WARRIOR_2SS_D
+    text: 트윈 레이저
+  - key: IDS_NAME_DAS_WARRIOR_3MM
+    text: 듀얼 메이스
+  - key: IDS_NAME_DAS_WARRIOR_3MM_A
+    text: 듀얼 둔기
+  - key: IDS_NAME_DAS_WARRIOR_3MM_B
+    text: 듀얼 곤봉
+  - key: IDS_NAME_DAS_WARRIOR_3MM_C
+    text: 트윈 경찰봉
+  - key: IDS_NAME_DAS_WARRIOR_3MM_D
+    text: 트윈 네고시에이터
+  - key: IDS_NAME_DAS_WARRIOR_4SA
+    text: 듀얼 액스&소드
+  - key: IDS_NAME_DAS_WARRIOR_4SA_A
+    text: 트윈 액스&소드
+  - key: IDS_NAME_DAS_WARRIOR_4SA_B
+    text: 강력한 액스&소드
+  - key: IDS_NAME_DAS_WARRIOR_4SA_C
+    text: 악랄한 액스&소드
+  - key: IDS_NAME_DAS_WARRIOR_4SA_D
+    text: 죽음의 액스&소드
+  - key: IDS_NAME_DAS_WARRIOR_5SM
+    text: 듀얼 메이스&칼날
+  - key: IDS_NAME_DAS_WARRIOR_5SM_A
+    text: 트윈 메이스&칼날
+  - key: IDS_NAME_DAS_WARRIOR_5SM_B
+    text: 강력한 메이스&칼날
+  - key: IDS_NAME_DAS_WARRIOR_5SM_C
+    text: 악랄한 메이스&칼날
+  - key: IDS_NAME_DAS_WARRIOR_5SM_D
+    text: 죽음의 메이스&칼날
+  - key: IDS_NAME_DAS_WARRIOR_6SR
+    text: 듀얼 액스&블레이드
+  - key: IDS_NAME_DAS_WARRIOR_6SR_A
+    text: 트윈 액스&블레이드
+  - key: IDS_NAME_DAS_WARRIOR_6SR_B
+    text: 강력한 액스&블레이드
+  - key: IDS_NAME_DAS_WARRIOR_6SR_C
+    text: 악랄한 액스&블레이드
+  - key: IDS_NAME_DAS_WARRIOR_6SR_D
+    text: 죽음의 액스&블레이드
+  - key: IDS_NAME_DAS_WARRIOR_7AM
+    text: 듀얼 액스&메이스
+  - key: IDS_NAME_DAS_WARRIOR_7AM_A
+    text: 트윈 액스&메이스
+  - key: IDS_NAME_DAS_WARRIOR_7AM_B
+    text: 강력한 액스&메이스
+  - key: IDS_NAME_DAS_WARRIOR_7AM_C
+    text: 악랄한 액스&메이스
+  - key: IDS_NAME_DAS_WARRIOR_7AM_D
+    text: 죽음의 액스&메이스
+  - key: IDS_NAME_DAS_WARRIOR_8AR
+    text: 어둠의 타락한 도끼
+  - key: IDS_NAME_DAS_WARRIOR_8AR_A
+    text: 사악한 타락한 도끼
+  - key: IDS_NAME_DAS_WARRIOR_8AR_B
+    text: 더러운 타락한 도끼
+  - key: IDS_NAME_DAS_WARRIOR_8AR_C
+    text: 지독한 타락한 도끼
+  - key: IDS_NAME_DAS_WARRIOR_8AR_D
+    text: 음울한 타락한 도끼
+  - key: IDS_NAME_DAS_WARRIOR_9AM
+    text: 어둠의 리퍼&메이스
+  - key: IDS_NAME_DAS_WARRIOR_9AM_A
+    text: 사악한 리퍼&메이스
+  - key: IDS_NAME_DAS_WARRIOR_9AM_B
+    text: 더러운 리퍼&메이스
+  - key: IDS_NAME_DAS_WARRIOR_9AM_C
+    text: 지독한 리퍼&메이스
+  - key: IDS_NAME_DAS_WARRIOR_9AM_D
+    text: 음울한 리퍼&메이스
+  - key: IDS_NAME_DAS_WARRIOR_10RR
+    text: 어둠의 죽음 도끼
+  - key: IDS_NAME_DAS_WARRIOR_10RR_A
+    text: 사악한 죽음 도끼
+  - key: IDS_NAME_DAS_WARRIOR_10RR_B
+    text: 더러운 죽음 도끼
+  - key: IDS_NAME_DAS_WARRIOR_10RR_C
+    text: 지독한 죽음 도끼
+  - key: IDS_NAME_DAS_WARRIOR_10RR_D
+    text: 음울한 죽음 도끼
+  - key: IDS_NAME_DAS_WARRIOR_11SS
+    text: 어둠의 낫 도끼
+  - key: IDS_NAME_DAS_WARRIOR_11SS_A
+    text: 사악한 낫 도끼
+  - key: IDS_NAME_DAS_WARRIOR_11SS_B
+    text: 더러운 낫 도끼
+  - key: IDS_NAME_DAS_WARRIOR_11SS_C
+    text: 지독한 낫 도끼
+  - key: IDS_NAME_DAS_WARRIOR_11SS_D
+    text: 음울한 낫 도끼
+  - key: IDS_BUTTON_BUY
+    text: 구매
+  - key: IDS_RATE_ETERNITY_WARRIOR_2
+    text: 계속 업데이트가 되려면 이터니티 워리어스 2를 평가해 주십시오!
+  - key: IDS_RECOMMEND_WEAPON
+    text: 추천 무기
+  - key: IDS_BUTTON_BUY_EQUIP
+    text: 구입하여 장착하기
+  - key: IDS_SOUND
+    text: '효과음:'
+  - key: IDS_MUSIC
+    text: '배경음악:'
+  - key: IDS_ON
+    text: 켜기
+  - key: IDS_OFF
+    text: 끄기
+  - key: IDS_WARRIOR_CALL_YOU
+    text: 전사님! Northern Udar가 부르고 있습니다! 지금이야말로 전투로 돌아갈 시간입니다!
+  - key: IDS_QUEST
+    text: 퀘스트
+  - key: IDS_REWARD
+    text: '보상:'
+  - key: IDS_SERVER_SELECT
+    text: 서버 선택
+  - key: IDS_SELECT_SERVER_JOIN_MULTIPLAYER_GAME
+    text: 멀티플레이 게임에 참가하시려면 서버를 선택하십시오.
+  - key: IDS_SERVER_SELECT_TIPS
+    text: 옵션 메뉴에서 다른 서버를 선택하실 수 있습니다.
+  - key: IDS_US
+    text: 북미
+  - key: IDS_ASIA
+    text: 아시아
+  - key: IDS_EU
+    text: 유럽
+  - key: IDS_FREE_GEMS
+    text: "무료\n보석"
+  - key: IDS_MONSTER_CLASS_ZOMBIE
+    text: 좀비
+  - key: IDS_MONSTER_CLASS_SKELETON
+    text: 스켈레톤
+  - key: IDS_MONSTER_CLASS_DEMON_WARRIOR
+    text: 악마 전사
+  - key: IDS_MONSTER_CLASS_SPIDER
+    text: 거미
+  - key: IDS_MONSTER_CLASS_GOAT
+    text: 앤틸롭
+  - key: IDS_MONSTER_CLASS_GUARD
+    text: 가드
+  - key: IDS_MONSTER_CLASS_MINOTAUR
+    text: 미노타우르스
+  - key: IDS_MONSTER_CLASS_SHADOW_WARRIOR
+    text: 어둠의 전사
+  - key: IDS_ABOUT
+    text: 설명
+  - key: IDS_SERVER
+    text: 서버
+  - key: IDS_CURRENT_SERVER
+    text: 서버：{0}
+  - key: IDS_DUNGEON2_FAIL_TIP
+    text: 방어 스킬을 업그레이드하면 원거리 공격도 막아낼 수 있습니다!
+  - key: IDS_IAP_PURCHASE_HUGE_SUCCESSFUL
+    text: 구매 성공!
+  - key: IDS_ABOUT_CONTENT
+    text: "\n\n\n\n\nEternity Warriors 2\nv{0}\nGlu Mobile\n\n(C)2012 Glu Mobile Inc. All Rights Reserved.\nEternity Warriors 2, Glu and the \"Gman\" Logo are trademarks or registered trademarks of Glu Mobile Inc. in the U.S. and/or other countries.\nAll trademarks are the property of their respective owners.\nFor questions or support: we are here to help, please visit our support site http://www.glu.com/support to contact us.\n\nCredits:\\nBaixue Cheng\\nBaoyu Mou\\nBin Ye \\nBinbin Wei\\nBoyuan Sun\\nChun Xu\\nDaowei Huang\\nDave Jimenez\\nFubang Zhang\\nGregory Chapman\\nHaideng Zhang\\nHaijiao Ren\\nJian Jin\\nJiangyue Zhao\\nJingsen Fang\\nJuqiang Li\\nKejie Wang\\nKevin DuPuy\\nLiqun He\\nMiaomiao Li\\nMicah Russo\\nMing Tong\\nNan Li\\nNan Song\\nNan Yang\\nPeng Sun\\nPeng Zhang\\nQiang Wang\\nShengxin Liu\\nShuijing Zhao\\nTony Suen\\nWei Peng\\nWei Wu\\nWeifeng Song\\nWenjian Wang \\nWenkui Yang\\nXin Gao\\nXun Wu \\nYan Wang\\nYuhong Wang\\nYue Zhang\\nZhipeng Sun\\nZitao Na\\n\\nSpecial Thanks:\\nAlex Jones \\nBill Willis\\nBradly Bifulco\\nBrandon Stewart \\nCharles Barnard\\nEric Gross\\nGreg Chang\\nIsaac Stevenson\\nJack Brummet \\nJesse Taylor\\nJoseph Eckert\\nKun Wang\\nLeon Yao\\nLiang Liu\\nMartin Edelman\\nWeiye Yin\\nXinxin Wu\\nYi Qi\\nZehong Yin\\n\\n"
+  - key: IDS_ICLOUD_SAVE_OR_LOAD
+    text: 게임을 iCloud 계정으로 저장하거나 불러오시겠습니까?
+  - key: IDS_ICLOUD_LOAD
+    text: 불러오기
+  - key: IDS_ICLOUD_SAVE
+    text: 저장
+  - key: IDS_ICLOUD_LOGIN
+    text: '힌트: 이 기능을 사용하려면 설정에서 iCloud 계정에 로그인해야 합니다.'
+  - key: IDS_ICLOUD_SERVICE_NOT_REACHED
+    text: iCloud Service에 접속할 수 없습니다.
+  - key: IDS_ICLOUD_CONNECT_TIME_OUT
+    text: 데이터를 불러오기 전에 iCloud Service와의 연결이 종료되었습니다. 다시 시도해주십시오.
+  - key: IDS_ICLOUD_UNABLE_FIND_FILE
+    text: iCloud Service에서 저장한 파일을 찾지 못했습니다.
+  - key: IDS_ICLOUD_SAVE_FILE_QUEUE
+    text: 저장 파일이 iCloud Service 업로드 대기열에 등록되었습니다.
+  - key: IDS_ICLOUD_SAVE_FILE_SUCCESSFULLY_LOADED
+    text: iCloud Service에서 저장한 파일을 성공적으로 불러왔습니다.
+  - key: IDS_ICLOUD_REQUIRE_INTERNET
+    text: 이 기능은 인터넷 연결이 필요합니다.
+  - key: IDS_MORE
+    text: 추가
+  - key: IDS_GAMES
+    text: 게임
+  - key: IDS_CONNECTING_TIME_OUT
+    text: 시간 만료
+  - key: IDS_FLOOR_START
+    text: 시작
+  - key: IDS_FLOOR_CLEAR
+    text: 클리어
+  - key: IDS_SKILL_UNLOCK_CHARGE
+    text: '[#ffff00]새 스킬 잠금 해제: 돌진'
+  - key: IDS_TUTORIAL_USE_CHARGE
+    text: 스킬 버튼을 길게 눌러 돌진을 사용하십시오
+  - key: IDS_HP_TIP
+    text: 체력 포션을 사용하여 체력을 회복하십시오
+  - key: IDS_RAGE_TIP
+    text: 분노 포션을 사용하여 분노를 회복하십시오
+  - key: IDS_LEVEL_UP_BIG
+    text: 레벨업
+  - key: IDS_TODAY
+    text: 오늘
+  - key: IDS_DAILY_BONUS
+    text: 일일 보너스
+  - key: IDS_SUMMARY_TITLE
+    text: 승리!
+  - key: IDS_SOUND_MUSIC
+    text: 사운드 및 음악
+  - key: IDS_ICLOUD
+    text: iCloud
+  - key: IDS_LEVEL
+    text: 레벨 {0}
+  - key: IDS_TUTORIAL_USE_BLOCK
+    text: 적의 공격을 막으려면 방어 타이밍을 맞추십시오.
+  - key: IDS_DUNGEON_FLOOR1
+    text: 던전1
+  - key: IDS_DUNGEON_FLOOR2
+    text: 던전2
+  - key: IDS_DUNGEON_FLOOR3
+    text: 던전3
+  - key: IDS_DUNGEON_FLOOR4
+    text: 던전4
+  - key: IDS_DUNGEON_FLOOR5
+    text: 던전5
+  - key: IDS_DUNGEON_FLOOR6
+    text: 던전6
+  - key: IDS_DUNGEON_FLOOR7
+    text: 던전7
+  - key: IDS_DUNGEON_FLOOR8
+    text: 던전8
+  - key: IDS_DUNGEON_FLOOR9
+    text: 던전9
+  - key: IDS_DUNGEON_FLOOR10
+    text: 던전10
+  - key: IDS_UPGRADE
+    text: 업그레이드
+  - key: IDS_SUCCESS_RATE
+    text: 성공
+  - key: IDS_LOADING_REMIND_1
+    text: 주황색 이름의 무기가 가장 강하고 희귀한 아이템입니다.
+  - key: IDS_LOADING_REMIND_2
+    text: 파란색 이름의 무기가 흰색보다 강합니다.
+  - key: IDS_LOADING_REMIND_3
+    text: 거미 둥지와 헬파이어에서 더 많은 보상을 받으십시오.
+  - key: IDS_LOADING_REMIND_4
+    text: 방어 스킬을 사용해 화살을 막으십시오.
+  - key: IDS_LOADING_REMIND_5
+    text: 공격력을 향상하고 능력치를 추가하려면 무기를 업그레이드하십시오.
+  - key: IDS_LOADING_REMIND_6
+    text: 보석을 사용하여 무기 업그레이드를 하면 반드시 성공합니다.
+  - key: IDS_LOADING_REMIND_7
+    text: 무기 업그레이드로 독 능력을 추가할 수 있습니다.
+  - key: IDS_LOADING_REMIND_8
+    text: 던전의 난이도가 올라감과 동시에 아이템의 보상도 늘어납니다.
+  - key: IDS_LOADING_REMIND_9
+    text: 멀티플레이를 통해 더 많은 경험치와 아이템을 획득하십시오.
+  - key: IDS_LOADING_REMIND_10
+    text: 전투로 향하기 전에 체력과 분노 포션을 비축하십시오.
+  - key: IDS_LOADING_REMIND_11
+    text: 스킬 업그레이드를 통해 더 강한 힘을 얻을 수 있습니다.
+  - key: IDS_LOADING_REMIND_12
+    text: 아이템을 획득하려면 클리어해야 합니다.
+  - key: IDS_DAILY_DAY
+    text: '{0}일'
+  - key: IDS_MULTI_USERNAME_PREFIX
+    text: 손님 {0}
+  - key: IDS_MORE_GAME
+    text: "다른\n게임"
+  - key: IDS_TUTORIAL_BEAT_DUNGEON
+    text: 던전을 클리어하여 새 던전을 잠금 해제하였습니다!
+  - key: IDS_TUTORIAL_SPIDER_LAIR_UNLOCK
+    text: 거미 둥지가 잠금 해제되었습니다! 적을 물리치고 더 좋은 아이템을 획득하십시오!
+  - key: IDS_TUTORIAL_GEMS_UPGRADE_SKILL
+    text: 보석을 사용해 현재 레벨보다 높은 스킬 업그레이드를 잠금 해제하십시오
+  - key: IDS_DUNGEON_UNLOCK
+    text: 레벨 {0} 필요
+  - key: IDS_TOWER_UNLOCK
+    text: '{0} 완료'
+  - key: IDS_BUTTON_LATER
+    text: 나중에 하기
+  - key: IDS_NAME_IAP_GEM_1
+    text: 보석 팩 1
+  - key: IDS_NAME_IAP_GEM_2
+    text: 보석 팩 2
+  - key: IDS_NAME_IAP_GEM_3
+    text: 보석 팩 3
+  - key: IDS_NAME_IAP_GEM_4
+    text: 보석 팩 4
+  - key: IDS_NAME_IAP_GEM_5
+    text: 보석 팩 5
+  - key: IDS_NAME_IAP_GEM_6
+    text: 보석 팩 6
+  - key: IDS_NAME_IAP_COIN_1
+    text: 코인 팩 1
+  - key: IDS_NAME_IAP_COIN_2
+    text: 코인 팩 2
+  - key: IDS_NAME_IAP_COIN_3
+    text: 코인 팩 3
+  - key: IDS_NAME_IAP_COIN_4
+    text: 코인 팩 4
+  - key: IDS_NAME_IAP_COIN_5
+    text: 코인 팩 5
+  - key: IDS_NAME_IAP_COIN_6
+    text: 코인 팩 6
+  - key: IDS_IAP_SELL_BONUS
+    text: 보너스!
+  - key: IDS_WAVE_CLEARED
+    text: 총공세{0}완료
+  - key: IDS_DAILY_DAY_MORE
+    text: '{0}일 +'
+  - key: IDS_MULTI_WAIT_HOST
+    text: 게임을 시작하기 위해 호스트를 기다리는 중...
+  - key: IDS_SHOP_PACK_REAPER2_ELEMENT2_RAGE
+    text: 용암 팩
+  - key: IDS_SHOP_PACK_WARRIOR_4SA_ELEMENT3_RAGE
+    text: 강력한 팩
+  - key: IDS_SELECT_LEVEL
+    text: 스테이지 선택
+  - key: IDS_SELECT_ONSLAUGHT
+    text: 스테이지 선택
+  - key: IDS_FILTER_PACK
+    text: 팩
+  - key: IDS_SHOP_PACK_SWORD_ELEMENT3_RAGE
+    text: 고대 팩
+  - key: IDS_NOTIFICATION
+    text: '알림:'
+  - key: IDS_QUICK_JOIN
+    text: "빠른\n참가"
+  - key: IDS_GAMECENTER
+    text: Game Center
+  - key: IDS_REVIVE_BY_OTHER
+    text: 팀 동료에 의해 부활했습니다.
+  - key: IDS_REVIVE_OTHER_SUCCESS
+    text: 팀 동료를 부활시켰습니다.
+  - key: IDS_REVIVE_OTHER_FAIL
+    text: 팀 동료 부활에 실패했습니다.
+  - key: IDS_WARNING_NOT_ENOUGH_INVENTORY
+    text: 인벤토리 공간이 충분하지 않습니다. 획득할 수 없는 아이템이 있을 수 있습니다.
+  - key: IDS_MULTI_INVITE
+    text: 친구에게 게임 초대를 받았습니다. 승락하시면 현재 게임과 연결이 끊깁니다.
+  - key: IDS_GAMECENTER_ME
+    text: 나
+  - key: IDS_GAMECENTER_READY
+    text: 준비
+  - key: IDS_GAMECENTER_WAITING_IN_LOBBY
+    text: 방 생성 준비중…
+  - key: IDS_GAMECENTER_SELECT_TOWER
+    text: 장소 선택
+  - key: IDS_GAMECENTER_SELECT_FLOOR
+    text: 스테이지 선택
+  - key: IDS_GAMECENTER_CREATE_ROOM
+    text: 방 생성 준비중…
+  - key: IDS_GAMECENTER_WAITING_ROOM
+    text: 대기중
+  - key: IDS_GAMECENTER_HOST_MASSAGE
+    text: 방을 만들고 Game Center 친구와 게임하자!
+  - key: IDS_GAMECENTER_GUEST_MASSAGE
+    text: 호스트가 게임을 만들길 기다리는 중입니다.
+  - key: IDS_LOADING_REMIND_13
+    text: 최대 충전이 될 때까지 차지 버튼을 누르십시오!
+  - key: IDS_BUFF_TITLE
+    text: 현재 스테이지에서 버프 포션을 사용합니다.
+  - key: IDS_BUFF_TIP
+    text: (각 버프는 현재 스테이지에서만 사용할 수 있습니다.)
+  - key: IDS_BUFF_ATTACK_TIP
+    text: 대미지를 {0}% 증가
+  - key: IDS_BUFF_DEFEND_TIP
+    text: 방어력을 {0}% 증가
+  - key: IDS_BUFF_BUY
+    text: '구입 및 활성화 '
+  - key: IDS_BUFF_USED
+    text: 활성화
+  - key: IDS_BUTTON_SWITCH_HOST
+    text: 호스트 변경
+  - key: IDS_YOU
+    text: 당신
+  - key: IDS_YOUR_FRIEND
+    text: 당신의 팀 동료
+  - key: IDS_FRIEND_DEAD
+    text: 당신의 팀 동료가 죽었습니다. 부활시킬 수 있습니다.
+  - key: IDS_JOINING_ROOM
+    text: 방에 참가중…
+  - key: IDS_FREE_IAP
+    text: '{0} 보너스'
+  - key: IDS_ELEMENT_UPGRADE_BEFORE
+    text: "[#00ff00]{0} [#ffaf00]개의 원소를 [#ffaf00]합성하면 [#00ff00]{1} [#ffaf00]개의 다음 레벨 원소\n"
+  - key: IDS_ELEMENT_UPGRADE_SUCCESS
+    text: 업그레이드 성공! 원소가 다음 레벨로 업그레이드 되었습니다!
+  - key: IDS_ELEMENT_UPGRADE_FAIL
+    text: 업그레이드 실패! 원소가 파괴되었습니다.
+  - key: IDS_BUTTON_CONTINUE
+    text: 계속
+  - key: IDS_GAMECENTER_CONNECTION_DISCONNECTED
+    text: GameCenter와의 연결이 끊어짐.
+  - key: IDS_ANDROID_1
+    text: Glu 크레딧이 부족합니다. 추가로 구매하시겠습니까?
+  - key: IDS_ANDROID_2
+    text: '{0} Glu 크레딧을 구매하시겠습니까?'
+  - key: IDS_ANDROID_3
+    text: Glu 크레딧을 사용하면 성공 확률이 100%
+  - key: IDS_ANDROID_4
+    text: '이터니티 워리어 2를 평가하고 무료로 5 Glu 크레딧을 얻으세요! '
+  - key: IDS_ANDROID_5
+    text: 설정
+  - key: IDS_ANDROID_6
+    text: Glu 크레딧을 사용하여 현재 레벨보다 높은 스킬 업그레이드를 잠금 해제하십시오.
+  - key: IDS_ANDROID_7
+    text: Glu 크레딧을 사용하면 반드시 무기 업그레이드에 성공합니다.
+  - key: IDS_ANDROID_8
+    text: '{0} Glu 크레딧'
+  - key: IDS_ANDROID_9
+    text: Glu 크레딧 팩 1
+  - key: IDS_ANDROID_10
+    text: Glu 크레딧 팩 2
+  - key: IDS_ANDROID_11
+    text: Glu 크레딧 팩 3
+  - key: IDS_ANDROID_12
+    text: 무료 Glu 크레딧
+  - key: IDS_ANDROID_13
+    text: Glu 크레딧 보상!!!
+  - key: IDS_ANDROID_14
+    text: Glu 크레딧 가방
+  - key: IDS_ANDROID_15
+    text: '<GAME NAME>를 평가하고 5 Glu 크레딧을 받으세요!'
+  - key: IDS_ANDROID_16
+    text: Glu 크레딧 가방 {0}개 수집
+  - key: IDS_ANDROID_17
+    text: Glu 크레딧 가방 {0}개 수집
+  - key: IDS_ANDROID_18
+    text: Glu 크레딧 + {0}
+  - key: IDS_ANDROID_19
+    text: 새 버전으로 플레이할 수 있습니다! 지금 Google Play에서 다운로드하세요!
+  - key: IDS_ANDROID_20
+    text: 연결 중입니다. 잠시만 기다려 주십시오…
+  - key: IDS_ANDROID_21
+    text: 구매에 실패했습니다.
+  - key: IDS_ANDROID_22
+    text: 구매에 실패했습니다.
+  - key: IDS_ANDROID_23
+    text: ≥≤$¥£€
+  - key: IDS_ANDROID_24
+    text: 잠시 시간을 내어 좋은 평가를 내려주세요!
+  - key: IDS_ANDROID_25
+    text: 새 버전으로 플레이할 수 있습니다! 지금 상점에서 다운로드하세요!
+  - key: IDS_ANDROID_26
+    text: 알림
+  - key: IDS_ANDROID_27
+    text: '<GAME NAME> 중요한 메시지를 보낼 수 있도록 허용하시겠습니까?'
+  - key: IDS_ANDROID_28
+    text: 아니오
+  - key: IDS_ANDROID_29
+    text: 게임 종료
+  - key: IDS_ANDROID_30
+    text: 게임을 종료하시겠습니까?
+  - key: IDS_ANDROID_31
+    text: 종료
+  - key: IDS_ANDROID_32
+    text: 아니오
+  - key: IDS_POPUP_FRIEND_QUIT_GAME
+    text: 친구가 게임에서 나갔습니다!
+  - key: IDS_ALL_LEVEL_CLEARED
+    text: 구역 클리어!
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_HALLOWEEN1
+    text: 불타는 빗자루
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_HALLOWEEN2
+    text: 할로윈 데빌 삼지창
+  - key: IDS_NAME_DAS_WARRIOR_12MM
+    text: 할로윈 호박 발광추
+  - key: IDS_NAME_DAS_WARRIOR_13MM
+    text: 할로윈 호박 자홍추
+  - key: IDS_NAME_ARMOR_DA_WARRIOR10
+    text: 할로윈 비갑
+  - key: IDS_NAME_ARMOR_DB_WARRIOR10
+    text: 할로윈 흉갑
+  - key: IDS_NAME_ARMOR_DH_WARRIOR10
+    text: 할로윈 호박 투구
+  - key: IDS_NAME_ARMOR_DS_WARRIOR10
+    text: 할로윈 견갑
+  - key: IDS_NAME_ARMOR_DH_WARRIOR11
+    text: 워리어 스타일
+  - key: IDS_JIANGNAN_STYLE_WEAPON_CONPARE
+    text: '댄스 스킬 추가됨 (일시적으로 무적) '
+  - key: IDS_JIANGNAN_STYLE_DESCRIPTION
+    text: 새로운 아이템 워리어 스타일과 함께 댄스를 즐기세요!
+  - key: IDS_BONUS_DOUBLE_COINS
+    text: 더블 코인 인센티브
+  - key: IDS_BONUS_DOUBLE_COINS_CHOOSE_TOWER
+    text: 아무 던젼이나 타워를 선택해도 더블 코인 인센티브가 획득 가능
+  - key: IDS_NAME_ARMOR_DL_WARRIOR10
+    text: 할로윈 퇴갑
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD_DRAGON_D
+    text: Dragon Slayer
+  - key: IDS_NAME_ELEMENT_DRAGON
+    text: Dragon Element
+  - key: IDS_DRAGON_TITTLE_0
+    text: 스케일 시커
+  - key: IDS_DRAGON_TITTLE_1
+    text: 스케일 헌터
+  - key: IDS_DRAGON_TITTLE_2
+    text: 스케일 브레이커
+  - key: IDS_DRAGON_TITTLE_3
+    text: 웜 시커
+  - key: IDS_DRAGON_TITTLE_4
+    text: 웜 헌터
+  - key: IDS_DRAGON_TITTLE_5
+    text: 웜 슬레이어
+  - key: IDS_DRAGON_TITTLE_6
+    text: 드래곤 헌터
+  - key: IDS_DRAGON_TITTLE_7
+    text: 드래곤 슬레이어
+  - key: IDS_DRAGON_TITTLE_8
+    text: 드래곤 로드
+  - key: IDS_DRAGON_TITTLE_9
+    text: 빅 드래곤 로드
+  - key: IDS_DRAGON_POINT_TITLE
+    text: 명성치
+  - key: IDS_DRAGON_POINT_SUMMARY
+    text: '명성치:'
+  - key: IDS_DRAGON_LEVEL_INFO
+    text: 드래곤이 잠들어 있는 곳! 최강의 적에 맞서 싸우십시오!드래곤 원소를 모아 가장 강력한 무기와 방어구로 업그레이드 하십시오.드래곤을 처치하고 명성치를 획득하십시오.명성치를 모아 칭호와 보상을 얻으십시오.
+  - key: IDS_LOADING_REMIND_13
+    text: 멀티플레이 모드에서 더 많은 명성치를 얻으십시오.
+  - key: IDS_LOADING_REMIND_14
+    text: 장비의 최대 성능을 확인할 수 있습니다.
+  - key: IDS_LOADING_REMIND_15
+    text: 업그레이드시 예상 최대 성능을 확인할 수 있습니다.
+  - key: IDS_MAP_TOWER5
+    text: 드래곤 둥지
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV1
+    text: 그린 드래곤
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV2
+    text: 블루 드래곤
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV3
+    text: 레드 드래곤
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV4
+    text: 화이트 드래곤
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV5
+    text: 블랙 드래곤
+  - key: IDS_DRAGON_FIGHT_WARNING_1
+    text: 드래곤이 크리스탈에 의해 보호받고 있습니다! 힘의 근원인 크리스탈을 부수십시오!
+  - key: IDS_DRAGON_FIGHT_WARNING_2
+    text: 드래곤이 약해졌습니다! 회복하기 전에 공격하십시오!
+  - key: IDS_DRAGON_FIGHT_WARNING_3
+    text: '드래곤이 돌아오기 전에 모든 몬스터를 없애십시오! '
+  - key: IDS_DRAGON_FIGHT_WARNING_4
+    text: 드래곤이 돌아왔습니다! 드래곤의 분노에 맞서 싸우십시오!
+  - key: IDS_QUEST_KILL_DRAGON_1
+    text: 그린 드래곤 처치하기
+  - key: IDS_QUEST_KILL_DRAGON_2
+    text: 블루 드래곤 처치하기
+  - key: IDS_QUEST_KILL_DRAGON_3
+    text: 레드 드래곤 처치하기
+  - key: IDS_QUEST_KILL_DRAGON_4
+    text: 화이트 드래곤 처치하기
+  - key: IDS_QUEST_KILL_DRAGON_5
+    text: 블랙 드래곤 처치하기
+  - key: IDS_NAME_ARMOR_DH_WARRIOR11_70
+    text: 웜 슬레이어 투구
+  - key: IDS_NAME_ARMOR_DS_WARRIOR11
+    text: 웜 슬레이어 견갑
+  - key: IDS_NAME_ARMOR_DB_WARRIOR11
+    text: 웜 슬레이어 요대
+  - key: IDS_NAME_ARMOR_DA_WARRIOR11
+    text: 웜 슬레이어 비갑
+  - key: IDS_NAME_ARMOR_DL_WARRIOR11
+    text: 웜 슬레이어 대퇴갑
+  - key: IDS_NAME_DAS_WARRIOR_13SS
+    text: 드래곤 브레이커
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_DRAGON_AXE1
+    text: 드래곤 킬러
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_12_XMAS
+    text: 겨울용 모자
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_XMAS_AXE1
+    text: 사탕 분쇄기
+  - key: IDS_NAME_DAS_WARRIOR_14rr
+    text: 지옥의 종
+  - key: IDS_RENOWN_UNLOCK_TITLE
+    text: 새로운 칭호가 잠금 해제되었습니다!
+  - key: IDS_RENOWN_UNLOCK_DESCRIPTION
+    text: 새로운 칭호와 명성을 얻기에 충분한 명성치를 모았습니다!
+  - key: IDS_RENOWN_CURRENT
+    text: '현재 명성치:'
+  - key: IDS_MAX
+    text: 최고
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE8
+    text: 태극 수정 도끼
+  - key: IDS_NAME_DAS_WARRIOR_12SS
+    text: 태극 쌍검
+  - key: IDS_SHOP_DRAGON_WEAPON_UNLOCK
+    text: '{0} \n처치하기'
+  - key: IDS_RECOMMEND_ARMOR
+    text: 추천 방어구
+  - key: IDS_RECOMMEND_WEAPON_ENTER_STAGE
+    text: 적들을 해치울 수 있도록 더 강력한 무기를 획득하십시오!
+  - key: IDS_RECOMMEND_ARMOR_LEAVE_STAGE
+    text: 방어력을 높일 수 있는 새로운 갑옷을 획득하십시오!
+  - key: IDS_RECOMMEND_HP_LEAVE_STAGE
+    text: '긴급한 상황에서 체력 포션이 도움이 될 것입니다! '
+  - key: IDS_RECOMMEND_RP_LEAVE_STAGE
+    text: 전투에서 승리를 이끌 수 있도록 더 많인 분노 포션을 획득하십시오!
+  - key: IDS_UPGRADE_ELEMENT_FREE
+    text: ' & 원소 무료로 제공'
+  - key: IDS_UPGRADE_ALL
+    text: 모두 업그레이드
+  - key: IDS_RECOMMEND_USE_HC_UPGRADE
+    text: 보석을 사용하여 원소 소비 없이 업그레이드에 백프로 성공하십시오!
+  - key: IDS_THANK_FOR_PAYING
+    text: 지원해 주셔서 감사합니다!
+  - key: IDS_THANK_INTRODUCTION_FANCY_HAT
+    text: '이 스페셜 투구는 각 전투에서 무료로 한 번 부활할 수 있는 기회를 제공합니다. 당신을 위해 준비했습니다! '
+  - key: IDS_INTRODUCTION_FANCY_HAT
+    text: 각 전투당 한 회에 한하여 치명타 공격을 당한 후에 체력의10%를 자동으로 회복
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_13_FANCY_HAT
+    text: 인내의 투구
+  - key: IDS_CHEST_KEY
+    text: 보물 상자의 열쇠
+  - key: IDS_CHEST_TUTORIAL
+    text: 잠겨있는 보물 상자를 여십시오!
+  - key: IDS_NAME_IAP_SPECIAL1
+    text: 스페셜 보석 팩 1
+  - key: IDS_NAME_IAP_SPECIAL2
+    text: 스페셜 보석 팩 2
+  - key: IDS_NAME_IAP_SPECIAL3
+    text: 스페셜 보석 팩 3
+  - key: IDS_NAME_IAP_SPECIAL4
+    text: 스페셜 보석 팩 4
+  - key: IDS_NAME_IAP_SPECIAL5
+    text: 스페셜 보석 팩 5
+  - key: IDS_PRIVACY_BUTTON
+    text: 개인 보호 정책/ 이용 약관
+  - key: IDS_GIFT_POPUP_TEXT
+    text: '받은 선물:'
+  - key: IDS_IAP_CARD_GIFT
+    text: "무료\n선물"
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_FANCY_HAT_GENERAL
+    text: 장수의 투구
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_FANCY_HAT_JINGU
+    text: 황금 서클렛
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_FANCY_HAT_WHITEHAIR
+    text: 백발
+  - key: IDS_INFO_FANCYHAT_WHITEHAIR
+    text: 모든 체력 토템에서 분노 50% 회복 가능
+  - key: IDS_INFO_FANCYHAT_JINGU
+    text: 총 분노의 30% 가 추가됨
+  - key: IDS_INFO_FANCYHAT_GENERAL
+    text: 치명타시 분노 +1 획득
+  - key: IDS_RECOMMEND_IAP_POPUP_TIME_LIMIT
+    text: '1회 한정! 지금 바로 구매하시면 보석을 20% 추가로 지급!     '
+  - key: IDS_QUEST_FINISH_FLOOR5
+    text: 잊혀진 무덤을 클리어 하십시오
+  - key: IDS_QUEST_FINISH_HINT
+    text: '클리어 한 퀘스트 수: {0}'
+  - key: IDS_UPGRADE_RATE_LOW
+    text: .
+  - key: IDS_UPGRADE_RATE_FULL
+    text: .
+  - key: IDS_UPGRADE_RATE_ALL
+    text: .
+  - key: IDS_UPGRADE_ELEMENT_PROMPT
+    text: '필요한 원소 수: {0}'
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_DRAGON_SPEAR
+    text: 드레곤 스피어
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SNAKE_SPEAR
+    text: 스네이크 스피어
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SNAKE_SWORD
+    text: 피톤 소드
+  - key: IDS_NAME_IAP_SPECIAL6
+    text: 스페셜 보석 팩 6
+  - key: IDS_NAME_IAP_SPECIAL7
+    text: 스페셜 보석 팩 7
+  - key: IDS_NAME_IAP_SPECIAL8
+    text: 스페셜 보석 팩 8
+  - key: IDS_NAME_BOSS_RUSH_WAVE_START
+    text: '{0}웨이브 시작'
+  - key: IDS_NAME_BOSS_RUSH_REWARD
+    text: '보상:'
+  - key: IDS_NAME_BOSS_RUSH_REMAIN
+    text: 참여 횟수
+  - key: IDS_NAME_BOSS_RUSH_DESCRIPTION
+    text: 진정한 워리어에 도전하세요! 각 층마다 도전하여 위대한 보상을 받으세요! 매층마다 하루에 두번씩 도전할 기회가 주어집니다.
+  - key: IDS_NAME_BOSS_RUSH_TIMER
+    text: 웨이브 타임 카운트 다운
+  - key: IDS_NAME_BOSS_RUSH_TIME_OVER
+    text: 시간 초과!
+  - key: IDS_NAME_BOSS_RUSH_LOOT
+    text: '패배시 잃게되는것 :'
+  - key: IDS_NAME_BOSS_RUSH_ADD_TIME
+    text: 추가 시간
+  - key: IDS_NAME_SETTING_EQUIPMENT_DISPLAY
+    text: '아이템 표시:'
+  - key: IDS_NAME_ARMOR_DS_WARRIOR12
+    text: 장군의 어깨 방어구
+  - key: IDS_NAME_ARMOR_DB_WARRIOR12
+    text: 장군의 벨트
+  - key: IDS_NAME_ARMOR_DA_WARRIOR12
+    text: 장군의 손목 방어구
+  - key: IDS_NAME_ARMOR_DL_WARRIOR12
+    text: 장군의 부츠
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_12
+    text: 장군의 창
+  - key: IDS_LOADING_REMIND_16
+    text: 보스 러쉬 모드에 매일 도전하여 보너스를 획득하세요!
+  - key: IDS_ARENA_FLOOR1
+    text: 보스 러쉬 1
+  - key: IDS_ARENA_FLOOR2
+    text: 보스 러쉬 2
+  - key: IDS_ARENA_FLOOR3
+    text: 보스 러쉬 3
+  - key: IDS_ARENA_FLOOR4
+    text: 보스 러쉬 4
+  - key: IDS_MBOX_NAME
+    text: 신비로운 상자
+  - key: IDS_MBOX_DESCRIPTION
+    text: '획득 가능 아이템 목록:'
+  - key: IDS_SHOP_AD_WARRIOR_AXE_MBOX_P_80
+    text: 신비의 액스
+  - key: IDS_SHOP_DA_WARRIOR_MBOX_P_80
+    text: 신비의 팔방어구
+  - key: IDS_SHOP_DB_WARRIOR_MBOX_P_80
+    text: 신비의 벨트
+  - key: IDS_SHOP_DH_WARRIOR_MBOX_P_80
+    text: 신비의 투구
+  - key: IDS_SHOP_DL_WARRIOR_MBOX_P_80
+    text: 신비의 다리방어구
+  - key: IDS_SHOP_DS_WARRIOR_MBOX_P_80
+    text: 신비의 어깨방어구
+  - key: IDS_MBOX_IAP_HC
+    text: .
+  - key: IDS_MBOX_IAP_SC
+    text: .
+  - key: IDS_MBOX_OPEN1
+    text: '1회 열기 '
+  - key: IDS_MBOX_OPEN5
+    text: 3회 열기
+  - key: IDS_DAILY_QUEST
+    text: 오늘의 퀘스트
+  - key: IDS_MBOX_WAITING
+    text: 여는중..
+  - key: IDS_REWARD_BOSS_RUSH
+    text: 보상
+  - key: IDS_EXP
+    text: 경험치
+  - key: IDS_MBOX_NAME_2
+    text: .
+  - key: IDS_QUEST_FLOOR_CLEAR_BOSS_RUSH
+    text: '{0} 개의 스테이지 클리어 (보스 러쉬)'
+  - key: IDS_NAME_COINS_PROMOTION
+    text: 코인
+  - key: IDS_BUTTON_STORY
+    text: 스토리
+  - key: IDS_BUTTON_BATTLE
+    text: PvP
+  - key: IDS_MBOX_GIVE_UP_INFO
+    text: 현재의 보상을 포기하고 {0}젬으로 재시도하거나, 현재의 보상을 획득할 수 있습니다.
+  - key: IDS_MBOX_GIVE_UP
+    text: "{0}젬으로\n재시도"
+  - key: IDS_MBOX_GET_REWARD
+    text: 보상 받기
+  - key: IDS_MBOX_OFF
+    text: "50% \n할인"
+  - key: IDS_MBOX_GET_REWARD_INFO
+    text: 보상
+  - key: IDS_RECOMMENDED_LEVEL
+    text: '추천 레벨: {0}이상'
+  - key: IDS_LEVEL_SELECT_NORMAL_MODE_NAME
+    text: 노멀 모드
+  - key: IDS_LEVEL_SELECT_HARD_MODE_NAME
+    text: 하드 모드
+  - key: IDS_LEVEL_SELECT_SWITCH_MODE
+    text: 하드
+  - key: IDS_LEVEL_SELECT_SWITCH_MODE_NORMAL
+    text: 노멀
+  - key: IDS_LEVEL_SELECT_MULTIPLE_COINS
+    text: 코인 {0}% 개
+  - key: IDS_LEVEL_SELECT_MULTIPLE_EXP
+    text: 경험치 {0}%
+  - key: IDS_LEVEL_SELECT_MULTIPLE_RENOWN
+    text: 명성치 {0}%
+  - key: IDS_LEVEL_SELECT_MULTIPLE_GEMS
+    text: 보석 {0} %개
+  - key: IDS_NAME_ARMOR_DA_WARRIOR18
+    text: 악마의 팔 방어구
+  - key: IDS_NAME_ARMOR_DB_WARRIOR18
+    text: 악마의 벨트
+  - key: IDS_NAME_ARMOR_DH_WARRIOR18
+    text: 악마의 투구
+  - key: IDS_NAME_ARMOR_DL_WARRIOR18
+    text: 악마의 레깅스
+  - key: IDS_NAME_ARMOR_DS_WARRIOR18
+    text: 악마의 어깨 방어구
+  - key: IDS_QUEST_FINISH_FLOOR_HARD1
+    text: 언데드의 첨탑을 완료하세요. (하드 모드)
+  - key: IDS_QUEST_FINISH_FLOOR_HARD2
+    text: 전율의 은신처를 완료하세요. (하드 모드)
+  - key: IDS_QUEST_FINISH_FLOOR_HARD3
+    text: 거미의 둥지를 완료하세요. (하드 모드)
+  - key: IDS_QUEST_FINISH_FLOOR_HARD4
+    text: 지옥의 불길을 완료하세요. (하드 모드)
+  - key: IDS_QUEST_FINISH_FLOOR_HARD5
+    text: 잊혀진 무덤을 완료하세요. (하드 모드)
+  - key: IDS_QUEST_FLOOR_CLEAR_HARD
+    text: '{0}층을 완료하세요. (하드 모드)'
+  - key: IDS_HARD_MODE_UNLOCK
+    text: 하드 모드를 해제하셨습니다!
+  - key: IDS_RECOMMENDED_LEVEL_IN_DUNGEON
+    text: "추천 레벨\n{0}이상"
+  - key: IDS_AIRPLAY_DIRECTION_KEY
+    text: 메뉴 이동
+  - key: IDS_AIRPLAY_CONFIRM_KEY
+    text: 확인
+  - key: IDS_IAP_CARD_AMOUNT_HC
+    text: '총: {0} 보석'
+  - key: IDS_IAP_CARD_AMOUNT_SC
+    text: '총: {0} 코인'
+  - key: IDS_CH
+    text: 중국
+  - key: IDS_SERVER_IN_MAINTENANCE
+    text: "Server in\nMaintenance"
+  - key: IDS_PVP_PERSONAL_RANK
+    text: 리더보드
+  - key: IDS_PVP_PERSONAL_RANK_POINTS
+    text: 배틀 포인트
+  - key: IDS_PERSONAL_POWER_POINTS
+    text: 무력 순위
+  - key: IDS_PVP_REWARD_10_TIMES
+    text: 일일 보상
+  - key: IDS_PVP_BATTLE_TIMES
+    text: PvP 배틀 합계
+  - key: IDS_PVP_WINNING_RATE
+    text: 승률
+  - key: IDS_PVP_BATTLE_START
+    text: 배틀
+  - key: IDS_PVP_LOBBY
+    text: 토너먼트
+  - key: IDS_PVP_PERSONAL_RANK_CHECK
+    text: 보기
+  - key: IDS_PVP_GET_DAILY_REWARD
+    text: 일일 보상 받기
+  - key: IDS_PVP_CANCEL
+    text: 취소
+  - key: IDS_PVP_CONNECTING
+    text: 연결중…
+  - key: IDS_PVP_SEARCHING
+    text: 검색중…
+  - key: IDS_PVP_ROTTEN_POPUP
+    text: '환영합니다! 금일 배틀 포인트를 드립니다! '
+  - key: IDS_POPUP_FREEGEMS
+    text: 무료 보석을 받으세요!
+  - key: IDS_BUTTON_OFFERS
+    text: 특별 할인
+  - key: IDS_BUTTON_VIDEOS
+    text: 비디오 보기
+  - key: IDS_PVP_ADD_ENERGY
+    text: +
+  - key: IDS_PVP_BATTLE_ENERGY
+    text: 배틀 에너지
+  - key: IDS_PVP_ONE_ON_ONE
+    text: 1대1
+  - key: IDS_PVP_LAST_WEEK
+    text: 지난주
+  - key: IDS_PVP_THIS_WEEK
+    text: 이번주
+  - key: IDS_PVP_TOP_REWARD
+    text: 1위 보상
+  - key: IDS_PVP_RESET_TIME
+    text: '토너먼트 종료:'
+  - key: IDS_PVP_RANKING
+    text: 랭크
+  - key: IDS_PVP_RANK_REWARD
+    text: 보상
+  - key: IDS_PVP_MELEE4
+    text: 밀리
+  - key: IDS_PVP_SERVER_DOWN
+    text: 서버를 점검 중입니다.
+  - key: IDS_PVP_NAME
+    text: 이름
+  - key: IDS_PVP_COUNT_DOWN_H_M
+    text: '{0:D2}시간 :{1:D2}분'
+  - key: IDS_PVP_COUNT_DOWN_M_S
+    text: '{0:D2}분 :{1:D2}초'
+  - key: IDS_PVP_RANK_PERSENT
+    text: '#(상위 {0}%)'
+  - key: IDS_PVP_REWARD_VALUE100
+    text: 상위{0}위의 유저는 {1}~{2}개의 보석을 받게 됩니다.
+  - key: IDS_PVP_REWARD_VALUE30
+    text: 상위{0}%의 유저는 {1}개의 보석을 받게 됩니다.
+  - key: IDS_PLAYER_NAME_GC_LOGIN
+    text: PvP 리더보드에 등록되시려면 게임센터에 로그인하셔야 합니다.
+  - key: IDS_PLAYER_NAME_GC_USED
+    text: 게임센터 계정이 기록과 다릅니다. 계정을 변경하여 다시 시도해 주세요.
+  - key: IDS_PLAYER_NAME_GC_CONFIRM
+    text: 현재의 게임센터 계정이 앞으로 계속 PvP 리더보드에서 사용됩니다. 진행하시겠습니까?
+  - key: IDS_PVP_DAILY_REWARD_POPUP
+    text: 환영합니다! 일일 보상으로 50 배틀 포인트를 드립니다!
+  - key: IDS_PVP_RANK_REWARD_POPUP
+    text: '지난 토너먼트의 보상입니다:'
+  - key: IDS_PVP_ADD_ENERGY_POPUP
+    text: '{0}개의 보석으로 배틀 포인트를 충전하시겠습니까?'
+  - key: IDS_PVP_LOBBY_CONNECTING
+    text: 로비로 이동중
+  - key: IDS_PVP_GET_RANK
+    text: 랭크 정보 수신중
+  - key: IDS_PVP_GET_PLAYER_INFO
+    text: 유저 정보 확인중
+  - key: IDS_PVP_GET_REWARD
+    text: 받기
+  - key: IDS_PVP_NEXT_LEVEL
+    text: 다음 레벨
+  - key: IDS_PVP_BATTLE_TIMES_REWARD
+    text: 배틀 보상
+  - key: IDS_PVP_TOURNAMENT_END
+    text: 토너먼트가 종료되었습니다.
+  - key: IDS_PVP_TIMES
+    text: '{0} 회'
+  - key: IDS_PVP_COME_AG
+    text: 내일 시작
+  - key: IDS_PVP_SUMMARY_ROUND
+    text: 라운드 {0}
+  - key: IDS_PVP_SUMMARY_ROUND_FINISH
+    text: 라운드 {0} 종료!
+  - key: IDS_PVPSUMMWIN
+    text: 승
+  - key: IDS_PVPSUMMLOSE
+    text: 패
+  - key: IDS_PVPSUMMDRAW
+    text: 무
+  - key: IDS_PVPSUMMTITLE
+    text: 결과
+  - key: IDS_PVPSUMMRETURN
+    text: 계속
+  - key: IDS_PVPSUMMNOTAVAILABLE
+    text: 확인 불가
+  - key: IDS_PVPSUMMBATTLEFINISHED
+    text: 배틀 종료!
+  - key: IDS_PVPSUMMLBLRANKSCORE
+    text: 배틀 포인트
+  - key: IDS_PVPSUMMLBLRANKSCORECHANGE
+    text: 포인트
+  - key: IDS_PVPSUMMLBLPOWERSCORE
+    text: 무력 순위
+  - key: IDS_PVPSUMMBANNERSTART
+    text: 배틀 시작!
+  - key: IDS_PVPSUMMBANNEREND
+    text: 배틀 종료!
+  - key: IDS_PVP_TOP_REWARD_30
+    text: 상위{0}%
+  - key: IDS_PVP_PRACTICE_LOBBY
+    text: 연습
+  - key: IDS_PVP_PRACTICE_HINT_NOGC
+    text: 게임센터에 로그인 후 토너먼트에 참여하여 매력적인 보상들을 획득하세요!
+  - key: IDS_PVP_PRACTICE_HINT_JB
+    text: 탈옥한 기기로는 연습 게임만 이용하실 수 있습니다.
+  - key: IDS_PVP_PRACTICE_HINT_GC
+    text: 주간 토너먼트에 참여하여 매력적인 보상들과 보석을 획득하세요!
+  - key: IDS_PVP_GC_INVITE
+    text: 친구에게 도전
+  - key: IDS_PVP_NO_ENERGY
+    text: 에너지가 부족합니다!
+  - key: IDS_YOUR_OPPONENT
+    text: 상대
+  - key: IDS_BUFF_ADD_HP
+    text: 체력 즉시 회복
+  - key: IDS_BUFF_ADD_RP
+    text: 분노 즉시 회복
+  - key: IDS_BUFF_ADD_ATT
+    text: 일시적 공격력 증가
+  - key: IDS_BUFF_ADD_DEF
+    text: 일시적 방어력 증가
+  - key: IDS_BUFF_DE_ATT
+    text: 일시적 공격력 감소
+  - key: IDS_BUFF_DE_DEF
+    text: 일시적 방어력 감소
+  - key: IDS_BUFF_DE_SPEED
+    text: 일시적 이동속도 감소
+  - key: IDS_BUFF_FAST
+    text: 일시적 이동속도 증가
+  - key: IDS_BUFF_FIRE
+    text: 지속적 화염 데미지
+  - key: IDS_BUFF_ADD_HP_DUR
+    text: 지속적 체력 회복
+  - key: IDS_BUFF_ADD_RP_DUR
+    text: 지속적 분노 회복
+  - key: IDS_BUFF_DE_RP_DUR
+    text: 지속적 분노 감소
+  - key: IDS_BUFF_ICE
+    text: 일시적 빙결
+  - key: IDS_BUFF_AVATAR
+    text: 일시적으로 강하게 만든다
+  - key: IDS_POPUP_MAINMENUPVP
+    text: 지금 나가시면 배틀에서 패배하게 되며, 배틀 포인트를 잃게 됩니다. 정말 나가시겠습니까?
+  - key: IDS_POPUP_MAINMENUPVE
+    text: 포기하시겠습니까? 수집한 노획물을 모두 잃게 됩니다.
+  - key: IDS_NAME_ARMOR_DH_WARRIOR1_FANCYHAT
+    text: 챔피언 투구 1
+  - key: IDS_NAME_ARMOR_DH_WARRIOR2_FANCYHAT
+    text: 챔피언 투구 2
+  - key: IDS_NAME_ARMOR_DH_WARRIOR3_FANCYHAT
+    text: 챔피언 투구 3
+  - key: IDS_NAME_ARMOR_DH_WARRIOR4_FANCYHAT
+    text: 챔피언 투구 4
+  - key: IDS_NAME_ARMOR_DH_WARRIOR6_FANCYHAT
+    text: 챔피언 투구 5
+  - key: IDS_NAME_ARMOR_DH_WARRIOR7_FANCYHAT
+    text: 챔피언 투구 6
+  - key: IDS_NAME_ARMOR_DH_WARRIOR8_FANCYHAT
+    text: 챔피언 투구 7
+  - key: IDS_NAME_ARMOR_DH_WARRIOR18_FANCYHAT
+    text: 챔피언 투구 8
+  - key: IDS_PVP_UNLOCK_GC
+    text: 온라인 기록에서 게임센터 계정 연결을 끊으시겠습니까?
+  - key: IDS_PVP_UNLOCK_GC_BUTTON
+    text: 게임센터 계정 연결 끊기
+  - key: IDS_PVP_DAILY_REWARD10_TIMES
+    text: 회
+  - key: IDS_PVP_GC_LOBBY
+    text: ' (PVP)'
+  - key: IDS_PVP_TOURNAMENT_START
+    text: '다음 토너먼트:'
+  - key: IDS_PVP_RANK_REWARD_POPUP_TITTLE
+    text: 축하합니다!
+  - key: IDS_PVP_RANK_REWARD_POPUP_CONTENT
+    text: 토너먼트 {0}위를 차지하셨습니다!
+  - key: IDS_PVP_GC_UNBIND_SUCCESS
+    text: 연결 끊기 성공!
+  - key: IDS_PVP_PRACTICE_QUIT_POPUP
+    text: 지금 나가시면 항복하게 됩니다. 정말 나가시겠습니까?
+  - key: IDS_BUFF_ADD_HP_IG
+    text: '[#7fff00]체력 회복[#ffffff] 효과 적용!'
+  - key: IDS_BUFF_ADD_RP_IG
+    text: '[#7fff00]분노 회복[#ffffff] 효과 적용!'
+  - key: IDS_BUFF_ADD_ATT_IG
+    text: '[#7fff00]공격력 증가[#ffffff] 효과 적용!'
+  - key: IDS_BUFF_ADD_DEF_IG
+    text: '[#7fff00]방어력 증가[#ffffff] 효과 적용!'
+  - key: IDS_BUFF_DE_ATT_IG
+    text: '[#ff0000]공격력 감소[#ffffff] 효과 적용!'
+  - key: IDS_BUFF_DE_DEF_IG
+    text: '[#ff0000]방어력 감소[#ffffff] 효과 적용!'
+  - key: IDS_BUFF_DE_SPEED_IG
+    text: '[#ff0000]이동속도 감소[#ffffff] 효과 적용!'
+  - key: IDS_BUFF_FAST_IG
+    text: '[#7fff00]이동속도 증가[#ffffff] 효과 적용!'
+  - key: IDS_BUFF_FIRE_IG
+    text: '[#ff0000]화상[#ffffff] 효과 적용!'
+  - key: IDS_BUFF_ADD_HP_DUR_IG
+    text: '[#7fff00]체력의 우물[#ffffff] 효과 적용!'
+  - key: IDS_BUFF_ADD_RP_DUR_IG
+    text: '[#7fff00]분노의 우물[#ffffff] 효과 적용!'
+  - key: IDS_BUFF_ICE_IG
+    text: '[#ff0000]동상[#ffffff] 효과 적용!'
+  - key: IDS_BUFF_AVATAR_IG
+    text: '[#7fff00]거인[#ffffff] 효과 적용!'
+  - key: IDS_PVP_SERVER_UNABLE
+    text: 토너먼트 서버에 연결할 수 없습니다. 잠시 후에 재시도 해주세요.
+  - key: IDS_RANK_BATTLE_TIMES
+    text: '오늘의 배틀:'
+  - key: IDS_RANK_BATTLE_TOTAL
+    text: '총 배틀:'
+  - key: IDS_RANK_BATTLES_DES
+    text: 더 많은 토너먼트 배틀에 참여하여 고급 보상을 획득하세요!
+  - key: IDS_PVP_DAILY_REWARD_NEXT_LEVEL
+    text: '다음 보상까지 남은 배틀:'
+  - key: IDS_PVP_DAILY_REWARD_NEXT_REWARD
+    text: '다음 레벨 보상:'
+  - key: IDS_PVP_RANK_REWARD_BTN
+    text: 보상 받기
+  - key: IDS_PVP_GC_NAME_ERROR
+    text: 이름 확인 에러
+  - key: IDS_PVPLOADTUTORIAL
+    text: "회피 스킬은 모든 공격을 피합니다. \n하지만 자주 사용하면 스태미너를 빠르게 잃을 수 있습니다."
+  - key: IDS_USER_ID
+    text: 'ID:'
+  - key: IDS_PVPSUMMWIN_INGAME
+    text: 승
+  - key: IDS_PVPSUMMLOSE_INGAME
+    text: 패
+  - key: IDS_PVP_SUMMARY_ROUND_INGAME
+    text: 라운드 {0}
+  - key: IDS_PVP_RANK_TOTAL
+    text: 전체순위
+  - key: IDS_PVP_RANK_MBOX_FREE
+    text: '{0} 무료 스핀'
+  - key: IDS_PVP_RANK_MBOX_FREE_POPUP
+    text: '{0} 무료 스핀'
+  - key: IDS_MBOX_FREE_BUTTON_LEFT
+    text: '{0} 번 남음'
+  - key: IDS_MBOX_FREE_BUTTON_FREE
+    text: 무료 스핀
+  - key: IDS_PVP_VERSION_UPDATE
+    text: PvP를 하기 위해서는 최신 버전으로 업데이트 하시기 바랍니다.
+  - key: IDS_ICLOUD_LOAD_CD
+    text: 최종 기록을 불러오기 위해서는 {0} 시간을 기다려야 합니다.
+  - key: IDS_BUTTON_MATCH
+    text: 매치
+  - key: IDS_PVP_TOTAL_REQUIRE
+    text: '필수:'
+  - key: IDS_PVE_LOBBY_MATCH_INTRO
+    text: 비슷한 레벨의 유저끼리만 대결이 가능합니다.
+  - key: IDS_PVP_GET_ALLTIMEREWARD
+    text: 보상을 받는 중….
+  - key: IDS_PVP_RECEIVED_ALLTIMEREWARD
+    text: 보상이 지급 되었습니다.
+  - key: IDS_PVP_GETFAILED_ALLTIMEREWARD
+    text: 보상 지급 실패
+  - key: IDS_PVPSUMMLBLSTREAKBONUS
+    text: 연속 승리 보너스
+  - key: IDS_PVPSTREAKCOUNT
+    text: '연승 횟수: {0}'
+  - key: IDS_DATA_INVALID_POPUP
+    text: '캐릭터 정보에서 이상이 발견되었습니다. '
+  - key: IDS_LOADING_POWER_RATING
+    text: 당신의 "무력 순위"는 캐릭터의 레벨과 장비의 등급을 기준으로 매겨집니다.
+  - key: IDS_PVP_PERSONAL_RANK_LOBBY
+    text: 리더보드
+  - key: IDS_PVP_GETSERVERDATA
+    text: 연결 중입니다. 잠시만 기다려 주십시오…
+  - key: IDS_GET_SERVER_TIME_ERROR
+    text: 이 기능은 인터넷 연결이 필요합니다.
+  - key: IDS_HC_FULL
+    text: 당신은 너무 많은 보석을 가지고 있습니다. 새 아이템을 구입하거나 무기를 업그레이드 하세요!
+  - key: IDS_NAME_ARMOR_DA_WARRIOR16
+    text: 도살자의 비갑
+  - key: IDS_NAME_ARMOR_DB_WARRIOR16
+    text: 도살자의 요대
+  - key: IDS_NAME_ARMOR_DH_WARRIOR16
+    text: 도살자의 투구
+  - key: IDS_NAME_ARMOR_DL_WARRIOR16
+    text: 도살자의 대퇴갑
+  - key: IDS_NAME_ARMOR_DS_WARRIOR16
+    text: 도살자의 견갑
+  - key: IDS_NAME_WEAPON_DAS_WARRIOR16
+    text: 과부 제조기
+  - key: IDS_NAME_WEAPON_AD_WARRIOR16
+    text: 참수 도끼
+  - key: IDS_SHOP_PVPITEM_UNLOCK
+    text: 'PVP 참여하기: {0}'
+  - key: IDS_INTRODUCTION_PVP_DAMAGE
+    text: PVP 경기에서 당신의 총 데미지를 15% 증가 시킵니다.
+  - key: IDS_INTRODUCTION_PVP_DEFENSE
+    text: PVP 경기에서 상대방의 공격력을 3%만큼 감소 시킵니다.
+  - key: IDS_SHOP_PVP_INFO
+    text:
+  - key: IDS_NAME_ARMOR_DA_WARRIOR17
+    text: 돌아온 할로윈 비갑
+  - key: IDS_NAME_ARMOR_DB_WARRIOR17
+    text: 돌아온 할로윈 흉갑
+  - key: IDS_NAME_ARMOR_DH_WARRIOR17
+    text: 돌아온 할로윈 호박 투구
+  - key: IDS_NAME_ARMOR_DS_WARRIOR17
+    text: 돌아온 할로윈 견갑
+  - key: IDS_NAME_ARMOR_DL_WARRIOR17
+    text: 돌아온 할로윈 퇴갑
+  - key: IDS_NAME_DAS_WARRIOR_12MM_76
+    text: 돌아온 할로윈 호박 발광추
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_HALLOWEEN1_76
+    text: 돌아온 불타는 빗자루
+  - key: IDS_NAME_DAS_WARRIOR_13MM_76
+    text: 돌아온 할로윈 호박 자홍추
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_HALLOWEEN2_76
+    text: 돌아온 할로윈 데빌 삼지창
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT1
+    text: 챔피언 견갑 1
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT2
+    text: 챔피언 견갑 2
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT3
+    text: 챔피언 견갑 3
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT4
+    text: 챔피언 견갑 4
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT5
+    text: 챔피언 견갑 5
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT6
+    text: 챔피언 견갑 6
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT7
+    text: 챔피언 견갑 7
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT8
+    text: 챔피언 견갑 8
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT9
+    text: 챔피언 견갑 9
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT10
+    text: 챔피언 견갑 10
+  - key: IDS_SALES_PACK_HC_FREE_SPINS1
+    text: 1
+  - key: IDS_SALES_PACK_HC_FREE_SPINS2
+    text: 2
+  - key: IDS_SALES_PACK_HC_FREE_SPINS3
+    text: 3
+  - key: IDS_SALES_PACK_HC_FREE_SPINS4
+    text: 4
+  - key: IDS_SALES_PACK_HC_FREE_SPINS5
+    text: 5
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE1
+    text: 포악한 도끼
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE2
+    text: 블러드윙 도끼
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE3
+    text: 쓰나미 장창
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE4
+    text: 스파이크 삼지창
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE5
+    text: 울부짖는 낫
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS1
+    text: 하늘을 가르는 블레이드
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS2
+    text: 대지를 가르는 블레이드
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS3
+    text: 결의에 찬 블레이드
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS4
+    text: 심연의 블레이드
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS5
+    text: 천사의 블레이드
+  - key: IDS_PROMOTION_IAP_SPECIAL_EVENT
+    text: "이 특별한 찬스는 오로지 당신을 위해 준비되었습니다. \n아무 보석 팩이나 구매하시고, 신비로운 상자를 무료로 획득하십시오. 기간 한정!"
+  - key: IDS_PROMOTION_IAP
+    text: "기간 한정 스페셜 찬스! \n아무 보석 팩이나 구매하시면 신비로운 상자를 무료로 획득할 수 있습니다!"
+  - key: IDS_PROMOTION_IAP_FREE_SPIN_RECEIVE
+    text: '{0}회의 신비로운 상자 스핀을 얻었습니다.'
+  - key: IDS_PROMOTION_IAP_FREE_SPIN_ACTIVE
+    text: "여기 특별한 찬스가 있습니다, \n메인메뉴에서 확인하세요!"
+  - key: IDS_TUTORIAL_MOVE_FORWARD_CONTROLER
+    text: 방향키로 이동합니다.
+  - key: IDS_TUTORIAL_USE_SKILL_CONTROLER
+    text: (B) 버튼을 누르고 있으면 대쉬 스킬을 사용합니다.
+  - key: IDS_TUTORIAL_CLEAR_YOUR_WAY_CONTROLER
+    text: (X) 버튼을 누르고 있으면 무기를 휘두릅니다.
+  - key: IDS_TUTORIAL_OPEN_INVENTORY_CONTROLER
+    text: 인벤토리를 열어 장비를 확인하십시오. (A)
+  - key: IDS_TUTORIAL_UPGRADE_YOUR_WEAPON_CONTROLER
+    text: 무기를 더욱 더 강력하게 업그레이드 하십시오. (A)
+  - key: IDS_BUTTON_BUY_HEALTH_POTION_CONTROLER
+    text: 물약을 구입하십시오. (A)
+  - key: IDS_RAGE_TIP_CONTROLER
+    text: 분노 물약을 사용하여 분노를 회복합니다. (L)
+  - key: IDS_HP_TIP_CONTROLER
+    text: 체력 물약을 사용하여 체력을 회복합니다. (R)
+  - key: IDS_TUTORIAL_USE_BLOCK_CONTROLER
+    text: 상대의 공격에 맞춰 방어하면 튕겨냅니다. (A)
+  - key: IDS_TUTORIAL_USE_CHARGE_CONTROLER
+    text: (Y) 버튼을 누르고 있으면 돌진 스킬을 사용합니다.
+  - key: IDS_CONTROLLER_BUTTON_DIRECTION_KEY
+    text: 이동
+  - key: IDS_CONTROLLER_BUTTON_LEFT_KEY
+    text: 분노 물약
+  - key: IDS_CONTROLLER_BUTTON_RIGHT_KEY_PVE
+    text: 체력 물약
+  - key: IDS_CONTROLLER_BUTTON_RIGHT_KEY_PVP
+    text: 회피
+  - key: IDS_CONTROLLER_BUTTON_PAUSE_KEY
+    text: 잠시 멈춤
+  - key: IDS_CONTROLLER_BUTTON_A_KEY
+    text: 방어
+  - key: IDS_CONTROLLER_BUTTON_B_KEY
+    text: 돌진
+  - key: IDS_CONTROLLER_BUTTON_X_KEY
+    text: 공격
+  - key: IDS_CONTROLLER_BUTTON_Y_KEY
+    text: 돌격
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_12_XMAS_76
+    text: 돌아온 겨울용 모자
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_XMAS_AXE1_76
+    text: 돌아온 사탕 분쇄기
+  - key: IDS_NAME_DAS_WARRIOR_14rr_76
+    text: 돌아온 지옥의 종
+  - key: IDS_CONTROLLER_BUTTON_LEFT_KEY_MENU
+    text: 왼쪽 탭으로 전환
+  - key: IDS_CONTROLLER_BUTTON_RIGHT_KEY_MENU
+    text: 오른쪽 탭으로 전환
+  - key: IDS_CONTROLLER_BUTTON_A_KEY_MENU
+    text: 확인
+  - key: IDS_CONTROLLER_BUTTON_B_KEY_MENU
+    text: 반환
+  - key: IDS_CONTROLLER_BUTTON_X_KEY_MENU
+    text: N/A
+  - key: IDS_CONTROLLER_BUTTON_Y_KEY_MENU
+    text: 품목 세부 사항
+  - key: IDS_CONTROLLER_BUTTON_PAUSE_KEY_MENU
+    text: 설정
+  - key: IDS_BUTTON_BUY_SOMETHING_CONTROLLER
+    text: 다른 체력 포션을 사보십시오.(A)
+  - key: IDS_BUTTON_START_YOU_TRIP_CONTROLLER
+    text: 좋습니다! 이제 전투로 돌아가겠습니다!(B)
+  - key: IDS_TUTORIAL_UNLOCK_ATTACK_SEQUENCE_CONTROLLER
+    text: 돌진 스킬을 업그레이드하여 새로운 액션을 잠금 해제합니다.(Y)
+  - key: IDS_TUTORIAL_SKILL_UPGRADE_CONTROLLER
+    text: 좋습니다. 업그레이드한 스킬을 전투에서 활용해봅시다!(A)
+  - key: IDS_VIP_BRONZE
+    text: VIP BRONZE
+  - key: IDS_VIP_SILVER
+    text: VIP SILVER
+  - key: IDS_VIP_GOLD
+    text: VIP GOLD
+  - key: IDS_VIP_PLATINUM
+    text: VIP PLATINUM
+  - key: IDS_POPUP_BU_HC_ANDROID
+    text: Glu 크레딧이 부족합니다. 추가로 구매하시겠습니까?
+  - key: IDS_NAME_IAP_CREDITS_1
+    text: Glu 크레딧 팩 1
+  - key: IDS_NAME_IAP_CREDITS_2
+    text: Glu 크레딧 팩 2
+  - key: IDS_NAME_IAP_CREDITS_3
+    text: Glu 크레딧 팩 3
+  - key: IDS_NAME_IAP_CREDITS_4
+    text: Glu 크레딧 팩 4
+  - key: IDS_NAME_IAP_CREDITS_5
+    text: Glu 크레딧 팩 5
+  - key: IDS_NAME_IAP_CREDITS_6
+    text: Glu 크레딧 팩 6
+  - key: IDS_NAME_CREDITS
+    text: '{0} Glu 크레딧'
+  - key: IDS_IAP_BUY_GEMS_ANDROID
+    text: '{0} Glu 크레딧을 구매하시겠습니까?'
+  - key: IDS_TUTORIAL_UPGRADE_WEAPON_HC_ANDROID
+    text: Glu 크레딧을 사용하면 성공 확률이 100%
+  - key: IDS_FREE_GEMS_ANDROID
+    text: "무료\n크레딧"
+  - key: IDS_RATE_ETERNITY_WARRIOR_2_ANDROID
+    text: '이터니티 워리어 2를 평가하고 무료로 5 Glu 크레딧을 얻으세요! '
+  - key: IDS_ABOUT_CONTENT_ANDROID
+    text: "\n\n\n\n\nEternity Warriors 2\nv{0}\nGlu Mobile\n\n(C)2012 Glu Mobile Inc. All Rights Reserved.\nEternity Warriors 2, Glu and the \"Gman\" Logo are trademarks or registered trademarks of Glu Mobile Inc. in the U.S. and/or other countries.\nAll trademarks are the property of their respective owners.\nUse of this software is subject to Glu’s terms of use and privacy policy located at www.glu.com.\nFor questions or support: we are here to help, please visit our support site http://www.glu.com/support to contact us.\n\nCredits:\\nBaixue Cheng\\nBin Ye \\nBinbin Wei\\nBoyuan Sun\\nChun Xu\\nFubang Zhang\\nGregory Chapman\\nHaideng Zhang\\nJian Jin\\nJingsen Fang\\nKejie Wang\\nKevin DuPuy\\nLiqun He\\nMicah Russo\\nMing Tong\\nNan Li\\nNan Song\\nNan Yang\\nPeng Sun\\nPeng Zhang\\nQiang Wang\\nShengxin Liu\\nShuijing Zhao\\nWei Peng\\nWei Wu\\nWeifeng Song\\nWenjian Wang \\nWenkui Yang\\nXin Gao\\nXun Wu \\nYan Wang\\nYue Zhang\\n\\n\\nAndroid Team:\\nSourabh Ahuja\\nSrikanth Basappa\\nSkyler Bauermeister\\nJonathan Lalas\\nSumit Lonkar\\nNicholas Miyake\\nMichael Mok\\nAnthony Quezada\\nJitendra Rane\\nJoshua Ray\\nSwaroop Rayudu\\n\\nSpecial Thanks:\\nAlex Jones \\nBill Willis\\nBradly Bifulco\\nBrandon Stewart \\nCharles Barnard\\nEric Gross\\nGreg Chang\\nIsaac Stevenson\\nJack Brummet \\nJesse Taylor\\nJoseph Eckert\\nKun Wang\\nLeon Yao\\nLiang Liu\\nMartin Edelman\\nWeiye Yin\\nXinxin Wu\\nYi Qi\\nZehong Yin\\n\\n\\n"
+  - key: IDS_TAPJOY_AWARDED
+    text: Glu 크레딧 보상!!!
+  - key: IDS_EXIT_PROMPT
+    text: 게임을 종료하시겠습니까?
+  - key: IDS_EXIT_TITLE
+    text: 게임 종료
+  - key: IDS_SOUND_OPTIONS
+    text: 설정
+  - key: IDS_TUTORIAL_GEMS_UPGRADE_SKILL_ANDROID
+    text: Glu 크레딧을 사용하여 현재 레벨보다 높은 스킬 업그레이드를 잠금 해제하십시오.
+  - key: IDS_LOADING_REMIND_6_ANDROID
+    text: Glu 크레딧을 사용하면 무기 업그레이드 성공이 보장됩니다.
+  - key: IDS_NOTIFICATIONS
+    text: 알림
+  - key: IDS_NOTIFICATION_TEXT
+    text: Eternity Warriors 2 중요한 메시지를 보낼 수 있도록 허용하시겠습니까?
+  - key: IDS_BEST_VALUE
+    text: 최고의 가치!
+  - key: IDS_VIEW_INVITES
+    text: 초대 보기
+  - key: IDS_INVITES_FRIEND
+    text: 친구 초대
+  - key: IDS_LEADERBOARDS
+    text: 순위표
+  - key: IDS_ACHIEVEMENTS
+    text: 업적
+  - key: IDS_SIGN_OUT
+    text: 로그아웃
+  - key: IDS_SIGN_IN
+    text: 로그인
+  - key: IDS_DISPLAY_NAME
+    text: Google+에 설정되지 않은 표시 이름입니다.
+  - key: IDS_ROOM_INFO
+    text: 룸 정보 교환 중
+  - key: IDS_PLAYER_INFO
+    text: 플레이어 정보 교환 중
+  - key: IDS_MULTIPLAYER_NOT_SUPPORTED
+    text: 이 기기의 현재 Google Play 버전은 멀티플레이 기능을 지원하지 않습니다.
+  - key: IDS_LOCAL_DATA_SIZE
+    text: 로컬 데이터 크기
+  - key: IDS_BYTES
+    text: 바이트
+  - key: IDS_DATA_SIZE
+    text: 서버 데이터 크기
+  - key: IDS_RESOLVE_USING
+    text: '해결 방법:'
+  - key: IDS_ERROR_ROOM
+    text: 룸 생성 중 오류 발생
+  - key: IDS_GAME_NO_COMPATIBLE
+    text: 게임이 다른 플레이어와 호환되지 않습니다.
+  - key: IDS_OP_LEVEL_NOT_UNLOCKED
+    text: 다른 플레이어가 레벨을 잠금 해제하지 않았습니다.
+  - key: IDS_LEVEL_NOT_UNLOCKED
+    text: 잠금 상태인 레벨입니다.
+  - key: IDS_RESTART
+    text: 다시 시작
+  - key: IDS_ATTENSION
+    text: 주의
+  - key: IDS_GAME_RESTARTED
+    text: 게임이 다시 시작됩니다.
+  - key: IDS_G_SI_REQUIRED
+    text: Google+ 로그인이 필요합니다.
+  - key: IDS_SI_GOOGLE_CLOUD
+    text: Google+ 계정으로 로그인하고 클라우드 저장 기능을 사용하시겠습니까?
+  - key: IDS_ICLOUD_LOGIN_ANDROID
+    text: '힌트: 이 기능을 사용하려면 설정에서 Cloud 계정에 로그인해야 합니다.'
+  - key: IDS_ICLOUD_SERVICE_NOT_REACHED_ANDROID
+    text: Cloud Service에 접속할 수 없습니다.
+  - key: IDS_ICLOUD_SAVE_OR_LOAD_ANDROID
+    text: 게임을 Cloud 계정으로 저장하거나 불러오시겠습니까?
+  - key: IDS_ICLOUD_CONNECT_TIME_OUT_ANDROID
+    text: 데이터를 불러오기 전에 Cloud Service와의 연결이 종료되었습니다. 다시 시도해주십시오.
+  - key: IDS_ICLOUD_UNABLE_FIND_FILE_ANDROID
+    text: Cloud Service에서 저장한 파일을 찾지 못했습니다.
+  - key: IDS_ICLOUD_SAVE_FILE_QUEUE_ANDROID
+    text: 저장 파일이 Cloud Service 업로드 대기열에 등록되었습니다.
+  - key: IDS_ICLOUD_SAVE_FILE_SUCCESSFULLY_LOADED_ANDROID
+    text: Cloud Service에서 저장한 파일을 성공적으로 불러왔습니다.
+  - key: IDS_ICLOUD_REQUIRE_INTERNET_ANDROID
+    text: 이 기능은 인터넷 연결이 필요합니다.
+  - key: IDS_ICLOUD_ANDROID
+    text: Cloud
+  - key: IDS_MBOX_GIVE_UP_INFO_ANDROID
+    text: 현재의 보상을 포기하고 {0}크레딧으로 재시도하거나, 현재의 보상을 획득할 수 있습니다.
+  - key: IDS_MBOX_GIVE_UP_ANDROID
+    text: "{0}크레딧으로\n재시도"
+  - key: IDS_MASSAGE_CREATING_ROOM_ANDROID
+    text: 방 생성
+  - key: IDS_IAP_CARD_AMOUNT_HC_ANDROID
+    text: '총: {0} 크레딧'
+  - key: IDS_LEVEL_SELECT_MULTIPLE_GEMS_ANDROID
+    text: '{0}% Glu 크레딧'
+  - key: IDS_PVP_PRACTICE_HINT_GC_ANDROID
+    text: 주간 토너먼트에 승리해서 특별한 보상과 글루 크래딧을 획득하세요!
+  - key: IDS_PVP_PRACTICE_HINT_NOGC_ANDROID
+    text: 로그인 후 토너먼트에 참가하면 특별한 보상을 획득할 수 있습니다!
+  - key: IDS_PVP_UNLOCK_GC_BUTTON_ANDROID
+    text: Google+ 연결 끊기
+  - key: IDS_PVP_ADD_ENERGY_POPUP_ANDROID
+    text: 배틀 포인트를 {0}개의 글루 크래딧으로 충전하시겠습니까?
+  - key: IDS_PVP_UNLOCK_GC_ANDROID
+    text: 온라인 기록에서 Google+ 계정 연결을 끊으시겠습니까?
+  - key: IDS_PLAYER_NAME_GC_CONFIRM_ANDROID
+    text: 현재의 Google+ 계정이 앞으로 계속 PvP 리더보드에서 사용됩니다. 진행하시겠습니까?
+  - key: IDS_PLAYER_NAME_GC_USED_ANDROID
+    text: Google+ 계정이 기록과 다릅니다. 계정을 변경하여 다시 시도해 주세요.
+  - key: IDS_PLAYER_NAME_GC_LOGIN_ANDROID
+    text: PvP 리더보드에 등록되시려면 Google+ 에 로그인하셔야 합니다.
+  - key: IDS_PLAYER_NAME_GC_CONFIRM_ANDROID
+    text: 현재의 Google+ 계정이 앞으로 계속 PvP 리더보드에서 사용됩니다. 진행하시겠습니까?
+  - key: IDS_GAMECENTER_HOST_MASSAGE_ANDROID
+    text: 방을 만들고 Google+ 친구와 게임하자!
+  - key: IDS_GAMECENTER_ANDROID
+    text: Google+
+  - key: IDS_PLAYER_ANDROID
+    text: 플레이어
+  - key: IDS_NO_CONNECTION_WARNING_ANDROID
+    text: 경고! 인터넷 연결상태를 확인하세요.
+  - key: IDS_PVP_PRACTICE_HINT_JB_ANDROID
+    text: 루팅한 기기로는 연습게임만 가능합니다.
+  - key: IDS_TSTORE_PURCHASE_HC
+    text: Do you want to purchase {0} Glu Credits for {1}?
+  - key: IDS_TSTORE_PURCHASE_SC
+    text: Do you want to purchase {0} Coins for {1}?
+  - key: IDS_SKIP
+    text: 건너뛰기
+  - key: IDS_RECOMMEND_IAP_POPUP_TIME_LIMIT_ANDROID
+    text: 단 한번의 찬스! 제한된 시간 내에  구매하시면 글루 크래딧 20% 추가 지급!
+  - key: IDS_PROMOTION_IAP_SPECIAL_EVENT_ANDROID
+    text: "당신만을 위한 특별한 찬스! \n아무 글루 크래딧 팩을 구매하고, 신비로운 상자 찬스를 무료로 획득하십시오. 시간 한정!"
+  - key: IDS_PROMOTION_IAP_ANDROID
+    text: "기간 한정 스페셜 찬스! \n아무 글루 크래딧 팩을 구매하시면 신비로운 상자를 무료로 획득할 수 있습니다!"

@@ -1,0 +1,332 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d881c275358bb2a52adfddf38d9e88d1, type: 3}
+  m_Name: GameConst
+  m_EditorClassIdentifier:
+  GSPerHitReduce: 10
+  GSPerComboIncrease: 5
+  GSPerSecond: 5
+  GSFullTimeScore: 0.3
+  GSMaxComboCount: 0
+  GS_SSS_STANDARD: 95
+  GS_SS_STANDARD: 80
+  GS_S_STANDARD: 60
+  GS_A_STANDARD: 2
+  GS_B_STANDARD: 1
+  HARD_MODE_REWARD_TIMES: 2
+  HARD_MODE_BOSS_RUSH_SC_TIMES: 1.5
+  HARD_MODE_XP_TIMES: 2
+  HARD_MODE_HC_TIMES: 1.5
+  HARD_MODE_REWAN_TIMES: 3
+  ConsoleMaxShowLine: 7
+  MPGetWhenHurt: 2
+  MPGetWhenAttack: 0.3
+  MPMaxForPlayer: 100
+  StMaxForPlayer: 100
+  StCost: 30
+  StRecoverPerSec: 3
+  GS_RANK_1: A
+  GS_RANK_2: A
+  GS_RANK_3: B
+  GS_RANK_4: C
+  GS_RANK_5: C
+  GS_RANK_6: C
+  SUMMARY_AWARD_MONEY_RANK_S: 100
+  SUMMARY_AWARD_MONEY_RANK_A: 70
+  SUMMARY_AWARD_MONEY_RANK_B: 50
+  SUMMARY_AWARD_MONEY_RANK_C: 25
+  SUMMARY_AWARD_MONEY_RANK_D: 15
+  FovFactorForHightRes: 1
+  FovFactorForLowRes: 0.9
+  InWebTime: 0.2
+  InWebSpeed: 0.3
+  HurtFlashTime: 0.12
+  HurtFlashColor: {r: 0.5895523, g: 0.45316333, b: 0.45316333, a: 1}
+  HurtDotColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
+  HurtDotBloodColor: {r: 0.82089555, g: 0, b: 0, a: 1}
+  HurtDotFreezeColor: {r: 0, g: 0.20279694, b: 1, a: 1}
+  HurtDotFireColor: {r: 0.96268654, g: 0.48199636, b: 0.21552683, a: 1}
+  HurtDotPoisonColor: {r: 0.21699889, g: 0.91791046, b: 0.06850078, a: 1}
+  HurtCriticalFlashColor: {r: 0.8507463, g: 0.29888445, b: 0.1333259, a: 1}
+  DualDumpingSUp: 30
+  DualDumpingSDown: 30
+  DualDumpingSMin: 0.3
+  DualDumpingSMinTime: 0.05
+  HeavyDumpingSUp: 30
+  HeavyDumpingSDown: 30
+  HeavyDumpingSMin: 0.02
+  HeavyDumpingSMinTime: 0.05
+  EnableIAPVerifyReceipt: 1
+  EnableGluVerifyServer: 1
+  EnableStatistics: 1
+  IAPVerifyCaInfo: -----BEGIN CERTIFICATE-----\nMIICuzCCAiQCCQDto6LrhS6C+jANBgkqhkiG9w0BAQUFADCBoTELMAkGA1UEBhMC\nVVMxEzARBgNVBAgMCkNhbGlmb3JuaWExFjAUBgNVBAcMDVNhbiBGcmFuY2lzY28x\nGDAWBgNVBAoMD0dsdSBNb2JpbGUgTHRkLjEPMA0GA1UECwwGU3R1ZGlvMRYwFAYD\nVQQDDA1iamlhcC5nbHUuY29tMSIwIAYJKoZIhvcNAQkBFhN0ZWNoYmVpamluZ0Bn\nbHUuY29tMB4XDTEyMTAxNzA2MjIyMVoXDTIyMTAxNTA2MjIyMVowgaExCzAJBgNV\nBAYTAlVTMRMwEQYDVQQIDApDYWxpZm9ybmlhMRYwFAYDVQQHDA1TYW4gRnJhbmNp\nc2NvMRgwFgYDVQQKDA9HbHUgTW9iaWxlIEx0ZC4xDzANBgNVBAsMBlN0dWRpbzEW\nMBQGA1UEAwwNYmppYXAuZ2x1LmNvbTEiMCAGCSqGSIb3DQEJARYTdGVjaGJlaWpp\nbmdAZ2x1LmNvbTCBnzANBgkqhkiG9w0BAQEFAAOBjQAwgYkCgYEAxU6FULm7whNR\nGG+Rvbv1is9nbKMWIdc9QG/cLWbUpxcg8sMSjn6l4dW55BSyXp1U9akcB5ZHsPTt\nzYFWmUQ+Jj0iV5u64Q7Y8UVQZ0qCO/BabJNGuMIrchAVR+9WCpsjyC2K1iFgCdMH\nqMin+yGHW63tdjLP3opUfQQ44xMBlmMCAwEAATANBgkqhkiG9w0BAQUFAAOBgQAy\ncxrb31/vrow8DRfAYpWFmjfFOAP1WHIal7PL83HXIM0NSIzdkiBtM3qaYcLbl9Fo\nWbCv82h87bOt7aG0cOG2ik8/xr8vaxcOqU7erNAJ6Br8TEEXZWu97/Bb2LXM4pz6\nPPw8VrwLhCcDfy1dEP/+ieKyJfixQynbSVe6DvDJJg==\n-----END CERTIFICATE-----\n
+  IAPVerifyUrl_V: https://bjiap.glu.com/v3/private/i/v
+  IAPVerifyUrl_GT: https://bjiap.glu.com/v3/private/i/gt
+  ChargeThreshold: 0.5
+  StatisticsServerUrl: /v1/private/iap/statistics/
+  APP_ID: 3001
+  SECRET_KEY: 8ddb46cf31d52e27efff76a598593e77ff58f0a3
+  MappingTable_Key: BDFHJLNPRTVXZbdfhjlnprtvxz+/ACEGIKMOQSUWYacegikmoqsuwy
+  MappingTable_Value: dYXupwkhZHDfNJtGaIQlFbjWrK._LyeoAsvxOTMCmPVBEUqgzRcinS
+  PVPServerAddrStage: http://bjapp-1.aws.glu.com:8282/v1/private/pvp
+  PVPServerAddrLive: http://ew2rankandroid.glu.com/v1/private/pvp
+  HpTipValue: 0.2
+  RageTipValue: 0.2
+  FlashValue: 0.2
+  FlashValue2: 0.2
+  BlockUnlockLevel: 4.08
+  ChargeUnlockLevel: 7
+  LowerDeviceLodLevel: 2
+  LowerDeviceMaxEnemy: 8
+  LowerDeviceMaxSoundClip: 3
+  HpPotionPercent: 0.5
+  RagePotionPercent: 1
+  GiftDataUrl: http://bjwd.s3.amazonaws.com/gift/ew2/{0}/{1}/{2}
+  GiftDataClearUrl_Stage: 
+  GiftDataClearUrl_Live: http://bjapp.glu.com/gift/v1/clear_file
+  IAPPurchasedDataUrl: http://bjwd.s3.amazonaws.com/iap/ew2/{0}/{1}
+  registerPush_Url_Stage: 
+  registerPush_Url_Live: https://bjpush.glu.com/v1/private/register_token
+  InventorySize: 50
+  InventoryYellowLine: 40
+  InventoryALertLine: 45
+  AdmarvelLevel: 4
+  PlayHavenLevel: 0
+  FancyHatHpRecoverPercent: 0.1
+  BossRushAddTimeCost: 5
+  BossRushTimerHeightLimit: 20
+  MBoxOpenCost: 80
+  MBoxOpenAllCost: 230
+  MBoxHalfMaxTime: 4
+  PVPMessageShowTime: 5
+  PVPPowerScoreMatchCountInTour: 5
+  PVPPowerScoreVerify: 12941
+  HcLimited: 999999
+  IsTcpProtocolEnabled: 1
+  LoadingTips:
+  - IDS_LOADING_REMIND_1
+  - IDS_LOADING_REMIND_2
+  - IDS_LOADING_REMIND_3
+  - IDS_LOADING_REMIND_4
+  - IDS_LOADING_REMIND_5
+  - IDS_LOADING_REMIND_6_ANDROID
+  - IDS_LOADING_REMIND_7
+  - IDS_LOADING_REMIND_8
+  - IDS_LOADING_REMIND_9
+  - IDS_LOADING_REMIND_10
+  - IDS_LOADING_REMIND_11
+  - IDS_LOADING_REMIND_12
+  - IDS_LOADING_REMIND_13
+  - IDS_LOADING_REMIND_14
+  - IDS_LOADING_REMIND_15
+  - IDS_LOADING_REMIND_16
+  MAX_GUEST_NAME_COUNT: 99999
+  PHOTON_SERVER_ADDRESS:
+  - glu-us.exitgamescloud.com
+  - glu-asia.exitgamescloud.com
+  - glu-eu.exitgamescloud.com
+  - glu-ch.exitgamescloud.com
+  PHOTON_SERVER_ADDRESS_PVP:
+  - glu-us.exitgamescloud.com
+  - glu-asia.exitgamescloud.com
+  - glu-eu.exitgamescloud.com
+  - glu-ch.exitgamescloud.com
+  PHOTON_SERVER_NAME_IDS:
+  - IDS_US
+  - IDS_ASIA
+  - IDS_EU
+  - IDS_CH
+  IsMaxRoomListLimited: 1
+  MAX_ROOM_LIST: 100
+  LOBBY_REFEASH_INTERVAL: 15
+  GET_RANDOM_ROOMS_COUNT: -1
+  IsTransferDataInLoading: 0
+  BladeSlideEnableLevel: 3
+  DefenseCost: 1
+  StartDefenseFromRelease: 1
+  RecommendIAPHcId: com.glu.ewarriors2.HC_20
+  RecommendIAPHcId_2: com.glu.ewarriors2.HC_40
+  RecommnedIAPScId: com.glu.ewarriors2.SC_20
+  RecommnedIAPScId_2: com.glu.ewarriors2.SC_40
+  MAX_HP_POTION_COUNT: 10
+  ShowTapjoyVideo: 1
+  _versionUrl: http://bjstudio.s3.amazonaws.com/ew2/{0}/{1}/generic/{2}/version
+  _useVersionUrl: 0
+  _bundleS3Url: http://bjstudio.s3.amazonaws.com/ew2/{0}
+  _bundleCDNUrl: http://d2fo9k0pax5pvp.cloudfront.net/ew2/{0}
+  _useS3WhenCdnFail: 1
+  AttackBuffEffect: 50
+  AttackBuffPrice: 5
+  DefendBuffEffect: 50
+  DefendBuffPrice: 5
+  isCoinBuffOn: 0
+  coinBuffEffect: 200
+  coinBuffStartTime: 2012,10,10,0,0,0
+  coinBuffEndTime: 2012,10,11,0,0,0
+  isGangnamPopupOn: 0
+  GangnamCDTime: 99
+  GangnamAniLoopCount: 6
+  ReviveDamage: 10
+  ReviveDamageForDragon: 1
+  ReviveDamageForAutoRevive: 1
+  DragonData:
+  - DragonDamagePercent:
+    - 0.8
+    - 0
+    - 1
+    - 0
+    - 0.8
+    - 0
+    - 1
+    - 0
+    - 0.8
+    dragonTips:
+    - 
+    - IDS_DRAGON_FIGHT_WARNING_1
+    - IDS_DRAGON_FIGHT_WARNING_2
+    - IDS_DRAGON_FIGHT_WARNING_3
+    - IDS_DRAGON_FIGHT_WARNING_4
+    - IDS_DRAGON_FIGHT_WARNING_1
+    - IDS_DRAGON_FIGHT_WARNING_2
+    - IDS_DRAGON_FIGHT_WARNING_3
+    - IDS_DRAGON_FIGHT_WARNING_4
+    DelaySpawnCrystalTime: 0
+    NeedSpawnMoreCrystal_1: 0
+    NeedSpawnMoreCrystal_2: 0
+    WaveEnemys: 01000000000000000100000000000000
+  - DragonDamagePercent:
+    - 0.8
+    - 0
+    - 1
+    - 0
+    - 0.8
+    - 1
+    - 0.8
+    - 0
+    - 1
+    dragonTips:
+    - 
+    - IDS_DRAGON_FIGHT_WARNING_1
+    - IDS_DRAGON_FIGHT_WARNING_2
+    - IDS_DRAGON_FIGHT_WARNING_3
+    - IDS_DRAGON_FIGHT_WARNING_4
+    - IDS_DRAGON_FIGHT_WARNING_1
+    - IDS_DRAGON_FIGHT_WARNING_2
+    - IDS_DRAGON_FIGHT_WARNING_3
+    - IDS_DRAGON_FIGHT_WARNING_4
+    DelaySpawnCrystalTime: 2
+    NeedSpawnMoreCrystal_1: 1
+    NeedSpawnMoreCrystal_2: 0
+    WaveEnemys: 02000000000000000200000000000000
+  - DragonDamagePercent:
+    - 0.8
+    - 0
+    - 1
+    - 0
+    - 0.8
+    - 0
+    - 1
+    - 0
+    - 0.8
+    dragonTips:
+    - 
+    - IDS_DRAGON_FIGHT_WARNING_1
+    - IDS_DRAGON_FIGHT_WARNING_2
+    - IDS_DRAGON_FIGHT_WARNING_3
+    - IDS_DRAGON_FIGHT_WARNING_4
+    - IDS_DRAGON_FIGHT_WARNING_1
+    - IDS_DRAGON_FIGHT_WARNING_2
+    - IDS_DRAGON_FIGHT_WARNING_3
+    - IDS_DRAGON_FIGHT_WARNING_4
+    DelaySpawnCrystalTime: 2
+    NeedSpawnMoreCrystal_1: 2
+    NeedSpawnMoreCrystal_2: 2
+    WaveEnemys: 01000000020000000100000002000000
+  - DragonDamagePercent:
+    - 0.8
+    - 0
+    - 1
+    - 0
+    - 0.8
+    - 0
+    - 1
+    - 0
+    - 0.8
+    dragonTips:
+    - 
+    - IDS_DRAGON_FIGHT_WARNING_1
+    - IDS_DRAGON_FIGHT_WARNING_2
+    - IDS_DRAGON_FIGHT_WARNING_3
+    - IDS_DRAGON_FIGHT_WARNING_4
+    - IDS_DRAGON_FIGHT_WARNING_1
+    - IDS_DRAGON_FIGHT_WARNING_2
+    - IDS_DRAGON_FIGHT_WARNING_3
+    - IDS_DRAGON_FIGHT_WARNING_4
+    DelaySpawnCrystalTime: 2
+    NeedSpawnMoreCrystal_1: 3
+    NeedSpawnMoreCrystal_2: 3
+    WaveEnemys: 02000000020000000200000002000000
+  - DragonDamagePercent:
+    - 0.8
+    - 0
+    - 1
+    - 0
+    - 0.8
+    - 0
+    - 1
+    - 0
+    - 0.8
+    dragonTips:
+    - 
+    - IDS_DRAGON_FIGHT_WARNING_1
+    - IDS_DRAGON_FIGHT_WARNING_2
+    - IDS_DRAGON_FIGHT_WARNING_3
+    - IDS_DRAGON_FIGHT_WARNING_4
+    - IDS_DRAGON_FIGHT_WARNING_1
+    - IDS_DRAGON_FIGHT_WARNING_2
+    - IDS_DRAGON_FIGHT_WARNING_3
+    - IDS_DRAGON_FIGHT_WARNING_4
+    DelaySpawnCrystalTime: 2
+    NeedSpawnMoreCrystal_1: 5
+    NeedSpawnMoreCrystal_2: 5
+    WaveEnemys: 02000000020000000200000002000000
+  weaponUpgradeAttValues: 0c0000001b000000320000004c00000066000000
+  armorUpgradeAttValues: 200000005100000096000000e400000032010000
+  dragonWeaponUpgradeAttValues: 180000001b000000320000004c00000096000000
+  dragonArmorUpgradeAttValues: 200000005100000096000000e4000000a4010000
+  hpPotionRecommendLine: 5
+  ragePotionRecommendLine: 5
+  hpRecommendStoreId: potion_hp
+  rageRecommendStoreId: potion_rage_1
+  _upgradeAllHcCostPercent: 0.9
+  _upgradeItemOnSale_Sc: 0
+  _upgradeItemSalePercent_Sc: 0.9
+  _upgradeItemOnSaleStartTime_Sc: 2013,1,22,0,0,0
+  _upgradeItemOnSaleEndTime_Sc: 2013,1,25,0,0,0
+  _upgradeItemOnSale_Hc: 0
+  _upgradeItemSalePercent_Hc: 0.8
+  _upgradeItemOnSaleStartTime_Hc: 2013,1,23,0,0,0
+  _upgradeItemOnSaleEndTime_Hc: 2013,1,25,0,0,0
+  _iCloudLoadLimited: 1
+  _iCloudLoadCDTimeSeconds: 43200
+  _iCloudAutoSaveWhenGameSave: 0
+  pvpScoreScale1: 1.2
+  pvpScoreScale2: 1.5
+  pvpScoreClamp: 500
+  pvpScoreThrshMin: 100
+  pvpScoreThrshMaxWin: 300
+  pvpScoreThrshMaxLose: 1000
+  pvpPracticeScBonusWin: 15
+  pvpPracticeScBonusLose: 5
+  pvpPracticeScBonusDraw: 10
+  hpPotionCountMax: 10
+  ragePotionCountMax: 10
+  pvpLvlMin: 5

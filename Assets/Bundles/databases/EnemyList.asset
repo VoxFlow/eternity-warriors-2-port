@@ -1,0 +1,1374 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09afa21272c60e05c26a3056e1309352, type: 3}
+  m_Name: EnemyList
+  m_EditorClassIdentifier:
+  _allEnemys:
+  - _id: Boss_d3_cobra_warrior
+    _prefabName: Boss_d3_cobra_warrior
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: da051664
+  - _id: Boss_d3_minotaur_skeleton
+    _prefabName: Boss_d3_minotaur_skeleton
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 7dee2a10
+  - _id: Boss_d3_skeleton_axe_giant
+    _prefabName: Boss_d3_skeleton_axe_giant
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: d6f4ad13
+  - _id: Boss_d3_spider_huge
+    _prefabName: Boss_d3_spider_huge
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: aed05d72
+  - _id: Boss_d4_dragon_lv1
+    _prefabName: Boss_dragon_poison
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: c960569c
+  - _id: Boss_d4_dragon_lv2
+    _prefabName: Boss_dragon_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 551e6de5
+  - _id: Boss_d4_dragon_lv3
+    _prefabName: Boss_dragon_fire
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 5fa67377
+  - _id: Boss_d4_dragon_lv4
+    _prefabName: Boss_dragon_white
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 3fa1c412
+  - _id: Boss_d4_dragon_lv5
+    _prefabName: Boss_dragon_black
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 17e07059
+  - _id: Boss_guard
+    _prefabName: Boss_guard
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: e0db1a60
+  - _id: Boss_guard_lv2
+    _prefabName: Boss_guard
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: e0db1a60
+  - _id: Boss_guard_lv3
+    _prefabName: Boss_guard
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: e0db1a60
+  - _id: Boss_minotaur
+    _prefabName: Boss_minotaur
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: fc2447f3
+  - _id: Boss_minotaur_lv2
+    _prefabName: Boss_minotaur
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: fc2447f3
+  - _id: Boss_minotaur_lv3
+    _prefabName: Boss_minotaur
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: fc2447f3
+  - _id: Boss_shadow_warrior
+    _prefabName: Boss_shadow_warrior
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: c76fb0e7
+  - _id: Boss_shadow_warrior_lv2
+    _prefabName: Boss_shadow_warrior
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: c76fb0e7
+  - _id: Boss_shadow_warrior_lv3
+    _prefabName: Boss_shadow_warrior
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: c76fb0e7
+  - _id: Boss_zombie_guard
+    _prefabName: Boss_zombie_guard
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 2fd4d5d3
+  - _id: Boss_zombie_guard_lv3
+    _prefabName: Boss_zombie_guard
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 2fd4d5d3
+  - _id: d3_goat_anubis
+    _prefabName: Enemy_d3_goat_anubis
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: de551f7d
+  - _id: d3_mummy_default
+    _prefabName: Enemy_d3_mummy_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 5db52531
+  - _id: d3_mummy_giant
+    _prefabName: Enemy_d3_mummy_giant
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 67a3d1e3
+  - _id: d3_skeleton
+    _prefabName: Enemy_d3_skeleton
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 1d959377
+  - _id: d3_skeleton_archer
+    _prefabName: Enemy_d3_skeleton_archer
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 9799bc14
+  - _id: d3_skeleton_axe1
+    _prefabName: Enemy_d3_skeleton_axe1
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: e24034b7
+  - _id: d3_wizard_goat_ammit
+    _prefabName: Enemy_d3_wizard_goat_ammit
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: abeaedbc
+  - _id: d5_lv1_wave_1_Boss_d3_skeleton_axe_giant
+    _prefabName: d5_lv1_wave_1_Boss_d3_skeleton_axe_giant
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: b8925103
+  - _id: d5_lv1_wave_1_Enemy_skeleton_archer_ice
+    _prefabName: d5_lv1_wave_1_Enemy_skeleton_archer_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 333bc5d4
+  - _id: d5_lv1_wave_1_Enemy_skeleton_archer_poison
+    _prefabName: d5_lv1_wave_1_Enemy_skeleton_archer_poison
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 73502772
+  - _id: d5_lv1_wave_1_Rare_demon_warrior_default
+    _prefabName: Rare_demon_warrior_default_green
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 7048414e
+  - _id: d5_lv1_wave_2_boss_guard_N
+    _prefabName: Boss_guard_N
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: cd94abe5
+  - _id: d5_lv1_wave_2_Elite_d3_minotaur_skeleton_green1
+    _prefabName: Elite_d3_minotaur_skeleton_N_green1
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 46c783c6
+  - _id: d5_lv1_wave_2_Elite_d3_minotaur_skeleton_green2
+    _prefabName: Elite_d3_minotaur_skeleton_N_green2
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 0c77ff71
+  - _id: d5_lv1_wave_2_guard_yeti_N
+    _prefabName: Elite_guard_yeti_N
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 98d486fe
+  - _id: d5_lv1_wave_2_rare_guard_N
+    _prefabName: Rare_guard_N
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 255c4894
+  - _id: d5_lv1_wave_3_Elite_demon_warrior
+    _prefabName: d5_lv1_wave_3_Elite_demon_warrior
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 3d491753
+  - _id: d5_lv1_wave_3_Elite_goat_spear
+    _prefabName: d5_lv1_wave_3_Elite_goat_spear
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 27c77062
+  - _id: d5_lv1_wave_3_Elite_guard_yeti
+    _prefabName: Elite_guard_yeti_N_green
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 3adec90c
+  - _id: d5_lv1_wave_3_Rare_zombie_default
+    _prefabName: Rare_zombie_default_green
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 4754f94f
+  - _id: d5_lv1_wave_3_warrior_hammer_elite_N
+    _prefabName: Elite_demon_warrior_hammer_N
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 909794c6
+  - _id: d5_lv1_wave_4_Elite_d3_goat_spear_anubis
+    _prefabName: d5_lv1_wave_4_Elite_d3_goat_spear_anubis
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 608ccf27
+  - _id: d5_lv1_wave_4_Enemy_d3_skeleton_axe_giant
+    _prefabName: d5_lv1_wave_4_Enemy_d3_skeleton_axe_giant
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 17bfe5ac
+  - _id: d5_lv1_wave_4_Enemy_skeleton_archer_fire
+    _prefabName: d5_lv1_wave_4_Enemy_skeleton_archer_fire
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 8c641a3f
+  - _id: d5_lv1_wave_4_goat_spear_anubis_elite
+    _prefabName: Elite_d3_goat_spear_anubis
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 19d0761a
+  - _id: d5_lv1_wave_4_Rare_skeleton_archer
+    _prefabName: d5_lv1_wave_4_Rare_skeleton_archer
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: de0f7aee
+  - _id: d5_lv1_wave_5_Boss_d3_spider_huge_green1
+    _prefabName: Boss_d3_spider_huge_N_green1
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 5c5cfccc
+  - _id: d5_lv1_wave_5_Boss_d3_spider_huge_green2
+    _prefabName: Boss_d3_spider_huge_N_green2
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 97a688be
+  - _id: d5_lv1_wave_5_Elite_minotaur_N
+    _prefabName: Elite_minotaur_N
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: a38c5c38
+  - _id: d5_lv1_wave_5_spider_huge_lava_rare_N
+    _prefabName: Boss_d3_spider_huge_N
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: add57bf8
+  - _id: d5_lv2_wave_1_Rare_guard_blue1
+    _prefabName: Rare_guard_N_blue1
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 8741764f
+  - _id: d5_lv2_wave_1_Rare_guard_blue2
+    _prefabName: Rare_guard_N_blue2
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 7a3a4f05
+  - _id: d5_lv2_wave_2_Enemy_spider_huge_lava
+    _prefabName: d5_lv2_wave_2_Enemy_spider_huge_lava
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: a8e13fa2
+  - _id: d5_lv2_wave_2_guard_elite_N
+    _prefabName: Elite_guard_N
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: eb65c61c
+  - _id: d5_lv2_wave_2_Rare_skeleton_archer
+    _prefabName: d5_lv2_wave_2_Rare_skeleton_archer
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: f544eb53
+  - _id: d5_lv2_wave_2_Rare_zombie_default
+    _prefabName: Rare_zombie_default_blue
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: a46f8d3b
+  - _id: d5_lv2_wave_3_Boss_zombie_guard
+    _prefabName: Boss_zombie_guard_N_blue
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 5a3e4278
+  - _id: d5_lv2_wave_3_Enemy_skeleton_archer_poison
+    _prefabName: d5_lv1_wave_1_Enemy_skeleton_archer_poison
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 73502772
+  - _id: d5_lv2_wave_3_Rare_demon_warrior_hammer_blue1
+    _prefabName: Rare_demon_warrior_hammer_N_blue1
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 8d7fbbdb
+  - _id: d5_lv2_wave_3_Rare_demon_warrior_hammer_blue2
+    _prefabName: Rare_demon_warrior_hammer_N_blue2
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 48b31c67
+  - _id: d5_lv2_wave_4_Elite_demon_warrior_hammer
+    _prefabName: Elite_demon_warrior_hammer_N_blue
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 9bb60c5f
+  - _id: d5_lv2_wave_4_Elite_guard
+    _prefabName: Elite_guard_N_blue
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: f5760304
+  - _id: d5_lv2_wave_4_Elite_wizard_goat_ice
+    _prefabName: d5_lv2_wave_4_Elite_wizard_goat_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: fd652ec9
+  - _id: d5_lv2_wave_4_Enemy_skeleton_archer_fire
+    _prefabName: d5_lv1_wave_4_Enemy_skeleton_archer_fire
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 8c641a3f
+  - _id: d5_lv2_wave_4_minotaur_boss_N
+    _prefabName: Boss_minotaur_N
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 2d5eef41
+  - _id: d5_lv2_wave_4_minotaur_skeleton_elite_N
+    _prefabName: Elite_d3_minotaur_skeleton_N
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: c76b4e6e
+  - _id: d5_lv2_wave_5_Boss_shadow_warrior
+    _prefabName: d5_lv2_wave_5_Boss_shadow_warrior
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 7997e8c8
+  - _id: d5_lv2_wave_5_demon_warrior_hammer_rare_N
+    _prefabName: Rare_demon_warrior_hammer_N
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 32819ba4
+  - _id: d5_lv2_wave_5_Enemy_skeleton_archer_ice
+    _prefabName: d5_lv1_wave_1_Enemy_skeleton_archer_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 333bc5d4
+  - _id: d5_lv2_wave_5_Enemy_skeleton_archer_thunder
+    _prefabName: d5_lv2_wave_5_Enemy_skeleton_archer_thunder
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 67c09aa8
+  - _id: d5_lv2_wave_5_zombie_guard_N
+    _prefabName: Boss_zombie_guard_N
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 0b14db11
+  - _id: d5_lv3_wave_1_Enemy_spider_huge_red1
+    _prefabName: Enemy_spider_huge_N_red1
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: ce6a1b3d
+  - _id: d5_lv3_wave_1_Enemy_spider_huge_red2
+    _prefabName: Enemy_spider_huge_N_red2
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 23548a6f
+  - _id: d5_lv3_wave_1_spider_huge_elite_N
+    _prefabName: Enemy_spider_huge_N
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 7ffe8d7f
+  - _id: d5_lv3_wave_2_Boss_d3_skeleton_axe_giant
+    _prefabName: d5_lv1_wave_1_Boss_d3_skeleton_axe_giant
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: b8925103
+  - _id: d5_lv3_wave_2_Boss_zombie_guard
+    _prefabName: Boss_zombie_guard_N_red
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 3a777418
+  - _id: d5_lv3_wave_2_Enemy_skeleton_archer_poison
+    _prefabName: d5_lv1_wave_1_Enemy_skeleton_archer_poison
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 73502772
+  - _id: d5_lv3_wave_2_rare_guard_N
+    _prefabName: Rare_guard_N
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 255c4894
+  - _id: d5_lv3_wave_3_Elite_d3_wizard_goat_ammit_ice
+    _prefabName: d5_lv3_wave_3_Elite_d3_wizard_goat_ammit_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 768cabd2
+  - _id: d5_lv3_wave_4_Elite_d3_skeleton_archer_ice
+    _prefabName: d5_lv3_wave_4_Elite_d3_skeleton_archer_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 811089b5
+  - _id: d5_lv3_wave_4_Elite_demon_warrior_red1
+    _prefabName: d5_lv3_wave_4_Elite_demon_warrior
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 5218eb3b
+  - _id: d5_lv3_wave_4_Elite_demon_warrior_red2
+    _prefabName: d5_lv3_wave_4_Elite_demon_warrior
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 5218eb3b
+  - _id: d5_lv3_wave_4_Elite_guard_yeti
+    _prefabName: Elite_guard_yeti_N_red
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 7e2ddc52
+  - _id: d5_lv3_wave_5_Boss_minotaur_red1
+    _prefabName: Boss_minotaur_N_red1
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 9cdd6335
+  - _id: d5_lv3_wave_5_Boss_minotaur_red2
+    _prefabName: Boss_minotaur_N_red2
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 9b76d24e
+  - _id: d5_lv3_wave_5_minotaur_skeleton_boss_N
+    _prefabName: Boss_d3_minotaur_skeleton_N
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: fcd8c618
+  - _id: d5_lv4_wave_1_Boss_guard_purple1
+    _prefabName: Boss_guard_N_purple1
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: ffd9f6d4
+  - _id: d5_lv4_wave_1_Boss_guard_purple2
+    _prefabName: Boss_guard_N_purple2
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: ed417666
+  - _id: d5_lv4_wave_1_Rare_demon_warrior_hammer_purple1
+    _prefabName: Rare_demon_warrior_hammer_N_purple1
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: b5bdb091
+  - _id: d5_lv4_wave_1_Rare_demon_warrior_hammer_purple2
+    _prefabName: Rare_demon_warrior_hammer_N_purple2
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 6949f712
+  - _id: d5_lv4_wave_2_Boss_d3_spider_huge
+    _prefabName: Boss_d3_spider_huge_N_purple
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 34823504
+  - _id: d5_lv4_wave_2_Elite_minotaur_purple1
+    _prefabName: Elite_minotaur_N_purple1
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: e514ff15
+  - _id: d5_lv4_wave_2_Elite_minotaur_purple2
+    _prefabName: Elite_minotaur_N_purple2
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: b6d27868
+  - _id: d5_lv4_wave_2_Enemy_spider_huge_lava
+    _prefabName: d5_lv2_wave_2_Enemy_spider_huge_lava
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: a8e13fa2
+  - _id: d5_lv4_wave_3_Elite_d3_skeleton_archer_ice
+    _prefabName: d5_lv3_wave_4_Elite_d3_skeleton_archer_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 811089b5
+  - _id: d5_lv4_wave_3_Elite_demon_warrior
+    _prefabName: d5_lv3_wave_4_Elite_demon_warrior
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 5218eb3b
+  - _id: d5_lv4_wave_3_Elite_guard
+    _prefabName: Elite_guard_N_purple
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: c96ba4d0
+  - _id: d5_lv4_wave_3_Rare_wizard_goat
+    _prefabName: d5_lv4_wave_3_Rare_wizard_goat
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: e9239031
+  - _id: d5_lv4_wave_4_Boss_minotaur
+    _prefabName: Boss_minotaur_N_purple
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: f740c944
+  - _id: d5_lv4_wave_4_Boss_zombie_guard
+    _prefabName: Boss_zombie_guard_N_purple
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 3bd1e746
+  - _id: d5_lv4_wave_4_Elite_d3_goat_spear_anubis
+    _prefabName: d5_lv1_wave_4_Elite_d3_goat_spear_anubis
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 608ccf27
+  - _id: d5_lv4_wave_5_Boss_d3_cobra_warrior_purple1
+    _prefabName: Boss_d3_cobra_warrior
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: da051664
+  - _id: d5_lv4_wave_5_Boss_d3_cobra_warrior_purple2
+    _prefabName: Boss_d3_cobra_warrior
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: da051664
+  - _id: demon_warrior_default
+    _prefabName: Enemy_demon_warrior_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: f5db7acc
+  - _id: demon_warrior_default_lv2
+    _prefabName: Enemy_demon_warrior_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: f5db7acc
+  - _id: demon_warrior_default_lv3
+    _prefabName: Enemy_demon_warrior_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: f5db7acc
+  - _id: demon_warrior_elite
+    _prefabName: Elite_demon_warrior
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 4fc67eba
+  - _id: demon_warrior_elite_lv2
+    _prefabName: Elite_demon_warrior
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 4fc67eba
+  - _id: demon_warrior_elite_lv3
+    _prefabName: Elite_demon_warrior
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 4fc67eba
+  - _id: Dragon_crystal_lv1
+    _prefabName: Dragon_crystal_poison
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 817e921d
+  - _id: Dragon_crystal_lv2
+    _prefabName: Dragon_crystal_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 3108e824
+  - _id: Dragon_crystal_lv3
+    _prefabName: Dragon_crystal_lightning
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: ff9b7e6c
+  - _id: Dragon_crystal_lv4
+    _prefabName: Dragon_crystal_purple
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: c185a3bf
+  - _id: Dragon_crystal_lv5
+    _prefabName: Dragon_crystal_fire
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: af77b421
+  - _id: Elite_d3_goat_spear_anubis
+    _prefabName: Elite_d3_goat_spear_anubis
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 19d0761a
+  - _id: Elite_d3_minotaur_skeleton
+    _prefabName: Elite_d3_minotaur_skeleton
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: d08c96e0
+  - _id: Elite_d3_skeleton_archer_ice
+    _prefabName: Elite_d3_skeleton_archer_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 74c61b4d
+  - _id: Elite_d3_wizard_goat_ammit_ice
+    _prefabName: Elite_d3_wizard_goat_ammit_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: b1fc978a
+  - _id: Elite_d4_lv1_g1_guard_default
+    _prefabName: Enemy_guard_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 4575bc01
+  - _id: Elite_d4_lv1_g1_rare_zombie_poison
+    _prefabName: Rare_zombie_poison
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 949e8abc
+  - _id: Elite_d4_lv1_g1_skeleton_axe_giant
+    _prefabName: Enemy_d3_skeleton_axe_giant
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 882c4c61
+  - _id: Elite_d4_lv1_g1_skeleton_default
+    _prefabName: Enemy_skeleton_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: a8b63eb5
+  - _id: Elite_d4_lv1_g1_spider_huge
+    _prefabName: Enemy_spider_huge
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 55e89b22
+  - _id: Elite_d4_lv1_g1_spider_tiny
+    _prefabName: Enemy_spider_tiny
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: cc85055f
+  - _id: Elite_d4_lv1_g1_zombie_default
+    _prefabName: Enemy_zombie_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: ac08d906
+  - _id: Elite_d4_lv1_g1_zombie_poison
+    _prefabName: Enemy_zombie_poison
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 4fe9572c
+  - _id: Elite_d4_lv1_g2_Boss_d3_spider_huge
+    _prefabName: Boss_d3_spider_huge
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: aed05d72
+  - _id: Elite_d4_lv1_g2_Boss_zombie_guard
+    _prefabName: Boss_zombie_guard
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 2fd4d5d3
+  - _id: Elite_d4_lv1_g2_demon_warrior_default
+    _prefabName: Rare_demon_warrior_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: b2017bf2
+  - _id: Elite_d4_lv1_g2_guard_elite
+    _prefabName: Elite_guard
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 8edcc773
+  - _id: Elite_d4_lv1_g2_skeleton_axe1
+    _prefabName: Enemy_skeleton_axe1
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 96d50351
+  - _id: Elite_d4_lv1_g2_spider_huge_lava
+    _prefabName: Enemy_spider_huge_lava
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 8acfdde5
+  - _id: Elite_d4_lv1_g2_spider_small
+    _prefabName: Enemy_spider_small
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 7258e39c
+  - _id: Elite_d4_lv1_g2_zombie_giant
+    _prefabName: Enemy_zombie_giant
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: d067dc9d
+  - _id: Elite_d4_lv2_demon_warrior_elite
+    _prefabName: Elite_demon_warrior
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 4fc67eba
+  - _id: Elite_d4_lv2_guard_elite
+    _prefabName: Elite_guard
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 8edcc773
+  - _id: Elite_d4_lv2_Rare_demon_warrior_hammer_lv2
+    _prefabName: Rare_demon_warrior_hammer
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 6ee51a51
+  - _id: Elite_d4_lv2_skeleton_archer_ice
+    _prefabName: Elite_skeleton_archer_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 0e4d2539
+  - _id: Elite_d4_lv2_wizard_goat_ammit_ice
+    _prefabName: Elite_d3_wizard_goat_ammit_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: b1fc978a
+  - _id: Elite_d4_lv3_Boss_d3_skeleton_axe_giant
+    _prefabName: Boss_d3_skeleton_axe_giant
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: d6f4ad13
+  - _id: Elite_d4_lv3_Boss_guard
+    _prefabName: Boss_guard
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: e0db1a60
+  - _id: Elite_d4_lv3_Elite_d3_minotaur_skeleton
+    _prefabName: Boss_d3_minotaur_skeleton
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 7dee2a10
+  - _id: Elite_d4_lv3_Elite_goat_spear
+    _prefabName: Elite_goat_spear
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 050a6be1
+  - _id: Elite_d4_lv3_spider_huge
+    _prefabName: Enemy_spider_huge_lava
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 8acfdde5
+  - _id: Elite_d4_lv4_Boss_d3_skeleton_axe_giant
+    _prefabName: Boss_d3_skeleton_axe_giant
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: d6f4ad13
+  - _id: Elite_d4_lv4_Elite_demon_warrior_hammer
+    _prefabName: Elite_demon_warrior_hammer
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: f61577d6
+  - _id: Elite_d4_lv4_Elite_minotaur
+    _prefabName: Elite_minotaur
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: b92949dd
+  - _id: Elite_d4_lv4_Elite_skeleton_archer_ice
+    _prefabName: Elite_skeleton_archer_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 0e4d2539
+  - _id: Elite_d4_lv4_Rare_skeleton_archer
+    _prefabName: Rare_skeleton_archer
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 1e7b1764
+  - _id: Elite_d4_lv4_spider_huge_lava
+    _prefabName: Enemy_spider_huge_lava
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 8acfdde5
+  - _id: Elite_d4_lv5_Boss_d3_cobra_warrior
+    _prefabName: Boss_d3_cobra_warrior
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: da051664
+  - _id: Elite_d4_lv5_Boss_d3_minotaur_skeleton
+    _prefabName: Boss_d3_minotaur_skeleton
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 7dee2a10
+  - _id: Elite_d4_lv5_Boss_d3_spider_huge
+    _prefabName: Boss_d3_spider_huge
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: aed05d72
+  - _id: Elite_d4_lv5_Boss_minotaur
+    _prefabName: Boss_minotaur
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: fc2447f3
+  - _id: Elite_d4_lv5_Boss_shadow_warrior
+    _prefabName: Boss_shadow_warrior
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: c76fb0e7
+  - _id: Elite_d4_lv5_Elite_d3_wizard_goat_ammit_ice
+    _prefabName: Elite_d3_wizard_goat_ammit_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: b1fc978a
+  - _id: Elite_d4_lv5_Elite_wizard_goat_ice
+    _prefabName: Elite_wizard_goat_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: d1f7c754
+  - _id: Elite_d4_lv5_Rare_goat_spear
+    _prefabName: Rare_goat_spear
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: c48b3891
+  - _id: Elite_demon_warrior_hammer
+    _prefabName: Elite_demon_warrior_hammer
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: f61577d6
+  - _id: Elite_demon_warrior_hammer_lv2
+    _prefabName: Elite_demon_warrior_hammer
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: f61577d6
+  - _id: Elite_goat_spear
+    _prefabName: Elite_goat_spear
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 050a6be1
+  - _id: Elite_goat_spear_lv2
+    _prefabName: Enemy_goat_spear
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: b1149f77
+  - _id: Elite_guard_yeti
+    _prefabName: Elite_guard_yeti
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 9b7e5c64
+  - _id: Elite_guard_yeti_lv2
+    _prefabName: Elite_guard_yeti
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 9b7e5c64
+  - _id: Elite_minotaur
+    _prefabName: Elite_minotaur
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: b92949dd
+  - _id: Elite_minotaur_lv2
+    _prefabName: Elite_minotaur
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: b92949dd
+  - _id: Elite_minotaur_lv3
+    _prefabName: Elite_minotaur
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: b92949dd
+  - _id: Elite_skeleton_archer_ice
+    _prefabName: Elite_skeleton_archer_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 0e4d2539
+  - _id: Elite_skeleton_archer_ice_lv2
+    _prefabName: Enemy_skeleton_archer_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 55c78936
+  - _id: Elite_skeleton_archer_ice_lv3
+    _prefabName: Enemy_skeleton_archer_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 55c78936
+  - _id: Elite_wizard_goat_ice
+    _prefabName: Elite_wizard_goat_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: d1f7c754
+  - _id: Elite_wizard_goat_ice_lv2
+    _prefabName: Elite_wizard_goat_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: d1f7c754
+  - _id: Enemy_stakes
+    _prefabName: Enemy_stakes
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: a88190e9
+  - _id: goat_axe
+    _prefabName: Enemy_goat_axe
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: eceb4ad1
+  - _id: goat_axe_lv2
+    _prefabName: Enemy_goat_axe
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: eceb4ad1
+  - _id: goat_axe_lv3
+    _prefabName: Enemy_goat_axe
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: eceb4ad1
+  - _id: goat_spear
+    _prefabName: Enemy_goat_spear
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: b1149f77
+  - _id: goat_spear_lv2
+    _prefabName: Enemy_goat_spear
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: b1149f77
+  - _id: goat_spear_lv3
+    _prefabName: Enemy_goat_spear
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: b1149f77
+  - _id: guard_default
+    _prefabName: Enemy_guard_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 4575bc01
+  - _id: guard_default_lv2
+    _prefabName: Enemy_guard_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 4575bc01
+  - _id: guard_default_lv3
+    _prefabName: Enemy_guard_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 4575bc01
+  - _id: guard_elite
+    _prefabName: Elite_guard
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 8edcc773
+  - _id: guard_elite_lv2
+    _prefabName: Elite_guard
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 8edcc773
+  - _id: guard_elite_lv3
+    _prefabName: Elite_guard
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 8edcc773
+  - _id: Monster_d4_lv2_skeleton_axe_giant_lv2
+    _prefabName: Enemy_d3_skeleton_axe_giant
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 882c4c61
+  - _id: Monster_d4_lv2_skeleton_axe1
+    _prefabName: Enemy_skeleton_axe1
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 96d50351
+  - _id: Monster_d4_lv2_skeleton_axe2_lv3
+    _prefabName: Enemy_skeleton_axe2
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 94eb37e2
+  - _id: Monster_d4_lv2_skeleton_default
+    _prefabName: Enemy_skeleton_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: a8b63eb5
+  - _id: Monster_d4_lv2_skeleton_plus
+    _prefabName: Enemy_skeleton_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: a8b63eb5
+  - _id: Monster_d4_lv3_d3_skeleton_axe1
+    _prefabName: Enemy_d3_skeleton_axe1
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: e24034b7
+  - _id: Monster_d4_lv3_goat_axe
+    _prefabName: Enemy_goat_axe
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: eceb4ad1
+  - _id: Monster_d4_lv3_skeleton_archer
+    _prefabName: Enemy_skeleton_archer_fire
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: ed64ef6b
+  - _id: Monster_d4_lv3_skeleton_plus
+    _prefabName: Enemy_skeleton_axe_1
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 96d50351
+  - _id: Monster_d4_lv3_spider_tiny
+    _prefabName: Enemy_spider_tiny
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: cc85055f
+  - _id: Monster_d4_lv4_goat_axe
+    _prefabName: Enemy_goat_axe
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: eceb4ad1
+  - _id: Monster_d4_lv4_skeleton_archer_fire_lava
+    _prefabName: Enemy_skeleton_archer_fire_lava
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 77b03317
+  - _id: Monster_d4_lv4_skeleton_default
+    _prefabName: Enemy_skeleton_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: a8b63eb5
+  - _id: Monster_d4_lv4_spider_tiny
+    _prefabName: Enemy_spider_tiny
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: cc85055f
+  - _id: Monster_d4_lv4_wizard_goat
+    _prefabName: Enemy_wizard_goat
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 56109f59
+  - _id: Monster_d4_lv4_wizard_goat_ice_lv3
+    _prefabName: Enemy_wizard_goat_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: c9c6cf56
+  - _id: Monster_d4_lv5_skeleton_archer_fire_lava
+    _prefabName: Enemy_skeleton_archer_fire_lava
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 77b03317
+  - _id: Monster_d4_lv5_skeleton_archer_ice_lava
+    _prefabName: Enemy_skeleton_archer_ice_lava
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 20dd7050
+  - _id: Monster_d4_lv5_skeleton_axe2_lv3
+    _prefabName: Enemy_skeleton_axe2
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 94eb37e2
+  - _id: Monster_d4_lv5_spider_small
+    _prefabName: Enemy_spider_small
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 7258e39c
+  - _id: Monster_d4_lv5_wizard_goat_ice
+    _prefabName: Enemy_wizard_goat_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: c9c6cf56
+  - _id: Monster_d4_lv5_wizard_goat_lava
+    _prefabName: Enemy_wizard_goat_lava
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: f62e030f
+  - _id: Rare_demon_warrior_default
+    _prefabName: Rare_demon_warrior_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: b2017bf2
+  - _id: Rare_demon_warrior_hammer
+    _prefabName: Rare_demon_warrior_hammer
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 6ee51a51
+  - _id: Rare_demon_warrior_hammer_lv2
+    _prefabName: Rare_demon_warrior_hammer
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 6ee51a51
+  - _id: Rare_goat_spear
+    _prefabName: Rare_goat_spear
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: c48b3891
+  - _id: Rare_goat_spear_lv2
+    _prefabName: Rare_goat_spear
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: c48b3891
+  - _id: Rare_guard
+    _prefabName: Rare_guard
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 14febf67
+  - _id: Rare_skeleton_archer
+    _prefabName: Rare_skeleton_archer
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 1e7b1764
+  - _id: Rare_skeleton_archer_lv2
+    _prefabName: Rare_skeleton_archer
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 1e7b1764
+  - _id: Rare_skeleton_axe2
+    _prefabName: Rare_skeleton_axe2
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 996ec261
+  - _id: Rare_wizard_goat
+    _prefabName: Rare_wizard_goat
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: bca1648d
+  - _id: Rare_wizard_goat_lv2
+    _prefabName: Rare_wizard_goat
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: bca1648d
+  - _id: Rare_zombie_default
+    _prefabName: Rare_zombie_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 79f2e115
+  - _id: Rare_zombie_poison
+    _prefabName: Rare_zombie_poison
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 949e8abc
+  - _id: skeleton_archer
+    _prefabName: Enemy_skeleton_archer
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 7a063272
+  - _id: skeleton_archer_fire
+    _prefabName: Enemy_skeleton_archer
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: ed64ef6b
+  - _id: skeleton_archer_fire_lava
+    _prefabName: Enemy_skeleton_archer_fire_lava
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 77b03317
+  - _id: skeleton_archer_ice
+    _prefabName: Enemy_skeleton_archer_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 55c78936
+  - _id: skeleton_archer_ice_lava
+    _prefabName: Enemy_skeleton_archer_ice_lava
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 20dd7050
+  - _id: skeleton_archer_ice_lv2
+    _prefabName: Enemy_skeleton_archer_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 55c78936
+  - _id: skeleton_archer_ice_lv3
+    _prefabName: Enemy_skeleton_archer_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 55c78936
+  - _id: skeleton_archer_lv2
+    _prefabName: Enemy_skeleton_archer
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 7a063272
+  - _id: skeleton_archer_lv3
+    _prefabName: Enemy_skeleton_archer
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 7a063272
+  - _id: skeleton_archer_poison
+    _prefabName: Enemy_skeleton_archer_poison
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: bf3891d1
+  - _id: skeleton_archer_thunder
+    _prefabName: Enemy_skeleton_archer_thunder
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 9a210f9b
+  - _id: skeleton_axe_giant
+    _prefabName: Enemy_skeleton_axe_giant
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 6ce8e9a9
+  - _id: skeleton_axe_giant_lv2
+    _prefabName: Enemy_skeleton_axe_giant
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 6ce8e9a9
+  - _id: skeleton_axe_giant_lv3
+    _prefabName: Enemy_skeleton_axe_giant
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 6ce8e9a9
+  - _id: skeleton_axe_giant_normal2
+    _prefabName: Enemy_skeleton_axe_giant
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 6ce8e9a9
+  - _id: skeleton_axe1
+    _prefabName: Enemy_skeleton_axe1
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 96d50351
+  - _id: skeleton_axe1_lv2
+    _prefabName: Enemy_skeleton_axe1
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 96d50351
+  - _id: skeleton_axe1_lv3
+    _prefabName: Enemy_skeleton_axe1
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 96d50351
+  - _id: skeleton_axe2
+    _prefabName: Enemy_skeleton_axe2
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 94eb37e2
+  - _id: skeleton_axe2_lv2
+    _prefabName: Enemy_skeleton_axe2
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 94eb37e2
+  - _id: skeleton_axe2_lv3
+    _prefabName: Enemy_skeleton_axe2
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 94eb37e2
+  - _id: skeleton_default
+    _prefabName: Enemy_skeleton_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: a8b63eb5
+  - _id: skeleton_default_lv2
+    _prefabName: Enemy_skeleton_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: a8b63eb5
+  - _id: skeleton_default_lv3
+    _prefabName: Enemy_skeleton_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: a8b63eb5
+  - _id: skeleton_plus
+    _prefabName: Enemy_skeleton_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: a8b63eb5
+  - _id: skeleton_plus_lv2
+    _prefabName: Enemy_skeleton_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: a8b63eb5
+  - _id: skeleton_plus_lv3
+    _prefabName: Enemy_skeleton_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: a8b63eb5
+  - _id: skeleton_tutorial
+    _prefabName: Enemy_skeleton_tutorial
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: fe4226da
+  - _id: spider_huge
+    _prefabName: Enemy_spider_huge
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 55e89b22
+  - _id: spider_huge_lava
+    _prefabName: Enemy_spider_huge_lava
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 8acfdde5
+  - _id: spider_small
+    _prefabName: Enemy_spider_small
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 7258e39c
+  - _id: spider_tiny
+    _prefabName: Enemy_spider_tiny
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: cc85055f
+  - _id: wizard_goat
+    _prefabName: Enemy_wizard_goat
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 56109f59
+  - _id: wizard_goat_ice
+    _prefabName: Enemy_wizard_goat_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: c9c6cf56
+  - _id: wizard_goat_ice_lv2
+    _prefabName: Enemy_wizard_goat_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: c9c6cf56
+  - _id: wizard_goat_ice_lv3
+    _prefabName: Enemy_wizard_goat_ice
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: c9c6cf56
+  - _id: wizard_goat_lava
+    _prefabName: Enemy_wizard_goat_lava
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: f62e030f
+  - _id: wizard_goat_lv2
+    _prefabName: Enemy_wizard_goat
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 56109f59
+  - _id: wizard_goat_lv3
+    _prefabName: Enemy_wizard_goat
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 56109f59
+  - _id: zombie_default
+    _prefabName: Enemy_zombie_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: ac08d906
+  - _id: zombie_default_lv2
+    _prefabName: Enemy_zombie_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: ac08d906
+  - _id: zombie_default_lv3
+    _prefabName: Enemy_zombie_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: ac08d906
+  - _id: zombie_giant
+    _prefabName: Enemy_zombie_giant
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: d067dc9d
+  - _id: zombie_giant_lv2
+    _prefabName: Enemy_zombie_giant
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: d067dc9d
+  - _id: zombie_giant_lv3
+    _prefabName: Enemy_zombie_giant
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: d067dc9d
+  - _id: zombie_giant_tower1
+    _prefabName: Enemy_zombie_giant
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: d067dc9d
+  - _id: zombie_plus
+    _prefabName: Enemy_zombie_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: ac08d906
+  - _id: zombie_plus_lv2
+    _prefabName: Enemy_zombie_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: ac08d906
+  - _id: zombie_plus_lv3
+    _prefabName: Enemy_zombie_default
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: ac08d906
+  - _id: zombie_poison
+    _prefabName: Enemy_zombie_poison
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 4fe9572c
+  - _id: zombie_poison_lv2
+    _prefabName: Enemy_zombie_poison
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 4fe9572c
+  - _id: zombie_poison_lv3
+    _prefabName: Enemy_zombie_poison
+    _prefab: {fileID: 0}
+    _isNeedCache: 0
+    _prefabId: 4fe9572c

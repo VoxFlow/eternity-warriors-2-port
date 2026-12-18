@@ -1,0 +1,7 @@
+public enum EW_ANI_EVENT_TYPE
+{
+	NORMAL = 0,
+	FIRE_BULLET = 1,
+	FIRE_BULLET_CLOSE = 2,
+	FIRE_BULLET_FAR = 3
+}

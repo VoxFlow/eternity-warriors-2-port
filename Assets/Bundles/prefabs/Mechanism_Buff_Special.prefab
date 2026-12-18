@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1643714803407272
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 4125486914142272}
+  - 114: {fileID: 114633587427953339}
+  m_Layer: 0
+  m_Name: Mechanism_Buff_Special
+  m_TagString: lighting
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4125486914142272
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1643714803407272}
+  m_LocalRotation: {x: 0, y: 0.7009085, z: 0, w: -0.7132513}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+--- !u!114 &114633587427953339
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1643714803407272}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d15c60bdd2f33974d7c1f00a0ffd22f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  _reactiveInterval: 15
+  _effect: {fileID: 1010988973967858, guid: 52b0c79c4200fa2489c58021d1250acc, type: 2}
+  _buffData:
+  - type: 6
+    data: 0.3
+    duration: 2
+    weight: 450
+  - type: 5
+    data: 0.5
+    duration: 8
+    weight: 450
+  - type: 11
+    data: 0.2
+    duration: 8
+    weight: 50
+  - type: 12
+    data: 1
+    duration: 8
+    weight: 50
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1643714803407272}
+  m_IsPrefabParent: 1
+  m_IsExploded: 0

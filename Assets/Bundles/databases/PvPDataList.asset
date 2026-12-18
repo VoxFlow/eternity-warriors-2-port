@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36ed8a6b60b176eb009f020a170f0359, type: 3}
+  m_Name: PvPDataList
+  m_EditorClassIdentifier:
+  _levels:
+  - _levelID: pvp_01_map_01
+    _roundNumber: 3
+    _roundTime: 300
+  - _levelID: pvp_01_map_01
+    _roundNumber: 3
+    _roundTime: 300
+  - _levelID: pvp_01_map_01
+    _roundNumber: 3
+    _roundTime: 300
+  - _levelID: pvp_01_map_01
+    _roundNumber: 3
+    _roundTime: 300
+  _matchConditionPractice:
+  - _id: power_rule_1
+    _condition: POWER > PowerValue *( 1 - 0.1) - 20 AND POWER < PowerValue * (1 + 0.1)+20
+  - _id: power_rule_2
+    _condition: POWER > PowerValue *( 1 - 0.12) - 50 AND POWER < PowerValue * (1 + 0.12)+50
+  - _id: power_rule_3
+    _condition: POWER > PowerValue *( 1 - 0.14) - 70 AND POWER < PowerValue * (1 + 0.14)+70
+  - _id: power_rule_4
+    _condition: POWER > PowerValue *( 1 - 0.15) - 100 AND POWER < PowerValue * (1 + 0.15)+100
+  _matchConditionTournament:
+  - _id: rule_easy_1
+    _condition: 'SCORE > ScoreValue - 5 AND SCORE < ScoreValue + 5 AND SCORE<300 AND POWER > PowerValue *( 1 - 0.1) - 20 AND POWER < PowerValue * (1 + 0.1) + 20 '
+  - _id: rule_easy_2
+    _condition: SCORE > ScoreValue - 20 AND SCORE < ScoreValue + 20 AND SCORE<300 AND POWER > PowerValue *( 1 - 0.12) - 50 AND POWER < PowerValue * (1 + 0.12) + 50
+  - _id: rule_easy_3
+    _condition: SCORE > ScoreValue - 100 AND SCORE < ScoreValue + 100 AND SCORE<300 AND POWER > PowerValue *( 1 - 0.14) - 100 AND POWER < PowerValue * (1 + 0.14) + 100
+  - _id: rule_normal_1
+    _condition: SCORE > ScoreValue - 5 AND SCORE < ScoreValue + 5 AND SCORE<661 AND SCORE>=300 AND POWER > PowerValue *( 1 - 0.2) - 50 AND POWER < PowerValue * (1 + 0.2) + 50
+  - _id: rule_normal_2
+    _condition: SCORE > ScoreValue - 20 AND SCORE < ScoreValue + 20 AND SCORE<661  AND SCORE>=300 AND POWER> PowerValue *( 1 - 0.22) - 70 AND POWER < PowerValue * (1 + 0.22) + 70
+  - _id: rule_normal_3
+    _condition: SCORE > ScoreValue - 100 AND SCORE < ScoreValue + 100 AND SCORE<661 AND SCORE>=300 AND POWER > PowerValue *( 1 - 0.24) - 100 AND POWER < PowerValue * (1 + 0.24) + 100
+  - _id: rule_hard_1
+    _condition: SCORE > ScoreValue - 5 AND SCORE < ScoreValue + 5 AND SCORE>=661
+  - _id: rule_hard_2
+    _condition: SCORE > ScoreValue - 20 AND SCORE < ScoreValue + 20 AND SCORE>=661
+  - _id: rule_hard_3
+    _condition: SCORE > ScoreValue * (1 - 0.01) - 100 AND SCORE < ScoreValue * (1 + 0.01) + 100 AND SCORE>=661
+  - _id: rule_strong_1
+    _condition: SCORE > ScoreValue - 5 AND SCORE < ScoreValue + 5 AND POWER>7000
+  - _id: rule_strong_2
+    _condition: SCORE > ScoreValue - 20 AND SCORE < ScoreValue + 20 AND POWER>7000
+  - _id: rule_strong_3
+    _condition: SCORE > ScoreValue * (1 - 0.01) - 100 AND SCORE < ScoreValue * (1 + 0.01) + 100  AND POWER>7000
+  _powerRecoverTime: 1800
+  _maxPower: 5
+  _powerRecoverCost: 25
+  _dailyTimes: 10
+  _dailyReward: 5
+  _pvpTimes: 05000000190000002800000041000000c8000000900100002003000014050000280a000010270000
+  _pvpTimeRewards: 01000000020000000300000004000000050000000a000000140000001e0000003200000064000000
+  _rewardData:
+  - _rankLow: 1
+    _rankHight: 1
+    _freeMboxTime: 15
+  - _rankLow: 2
+    _rankHight: 10
+    _freeMboxTime: 10
+  - _rankLow: 11
+    _rankHight: 50
+    _freeMboxTime: 5
+  - _rankLow: 51
+    _rankHight: 200
+    _freeMboxTime: 2
+  - _rankLow: 201
+    _rankHight: 1000
+    _freeMboxTime: 0
+  - _rankLow: 1001
+    _rankHight: 5000
+    _freeMboxTime: 0
+  - _rankLow: 5001
+    _rankHight: 10000
+    _freeMboxTime: 0
+  - _rankLow: 10001
+    _rankHight: 25000
+    _freeMboxTime: 0
+  _pvpWinningSteakData:
+  - _streakMin: 5
+    _streakMax: 9
+    _streakBonus: 10
+  - _streakMin: 10
+    _streakMax: 19
+    _streakBonus: 20
+  - _streakMin: 20
+    _streakMax: 10000
+    _streakBonus: 30

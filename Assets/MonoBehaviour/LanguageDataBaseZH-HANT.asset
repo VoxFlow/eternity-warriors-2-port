@@ -1,0 +1,2432 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5f79921028f2e949b841be399aa49eb, type: 3}
+  m_Name: LanguageDataBaseZH-HANT
+  m_EditorClassIdentifier:
+  stringTable:
+  - key: IDS_LOOT
+    text: 獲得 {0}{1}{2}
+  - key: IDS_LEVELUP
+    text: 等級提升至 {0}
+  - key: IDS_ACHIEVEMENT
+    text: .
+  - key: IDS_CHEST
+    text: .
+  - key: IDS_REVIVE
+    text: 您已經復活！
+  - key: IDS_INFO_MC_DEAD
+    text: 您被敵人殺死!
+  - key: IDS_INFO_LOSE_WARNING
+    text: 如果不復活，您將失去：
+  - key: IDS_BUTTON_GIVE_UP
+    text: 離開
+  - key: IDS_BUTTON_REVIVE
+    text: 復活
+  - key: IDS_POPUP_EXIT
+    text: 您確定要離開？您將失去所有拾取的寶物。
+  - key: IDS_POPUP_BU_HC
+    text: 您的寶石數量不足，是否需要購買？
+  - key: IDS_POPUP_BU_SC
+    text: 您的銀幣數量不足，是否需要購買？
+  - key: IDS_BUTTON_YES
+    text: 確定
+  - key: IDS_BUTTON_NO
+    text: 取消
+  - key: IDS_BUTTON_OK
+    text: 確定
+  - key: IDS_BUTTON_UPGRADE
+    text: 升級
+  - key: IDS_BUTTON_EQUIP
+    text: 裝備
+  - key: IDS_BUTTON_SALVAGE
+    text: .
+  - key: IDS_BUTTON_SELL
+    text: 出售
+  - key: IDS_POPUP_SALVAGE
+    text: .
+  - key: IDS_POPUP_SALVAGE_RESULT
+    text: .
+  - key: IDS_HINT_SALVAGE
+    text: .
+  - key: IDS_TITLE_COMPLETE_LEVEL
+    text: 過關！
+  - key: IDS_TITLE_TIMEUP
+    text: .
+  - key: IDS_BUTTON_INVENTORY
+    text: 背包
+  - key: IDS_BUTTON_NEXT_LEVEL
+    text: 下一關
+  - key: IDS_TITLE_FAILED
+    text: 闖關失敗!
+  - key: IDS_KILL_BOSS
+    text: 戰勝 boss，拾取您的寶物。
+  - key: IDS_AS_CANCEL_TITLE
+    text: 取消
+  - key: IDS_AS_CANCEL_TEXT
+    text: .
+  - key: IDS_AS_BUTTON_ONE
+    text: 確定
+  - key: IDS_AS_BUTTON_TWO
+    text: 確定
+  - key: IDS_AS_CHECK_VERSION
+    text: 檢測版本
+  - key: IDS_AS_MISSING_FILES_TITLE
+    text: .
+  - key: IDS_AS_MISSING_FILES_TEXT
+    text: .
+  - key: IDS_AS_MISSING_FILES_BUTTON_ONE
+    text: 確定
+  - key: IDS_AS_NO_INTERNET_TITLE
+    text: .
+  - key: IDS_AS_NO_INTERNET_TEXT
+    text: .
+  - key: IDS_AS_NO_INTERNET_BUTTON_ONE
+    text: 確定
+  - key: IDS_AS_CONNECTION_ERROR_TITLE
+    text: .
+  - key: IDS_AS_CONNECTION_ERROR_TEXT
+    text: .
+  - key: IDS_AS_CONNECTION_ERROR_BUTTON_ONE
+    text: 確定
+  - key: IDS_AS_UPDATE_REQUIRED_TITLE
+    text: .
+  - key: IDS_AS_UPDATE_REQUIRED_TEXT
+    text: .
+  - key: IDS_AS_UPDATE_REQUIRED_BUTTON_ONE
+    text: 確定
+  - key: IDS_AS_UPDATE_AVAILABLE_TITLE
+    text: 新版本！
+  - key: IDS_AS_UPDATE_AVAILABLE_TEXT
+    text: 新版本登場！立即從商店更新！
+  - key: IDS_AS_UPDATE_AVAILABLE_BUTTON_ONE
+    text: 載入中...
+  - key: IDS_AS_UPDATE_AVAILABLE_BUTTON_TWO
+    text: .
+  - key: IDS_AS_DOWNLOADING_TEXT
+    text: 載入中...
+  - key: IDS_AS_LOADING_TEXT
+    text: 載入中...
+  - key: IDS_DOOR_OPEN
+    text: 門已經開啟！
+  - key: IDS_ATTACK
+    text: +{0} 攻擊
+  - key: IDS_FIRE_ATT
+    text: +{0} 火屬性攻擊
+  - key: IDS_POSION_ATT
+    text: +{0} 毒屬性攻擊
+  - key: IDS_THUNDER_ATT
+    text: +{0} 雷屬性攻擊
+  - key: IDS_ICE_ATT
+    text: +{0} 冰屬性攻擊
+  - key: IDS_CRIT_RATE
+    text: +{0}% 暴擊率
+  - key: IDS_CRIT_DAMAGE
+    text: +{0}% 暴擊傷害
+  - key: IDS_EXP_ADD
+    text: .
+  - key: IDS_RAGE_RESTORE
+    text: .
+  - key: IDS_MANA_RESTORE
+    text: .
+  - key: IDS_HP_RESTORE
+    text: .
+  - key: IDS_RUN_SPEED_P
+    text: .
+  - key: IDS_HP
+    text: +{0} 生命
+  - key: IDS_MANA
+    text: .
+  - key: IDS_FIRE_RESIST
+    text: +{0} 火屬性抵抗
+  - key: IDS_POSION_RESIST
+    text: +{0} 毒屬性抵抗
+  - key: IDS_THUNDER_RESIST
+    text: +{0} 雷屬性抵抗
+  - key: IDS_ICE_RESIST
+    text: +{0} 冰屬性抵抗
+  - key: IDS_DEF
+    text: +{0} 防禦
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1
+    text: 無鋒戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1_A
+    text: 精製戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1_B
+    text: 屠夫戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1_C
+    text: 學徒戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1_D
+    text: 軍用戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2
+    text: 蠻人戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2_A
+    text: 精鐵戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2_B
+    text: 精銅戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2_C
+    text: 精鋼戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2_D
+    text: 秘銀戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3
+    text: 鮮血戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3_A
+    text: 圓月戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3_B
+    text: 遠古戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3_C
+    text: 掠奪者戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3_D
+    text: 火焰戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4
+    text: 精英戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4_A
+    text: 雙面戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4_B
+    text: 開山戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4_C
+    text: 復仇戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4_D
+    text: 隕滅戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1
+    text: 尖刺鐮刀
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1_A
+    text: 死神鐮刀
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1_B
+    text: 噩夢鐮刀
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1_C
+    text: 黑暗鐮刀
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1_D
+    text: 審判鐮刀
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2
+    text: 惡魔鐮刀
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2_A
+    text: 熔岩鐮刀
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2_B
+    text: 血玉鐮刀
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2_C
+    text: 邪惡鐮刀
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2_D
+    text: 黯滅鐮刀
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1
+    text: 穿骨劍
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1_A
+    text: 制裁劍
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1_B
+    text: 死神劍
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1_C
+    text: 烈火劍
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1_D
+    text: 聖靈劍
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2
+    text: 滅魂劍
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2_A
+    text: 亡靈劍
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2_B
+    text: 遠古劍
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2_C
+    text: 復仇劍
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2_D
+    text: 將軍劍
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5
+    text: 黃金戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5_A
+    text: 制裁戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5_B
+    text: 烈火戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5_C
+    text: 榮光戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5_D
+    text: 戰神戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6
+    text: 亡靈戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6_A
+    text: 惡魔戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6_B
+    text: 滅魂戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6_C
+    text: 削骨戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6_D
+    text: 天罰戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7
+    text: 斷魂戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7_A
+    text: 地獄戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7_B
+    text: 聖甲戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7_C
+    text: 熔岩戰斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7_D
+    text: 玄秘戰斧
+  - key: IDS_NAME_ARMOR_DH_WARRIOR0
+    text: 無頭盔
+  - key: IDS_NAME_ARMOR_DH_WARRIOR1
+    text: 戰士頭盔
+  - key: IDS_NAME_ARMOR_DH_WARRIOR2
+    text: 泰坦頭盔
+  - key: IDS_NAME_ARMOR_DH_WARRIOR3
+    text: 皇家頭盔
+  - key: IDS_NAME_ARMOR_DH_WARRIOR4
+    text: 戰神頭盔
+  - key: IDS_NAME_ARMOR_DH_WARRIOR5
+    text: 刺客頭盔
+  - key: IDS_NAME_ARMOR_DH_WARRIOR6
+    text: 將軍頭盔
+  - key: IDS_NAME_ARMOR_DH_WARRIOR7
+    text: 龍鱗頭盔
+  - key: IDS_NAME_ARMOR_DH_WARRIOR8
+    text: 惡魔頭盔
+  - key: IDS_NAME_ARMOR_DS_WARRIOR1
+    text: 戰士肩甲
+  - key: IDS_NAME_ARMOR_DS_WARRIOR2
+    text: 泰坦肩甲
+  - key: IDS_NAME_ARMOR_DS_WARRIOR3
+    text: 皇家肩甲
+  - key: IDS_NAME_ARMOR_DS_WARRIOR4
+    text: 戰神肩甲
+  - key: IDS_NAME_ARMOR_DS_WARRIOR5
+    text: 刺客肩甲
+  - key: IDS_NAME_ARMOR_DS_WARRIOR6
+    text: 將軍肩甲
+  - key: IDS_NAME_ARMOR_DS_WARRIOR7
+    text: 龍鱗肩甲
+  - key: IDS_NAME_ARMOR_DS_WARRIOR8
+    text: 惡魔肩甲
+  - key: IDS_NAME_ARMOR_DB_WARRIOR1
+    text: 戰士腰帶
+  - key: IDS_NAME_ARMOR_DB_WARRIOR2
+    text: 泰坦腰帶
+  - key: IDS_NAME_ARMOR_DB_WARRIOR3
+    text: 皇家腰帶
+  - key: IDS_NAME_ARMOR_DB_WARRIOR4
+    text: 戰神腰帶
+  - key: IDS_NAME_ARMOR_DB_WARRIOR5
+    text: 刺客腰帶
+  - key: IDS_NAME_ARMOR_DB_WARRIOR6
+    text: 將軍腰帶
+  - key: IDS_NAME_ARMOR_DB_WARRIOR7
+    text: 龍鱗腰帶
+  - key: IDS_NAME_ARMOR_DB_WARRIOR8
+    text: 惡魔腰帶
+  - key: IDS_NAME_ARMOR_DA_WARRIOR1
+    text: 戰士臂甲
+  - key: IDS_NAME_ARMOR_DA_WARRIOR2
+    text: 泰坦臂甲
+  - key: IDS_NAME_ARMOR_DA_WARRIOR3
+    text: 皇家臂甲
+  - key: IDS_NAME_ARMOR_DA_WARRIOR4
+    text: 戰神臂甲
+  - key: IDS_NAME_ARMOR_DA_WARRIOR5
+    text: 刺客臂甲
+  - key: IDS_NAME_ARMOR_DA_WARRIOR6
+    text: 將軍臂甲
+  - key: IDS_NAME_ARMOR_DA_WARRIOR7
+    text: 龍鱗臂甲
+  - key: IDS_NAME_ARMOR_DA_WARRIOR8
+    text: 惡魔臂甲
+  - key: IDS_NAME_ARMOR_DL_WARRIOR1
+    text: 戰士腿甲
+  - key: IDS_NAME_ARMOR_DL_WARRIOR2
+    text: 泰坦腿甲
+  - key: IDS_NAME_ARMOR_DL_WARRIOR3
+    text: 皇家腿甲
+  - key: IDS_NAME_ARMOR_DL_WARRIOR4
+    text: 戰神腿甲
+  - key: IDS_NAME_ARMOR_DL_WARRIOR5
+    text: 刺客腿甲
+  - key: IDS_NAME_ARMOR_DL_WARRIOR6
+    text: 將軍腿甲
+  - key: IDS_NAME_ARMOR_DL_WARRIOR7
+    text: 龍鱗腿甲
+  - key: IDS_NAME_ARMOR_DL_WARRIOR8
+    text: 惡魔腿甲
+  - key: IDS_NAME_ARMOR_DH_WARRIOR9
+    text: 法老護肩
+  - key: IDS_NAME_ARMOR_DS_WARRIOR9
+    text: 法老肩甲
+  - key: IDS_NAME_ARMOR_DB_WARRIOR9
+    text: 法老腰帶
+  - key: IDS_NAME_ARMOR_DA_WARRIOR9
+    text: 法老臂甲
+  - key: IDS_NAME_ARMOR_DL_WARRIOR9
+    text: 法老綁腿
+  - key: IDS_NAME_ELEMENT_LEVEL1
+    text: 一級元素
+  - key: IDS_NAME_ELEMENT_LEVEL2
+    text: 二級元素
+  - key: IDS_NAME_ELEMENT_LEVEL3
+    text: 三級元素
+  - key: IDS_NAME_ELEMENT_LEVEL4
+    text: 四級元素
+  - key: IDS_NAME_ELEMENT_LEVEL5
+    text: 五級元素
+  - key: IDS_NAME_DRUG_HP
+    text: 生命藥水
+  - key: IDS_NAME_DRUG_MANA
+    text: .
+  - key: IDS_NAME_DRUG_RAGE
+    text: 怒氣藥水
+  - key: IDS_TUTORIAL_MOVE_FORWARD
+    text: 使用左邊的搖杆移動。
+  - key: IDS_TUTORIAL_CLEAR_YOUR_WAY
+    text: 按住攻擊鍵進行攻擊。
+  - key: IDS_TUTORIAL_GOOD_JOB
+    text: 漂亮！
+  - key: IDS_TUTORIAL_LET_FIGHT
+    text: 殺死所有敵人，即可通過本關。
+  - key: IDS_TUTORIAL_USE_SKILL
+    text: 按下技能按鈕釋放技能。
+  - key: IDS_TUTORIAL_KILL_ALL
+    text: 殺掉所有敵人，即可進入到下一個關卡。
+  - key: IDS_TUTORIAL_OPEN_INVENTORY
+    text: 打開背包，查看您的物品吧。
+  - key: IDS_TUTORIAL_CLICK_SALVAGE
+    text: .
+  - key: IDS_TUTORIAL_ELEMENT_IS_FOR_WEAPON_UPGRADE
+    text: .
+  - key: IDS_TUTORIAL_UPGRADE_YOUR_WEAPON
+    text: 升級武器，使其變得更強大。
+  - key: IDS_TUTORIAL_BUY_LIFE_POTION
+    text: .
+  - key: IDS_TUTORIAL_BACK_TO_BATTLE
+    text: .
+  - key: IDS_TUTORIAL_GO_TO_NEXT_LEVEL
+    text: .
+  - key: IDS_TUTORIAL_USE_LIFE_POTION
+    text: .
+  - key: IDS_TUTORIAL_REVIVE_BY_GEMS
+    text: .
+  - key: IDS_NAME_DRUG_HP_10
+    text: 生命藥水 × 10
+  - key: IDS_NAME_DRUG_RAGE_10
+    text: 怒氣藥水 × 10
+  - key: IDS_NAME_GEMS
+    text: '{0} 顆寶石'
+  - key: IDS_NAME_COINS
+    text: '{0} 枚銀幣'
+  - key: IDS_TUTORIAL_OPEN_TREASURE_CHEST
+    text: 打開寶箱，您會發現寶物。
+  - key: IDS_TUTORIAL_LEVEL_CLEAR
+    text: 過關！
+  - key: IDS_TUTORIAL_YOU_HAVE_GOT
+    text: 恭喜您得到：
+  - key: IDS_NAME_GEMS_110
+    text: 110 顆寶石
+  - key: IDS_NAME_COINS_5500
+    text: 5,500 枚銀幣
+  - key: IDS_NAME_GEMS_260
+    text: 260 顆寶石
+  - key: IDS_NAME_COINS_13000
+    text: 13,000 枚銀幣
+  - key: IDS_NAME_GEMS_640
+    text: 640 顆寶石
+  - key: IDS_NAME_COINS_32000
+    text: 32,000 枚銀幣
+  - key: IDS_NAME_GEMS_2000
+    text: 2,000 顆寶石
+  - key: IDS_NAME_COINS_100000
+    text: 100,000 枚銀幣
+  - key: IDS_NAME_GEMS_5200
+    text: 5,200 顆寶石
+  - key: IDS_NAME_COINS_260000
+    text: 260,000 枚銀幣
+  - key: IDS_IAP_PURCHASE_SUCCESSFUL
+    text: 購買成功！
+  - key: IDS_IAP_PURCHASE_FAILED
+    text: 購買失敗
+  - key: IDS_MAP_TOWER1
+    text: 亡靈塔
+  - key: IDS_MAP_TOWER2
+    text: 惡魔村落
+  - key: IDS_MAP_DUNGEON1
+    text: 蜘蛛洞穴
+  - key: IDS_MAP_DUNGEON2
+    text: 熔岩洞穴
+  - key: IDS_MAP_DUNGEON3
+    text: 遺忘神廟
+  - key: IDS_MAP_DUNGEON5
+    text: 激戰Boss
+  - key: IDS_MAP_FLOOR1
+    text: 第 1 層
+  - key: IDS_MAP_FLOOR2
+    text: 第 2 層
+  - key: IDS_MAP_FLOOR3
+    text: 第 3 層
+  - key: IDS_MAP_FLOOR4
+    text: 第 4 層
+  - key: IDS_MAP_FLOOR5
+    text: 第 5 層
+  - key: IDS_MAP_FLOOR6
+    text: 第 6 層
+  - key: IDS_MAP_FLOOR7
+    text: 第 7 層
+  - key: IDS_MAP_FLOOR8
+    text: 第 8 層
+  - key: IDS_MAP_FLOOR9
+    text: 第 9 層
+  - key: IDS_MAP_FLOOR10
+    text: 第 10 層
+  - key: IDS_MAP_ENDLESS
+    text: 洞穴
+  - key: IDS_BUTTON_SINGLE_PLAY
+    text: 單人遊戲
+  - key: IDS_BUTTON_MULTI_PLAY
+    text: 多人遊戲
+  - key: IDS_BUTTON_SHOP
+    text: 商店
+  - key: IDS_BUTTON_INVENTORY
+    text: 背包
+  - key: IDS_BUTTON_LOBBY
+    text: 連線大廳
+  - key: IDS_BUTTON_CREATE
+    text: 建立
+  - key: IDS_BUTTON_QUICK_JOIN
+    text: .
+  - key: IDS_BUTTON_NORMAL
+    text: 普通
+  - key: IDS_BUTTON_HARD
+    text: 困難
+  - key: IDS_BUTTON_LEVEL_SELECT
+    text: .
+  - key: IDS_BUTTON_LOADING
+    text: 載入中...
+  - key: IDS_BUTTON_NEXT
+    text: 下一關
+  - key: IDS_BUTTON_SCORE
+    text: .
+  - key: IDS_BUTTON_RANK
+    text: 評價
+  - key: IDS_BUTTON_BONUS
+    text: '銀幣:'
+  - key: IDS_BUTTON_OPEN_INVENTORY
+    text: .
+  - key: IDS_BUTTON_SELECT_THIS_WEAPON
+    text: .
+  - key: IDS_BUTTON_SURE_TO_SALVAGE_THIS_ITEM
+    text: .
+  - key: IDS_BUTTON_ELEMENT_FOR_UPGRADE
+    text: .
+  - key: IDS_BUTTON_UPGRADE_YOUR_WEAPON
+    text: .
+  - key: IDS_BUTTON_BUY_SOMETHING
+    text: 現在去買一瓶藥水。
+  - key: IDS_BUTTON_BUY_HEALTH_POTION
+    text: 點選購買生命藥水。
+  - key: IDS_BUTTON_START_YOU_TRIP
+    text: 做得好，讓我們重返戰場！
+  - key: IDS_GUEST
+    text: 戰士
+  - key: IDS_LEVEL_LIMIT
+    text: 可裝備等級 {0}
+  - key: IDS_SKILL_UNLOCK_BLOCK
+    text: '[#ffff00]新技能解鎖：格檔'
+  - key: IDS_SKILL_BLOCK
+    text: 格檔
+  - key: IDS_APP_TEXT1
+    text: 您的應用程式內購買功能已經停用，如欲購買物品，您必須先開啟此選項。
+  - key: IDS_COPYRIGHT
+    text: (c) 2012.Glu Mobile Inc. All rights reserved  Eternity Warriors 2, Glu, the g-man logo are the trademarks and/or registered trademarks of Glu Mobile Inc. and its affiliates in the United States and/or other jurisdictions. Your use of Eternity Warriors 2 is subject to Glu Mobile's Terms of Use (www.glu.com/terms) and Privacy Policy. (www.glu.com/privacy)
+  - key: IDS_NEXT_FLOOR
+    text: 您將進入關卡...
+  - key: IDS_YOU_GET
+    text: 您得到：
+  - key: IDS_NEW_ATTRIBUTE
+    text: 獲得新屬性：
+  - key: IDS_SELECT_TOWER
+    text: 選擇一個關卡
+  - key: IDS_LOAD_NEXT_AREA
+    text: 您將進入關卡...
+  - key: IDS_FILTER_SINGLE
+    text: 單手武器
+  - key: IDS_FILTER_HEAVY
+    text: 雙手武器
+  - key: IDS_FILTER_HELM
+    text: 頭盔
+  - key: IDS_FILTER_SHOULDER
+    text: 肩甲
+  - key: IDS_FILTER_CHEST
+    text: 腰帶
+  - key: IDS_FILTER_ARMS
+    text: 臂甲
+  - key: IDS_FILTER_LEGS
+    text: 腿甲
+  - key: IDS_FILTER_ELEMENT
+    text: 元素
+  - key: IDS_FILTER_POTIONS
+    text: 藥水
+  - key: IDS_FILTER_WEAPON
+    text: 武器
+  - key: IDS_FILTER_IAP
+    text: 銀行
+  - key: IDS_FILTER_FEATURED
+    text: 推薦
+  - key: IDS_IAP_BUY_GEMS
+    text: 您想購買 {0} 顆寶石？
+  - key: IDS_IAP_BUY_COIN
+    text: 您想購買 {0} 枚銀幣？
+  - key: IDS_IAP_FOR
+    text: 需要
+  - key: IDS_MULTI_FAILED
+    text: 闖關失敗!
+  - key: IDS_MULTI_CONNECTING
+    text: 連線中...
+  - key: IDS_MULTI_CANNOT_CONNECT_TO_SERVER
+    text: 伺服器連線失敗。
+  - key: IDS_MULTI_RETRY
+    text: 重試
+  - key: IDS_MULTI_DISCONNECTED_FROM_SERVER
+    text: 失去連線
+  - key: IDS_MULTI_FAILED_CREATE_GAME
+    text: 建立遊戲失敗
+  - key: IDS_MULTI_FAILED_JOIN_GAME
+    text: 加入遊戲失敗
+  - key: IDS_MULTI_FAILED_QUICK_JOIN_GAME
+    text: .
+  - key: IDS_BUTTON_CLOSE
+    text: 關閉
+  - key: IDS_MULTI_CHECK_NETWORK
+    text: 檢查網路
+  - key: IDS_MULTI_FAILED_CONNECT_NETWORK
+    text: 網路連線失敗
+  - key: IDS_MULTI_NEW_UPDATE
+    text: 多人模式需要將遊戲更新到最新版本，現在更新？
+  - key: IDS_INVENTORY_FULL
+    text: 背包空間不足，較差的物品將會自動出售。您獲得：
+  - key: IDS_DIED_CAMERA
+    text: 視角轉換
+  - key: IDS_UPGRADE_SUCCESS
+    text: 升級成功！
+  - key: IDS_UPGRADE_FAIL
+    text: 升級失敗！
+  - key: IDS_PAUSE_TITLE
+    text: 遊戲暫停
+  - key: IDS_PAUSE_BUTTON_RESUME
+    text: 回到遊戲
+  - key: IDS_PAUSE_BUTTON_MAIN_MENU
+    text: 返回主選單
+  - key: IDS_EQUIPPED
+    text: 已裝備
+  - key: IDS_YOU_OWN
+    text: 已有：
+  - key: IDS_COST
+    text: 花費
+  - key: IDS_LV
+    text: 等級
+  - key: IDS_WAITING
+    text: 等待其他玩家加入
+  - key: IDS_ROOM
+    text: '{0}的房間'
+  - key: IDS_FREE
+    text: 免費
+  - key: IDS_FEATURED
+    text: 推薦
+  - key: IDS_REQUIRE_LV
+    text: 等級需求：
+  - key: IDS_OWN
+    text: 已有：
+  - key: IDS_BUTTON_NEXT_FLOOR
+    text: 下一關
+  - key: IDS_MODE
+    text: 模式
+  - key: IDS_QUICK
+    text: 快速
+  - key: IDS_JOIN
+    text: 加入
+  - key: IDS_START
+    text: 開始
+  - key: IDS_TAP_TO_EXIT
+    text: 點選任意處返回
+  - key: IDS_COMPARE
+    text: 對比
+  - key: IDS_SCORE
+    text:
+  - key: IDS_RANK
+    text: 評價
+  - key: IDS_BONUS
+    text: 銀幣：
+  - key: IDS_ONLY_BUY
+    text: 您最多只能擁有 {0} 瓶生命藥水。
+  - key: IDS_NAME_MONSTER_ZOMBIE_DEFAULT
+    text:
+  - key: IDS_NAME_MONSTER_ZOMBIE_POISON
+    text:
+  - key: IDS_NAME_MONSTER_ZOMBIE_GIANT
+    text: 殭屍巨人
+  - key: IDS_NAME_MONSTER_SKELETON_DEFAULT
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_AXE1
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_AXE2
+    text:
+  - key: IDS_NAME_MONSTER_SPIDER_TINY
+    text:
+  - key: IDS_NAME_MONSTER_SPIDER_SMALL
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER_FIRE
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER_ICE
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER_THUNDER
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER_POISON
+    text:
+  - key: IDS_NAME_MONSTER_GOAT_AXE
+    text:
+  - key: IDS_NAME_MONSTER_GOAT_SPEAR
+    text:
+  - key: IDS_NAME_MONSTER_WIZARD_GOAT
+    text:
+  - key: IDS_NAME_MONSTER_WIZARD_GOAT_ICE
+    text:
+  - key: IDS_NAME_MONSTER_ZOMBIE_PLUS
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_PLUS
+    text:
+  - key: IDS_NAME_ELITE_SKELETON_GIANT
+    text: 骷髏巨人
+  - key: IDS_NAME_ELITE_DEMON_WARRIOR_DEFAULT
+    text: 惡魔戰士
+  - key: IDS_NAME_ELITE_GUARD_DEFAULT
+    text: 守護者
+  - key: IDS_NAME_ELITE_GUARD
+    text: 強力守護者
+  - key: IDS_NAME_ELITE_DEMON_WARRIOR
+    text: 精英惡魔戰士
+  - key: IDS_NAME_ELITE_SPIDER_HUGE
+    text: 巨型蜘蛛
+  - key: IDS_NAME_ELITE_DEMON_WARRIOR_HAMMER
+    text: 惡魔戰士王者
+  - key: IDS_NAME_ELITE_MINOTAUR
+    text: 精英牛頭人
+  - key: IDS_NAME_ELITE_SKELETON_ARCHER_ICE
+    text: 精英寒冰骷髏射手
+  - key: IDS_NAME_ELITE_GOAT_SPEAR
+    text: 精英羊頭人戰士
+  - key: IDS_NAME_ELITE_WIZARD_GOAT_ICE
+    text: 精英寒冰羊頭人巫師
+  - key: IDS_NAME_ELITE_GUARD_YETI
+    text: 精英雪人守护者
+  - key: IDS_NAME_ELITE_ANUBIS_WARRIOR
+    text: 精英阿努比斯戰士
+  - key: IDS_NAME_ELITE_AMMIT_WIZARD
+    text: 精英阿努特巫師
+  - key: IDS_NAME_ELITE_SKELETON_ARCHER_FIRE
+    text: 精英骷髅弓箭手
+  - key: IDS_NAME_UNIQUE_ZOMBIE_GUARD
+    text: 殭屍守護者
+  - key: IDS_NAME_UNIQUE_GUARD
+    text: 超級守護者
+  - key: IDS_NAME_UNIQUE_MINOTAUR
+    text: 牛頭人王者
+  - key: IDS_NAME_UNIQUE_SHADOW_WARRIOR
+    text: 黑暗武士
+  - key: IDS_NAME_BOSS_D3_SKELETON_AXE_GAINT
+    text: 神廟守衛
+  - key: IDS_NAME_BOSS_D3_SPIDER_HUGE
+    text: 魔紋蜘蛛
+  - key: IDS_NAME_BOSS_D3_MINOTAUR_SKELETON
+    text: 不死牛頭王
+  - key: IDS_NAME_BOSS_D3_COBRA_WARRIOR
+    text: 眼鏡蛇王
+  - key: IDS_NAME_RARE_GUARD
+    text: 稀有守衛者
+  - key: IDS_NAME_RARE_DEMON_WARRIOR_DEFAULT
+    text: 稀有惡魔戰士
+  - key: IDS_NAME_RARE_ZOMBIE_DEFAULT
+    text: 稀有殭屍巨人
+  - key: IDS_NAME_RARE_ZOMBIE_POISON
+    text: 稀有劇毒僵屍
+  - key: IDS_NAME_RARE_SKELETON_AXE2
+    text: 稀有戰神骷髏
+  - key: IDS_NAME_RARE_SPIDER
+    text: 稀有劇毒蜘蛛
+  - key: IDS_NAME_RARE_ZOMBIE_GUARD
+    text: 稀有殭屍守護者
+  - key: IDS_NAME_RARE_DEMON_WARRIOR_HAMMAR
+    text: 稀有惡魔戰士王者
+  - key: IDS_NAME_RARE_SKELETON_ARCHER
+    text: 稀有骷髏神射手
+  - key: IDS_NAME_RARE_GOAT_SPEAR
+    text: 稀有羊頭人戰士
+  - key: IDS_NAME_RARE_WIZARD_GOAT
+    text: 稀有羊頭人巫師
+  - key: IDS_NAME_BARREL
+    text:
+  - key: IDS_NAME_POTTERY
+    text:
+  - key: IDS_NAME_CHEST
+    text:
+  - key: IDS_POPUP_BACK_TO_MAIN_MENU
+    text: 您確定要返回主選單？
+  - key: IDS_POPUP_SELL
+    text: 您確定要出售 {0}？
+  - key: IDS_ATTRIBUTE_COUNT
+    text: '{0} 屬性'
+  - key: IDS_DUNGEON
+    text: 洞穴
+  - key: IDS_POPUP_UNLOCK_DUNHEON
+    text: 新洞穴解鎖！
+  - key: IDS_WAVE
+    text: 第
+  - key: IDS_CLEARED
+    text: 波完成
+  - key: IDS_ATTRIBUTE_TITLE
+    text: 屬性：
+  - key: IDS_WARNING_LOSE_CONNECTION
+    text: 注意！您將失去連線！
+  - key: IDS_DUNGEON_INFO
+    text: 打敗敵人將會獲得豐富的寶物！
+  - key: IDS_INFO_LOSE_WARNING_MULTI
+    text: 您可點選視角轉換按鈕，觀看其他玩家戰鬥。
+  - key: IDS_ENDLESS
+    text: 無盡
+  - key: IDS_MASSAGE_CREATING_ROOM
+    text: 建立遊戲中...
+  - key: IDS_POPUP_DISCONNECTED_WITH_HOST
+    text: 您與主機失去連線
+  - key: IDS_POPUP_MAINMENU
+    text: 您確定要返回主選單？您將失去所有撿到的寶物。
+  - key: IDS_MASSAGE_NO_ROOM_LIST
+    text: 沒可用的房間
+  - key: IDS_LOBBY
+    text: 多人遊戲大廳
+  - key: IDS_DAY
+    text: 天
+  - key: IDS_DAYS
+    text: 天
+  - key: IDS_HOUR
+    text: 時
+  - key: IDS_MINUTE
+    text: 分
+  - key: IDS_LIMIT
+    text: 限時
+  - key: IDS_SALE_OFF
+    text: 優惠
+  - key: IDS_NEW
+    text: 新
+  - key: IDS_XP
+    text: '[#00ffff]+{0} 經驗'
+  - key: IDS_RAGE
+    text: '[#ffff00]+{0} 怒氣'
+  - key: IDS_SKILL_DASH
+    text: 衝刺
+  - key: IDS_SKILL_DEFENSE
+    text: 格擋
+  - key: IDS_SKILL_CHARGE
+    text: 蓄力
+  - key: IDS_SKILL_DAMAGE
+    text: 傷害
+  - key: IDS_SKILL_RAGE
+    text: 怒氣
+  - key: IDS_SKILL_SPECIAL
+    text: 效果
+  - key: IDS_SKILL_DASH_DAMAGE_DES1
+    text: 增加衝刺技能傷害 15%。
+  - key: IDS_SKILL_DASH_DAMAGE_DES2
+    text: 增加衝刺技能傷害 35%。
+  - key: IDS_SKILL_DASH_DAMAGE_DES3
+    text: 增加衝刺技能傷害 55%。
+  - key: IDS_SKILL_DASH_DAMAGE_DES4
+    text: 增加衝刺技能傷害 100%。
+  - key: IDS_SKILL_DASH_RAGE_DES1
+    text: 減少衝刺技能怒氣消耗 15%。
+  - key: IDS_SKILL_DASH_RAGE_DES2
+    text: 減少衝刺技能怒氣消耗 25%。
+  - key: IDS_SKILL_DASH_RAGE_DES3
+    text: 減少衝刺技能怒氣消耗 40%。
+  - key: IDS_SKILL_DASH_RAGE_DES4
+    text: 減少衝刺技能怒氣消耗 80%。
+  - key: IDS_SKILL_DASH_SPECIAL_DES1
+    text: 連續按兩次技能鍵，將釋放第二段的旋轉攻擊。
+  - key: IDS_SKILL_DASH_SPECIAL_DES2
+    text: 技能第一段的衝刺距離將會更遠，同時造成更大傷害。
+  - key: IDS_SKILL_DASH_SPECIAL_DES3
+    text: 連續按三次技能鍵，將釋放第三段砸地攻擊。
+  - key: IDS_SKILL_DASH_SPECIAL_DES4
+    text: 技能第三段砸地攻擊產生的震盪波，可使目標燃燒，在 5 秒內造成 200% 武器傷害。
+  - key: IDS_SKILL_DEFENSE_DAMAGE_DES1
+    text: 額外增加格擋攻擊 30% 武器傷害。
+  - key: IDS_SKILL_DEFENSE_DAMAGE_DES2
+    text: 額外增加格擋攻擊 50% 武器傷害。
+  - key: IDS_SKILL_DEFENSE_DAMAGE_DES3
+    text: 額外增加格擋攻擊 70% 武器傷害。
+  - key: IDS_SKILL_DEFENSE_DAMAGE_DES4
+    text: 額外增加格擋攻擊 200% 武器傷害。
+  - key: IDS_SKILL_DEFENSE_RAGE_DES1
+    text: 減少格擋技能怒氣消耗 20%。
+  - key: IDS_SKILL_DEFENSE_RAGE_DES2
+    text: 成功反擊恢復 2 點怒氣。
+  - key: IDS_SKILL_DEFENSE_RAGE_DES3
+    text: 減少格擋技能怒氣消耗 45%。
+  - key: IDS_SKILL_DEFENSE_RAGE_DES4
+    text: 成功反擊恢復 3 點怒氣。
+  - key: IDS_SKILL_DEFENSE_SPECIAL_DES1
+    text: 反擊近程攻擊時，釋放衝擊波！
+  - key: IDS_SKILL_DEFENSE_SPECIAL_DES2
+    text: 反擊遠程攻擊，並釋放一個飛向目標的衝擊波。
+  - key: IDS_SKILL_DEFENSE_SPECIAL_DES3
+    text: 增加衝擊波傷害 50%。
+  - key: IDS_SKILL_DEFENSE_SPECIAL_DES4
+    text: 反擊所有攻擊時，釋放 2 個衝擊波。
+  - key: IDS_SKILL_CHARGE_DAMAGE_DES1
+    text: 增加震盪波傷害 35%。
+  - key: IDS_SKILL_CHARGE_DAMAGE_DES2
+    text: 增加震盪波傷害 65%。
+  - key: IDS_SKILL_CHARGE_DAMAGE_DES3
+    text: 增加震盪波傷害 100%。
+  - key: IDS_SKILL_CHARGE_DAMAGE_DES4
+    text: 增加震盪波傷害 135%。
+  - key: IDS_SKILL_CHARGE_RAGE_DES1
+    text: 減少蓄力技能怒氣消耗 15%。
+  - key: IDS_SKILL_CHARGE_RAGE_DES2
+    text: 減少蓄力技能怒氣消耗 30%。
+  - key: IDS_SKILL_CHARGE_RAGE_DES3
+    text: 減少蓄力技能怒氣消耗 45%。
+  - key: IDS_SKILL_CHARGE_RAGE_DES4
+    text: 減少蓄力技能怒氣消耗 70%。
+  - key: IDS_SKILL_CHARGE_SPECIAL_DES1
+    text: 震盪波會將目標擊暈5秒。
+  - key: IDS_SKILL_CHARGE_SPECIAL_DES2
+    text: 同時釋放兩排震盪波，並增加傷害值。
+  - key: IDS_SKILL_CHARGE_SPECIAL_DES3
+    text: 減少蓄力時間 50% 和 2 秒冷卻時間。
+  - key: IDS_SKILL_CHARGE_SPECIAL_DES4
+    text: 額外增加一輪震盪波攻擊，同時在 5 秒內，額外增加 150% 武器傷害。
+  - key: IDS_PLAYERS_ONLINE
+    text: '{0} 名線上玩家'
+  - key: IDS_SKILL
+    text: 技能
+  - key: IDS_LOST_PLAYER
+    text: '{0} 離開遊戲'
+  - key: IDS_QUEST_KILL_ENEMY
+    text: 累計殺死{0}{1}
+  - key: IDS_QUEST_FINISH_FLOOR1
+    text: 通關亡靈塔
+  - key: IDS_QUEST_FINISH_FLOOR2
+    text: 通關惡魔村落
+  - key: IDS_QUEST_FINISH_FLOOR3
+    text: 通關蜘蛛洞穴
+  - key: IDS_QUEST_FINISH_FLOOR4
+    text: 通關熔岩洞穴
+  - key: IDS_QUEST_COLLECT_COINS
+    text: 在關卡中累計獲得 {0} 枚銀幣
+  - key: IDS_QUEST_LEVEL_UP
+    text: 角色等級達到：{0}
+  - key: IDS_QUEST_UPGRADE
+    text: 強化任意武器累計成功 {0} 次
+  - key: IDS_QUEST_MULTI_PLAYER
+    text: 累計完成 {0} 次多人遊戲
+  - key: IDS_QUEST_SKILL_UPGRADE
+    text: 累計升級任意技能 {0} 次
+  - key: IDS_QUEST_FLOOR_CLEAR
+    text: 累計完成任意關卡 {0} 次
+  - key: IDS_QUEST_COMBO
+    text: 連擊數達到 {0}
+  - key: IDS_QUEST_LEAVE_TIME
+    text: 您將在 [#ff0000]{0} [#ffffff]秒後離開關卡
+  - key: IDS_TUTORIAL_SELECT_SKILL_POINT
+    text: .
+  - key: IDS_TUTORIAL_UNLOCK_ATTACK_SEQUENCE
+    text: 升級衝刺技能的效果。
+  - key: IDS_TUTORIAL_SKILL_UPGRADE
+    text: 做得好，技能升級完成。現在，讓我們返回戰場！
+  - key: IDS_TUTORIAL_UPGRADE_WEAPON_HC
+    text: 使用寶石升級，可以 100% 升級成功。
+  - key: IDS_TUTORIAL_FAILURE_UPGRADE_WEAPON
+    text: 失敗為成功之母，何不升級您的武器？
+  - key: IDS_TUTORIAL_FAILURE_UPGRADE_SKILL
+    text: 別灰心，您可以升級您的技能變得更加強大！
+  - key: IDS_TUTORIAL_FAILURE_SHOP
+    text: 想成為優秀的戰士，您需要更強大的武器。
+  - key: IDS_TUTORIAL_SUCCESS_TOWER_UNLOCK
+    text: '{0} 解鎖，您想挑戰新的關卡？'
+  - key: IDS_TUTORIAL_SUCCESS_SKILL_UNLOCK
+    text: 新技能 {0} 已解鎖，您可透過升級讓技能更強大。
+  - key: IDS_TUTORIAL_SUCCESS_SHOP
+    text: 下一關有更強大的敵人，您需要進行更充分的準備。
+  - key: IDS_BUTTON_LET_US_GO
+    text: 挑戰
+  - key: IDS_BUTTON_BACK
+    text: 继续战斗
+  - key: IDS_TAPJOY_CLAIM_HC
+    text: 恭喜您獲得獎勵
+  - key: IDS_NAME_RARE_SKELETON_ARCHER_FIRE_LAVA
+    text: 熔岩骷髏射手
+  - key: IDS_NAME_RARE_SKELETON_ARCHER_ICE_LAVA
+    text: 熔岩骷髏射手
+  - key: IDS_NAME_RARE_WIZARD_GOAT_LAVA
+    text: 熔岩羊頭人
+  - key: IDS_NAME_RARE_SPIDER_HUGE_LAVA
+    text: 熔岩蜘蛛
+  - key: IDS_NAME_DAS_WARRIOR_1AA
+    text: 颶風斧
+  - key: IDS_NAME_DAS_WARRIOR_1AA_A
+    text: 紫金斧
+  - key: IDS_NAME_DAS_WARRIOR_1AA_B
+    text: 冰霜斧
+  - key: IDS_NAME_DAS_WARRIOR_1AA_C
+    text: 烈焰斧
+  - key: IDS_NAME_DAS_WARRIOR_1AA_D
+    text: 翡翠斧
+  - key: IDS_NAME_DAS_WARRIOR_2SS
+    text: 颶風劍
+  - key: IDS_NAME_DAS_WARRIOR_2SS_A
+    text: 紫金劍
+  - key: IDS_NAME_DAS_WARRIOR_2SS_B
+    text: 冰霜劍
+  - key: IDS_NAME_DAS_WARRIOR_2SS_C
+    text: 烈焰劍
+  - key: IDS_NAME_DAS_WARRIOR_2SS_D
+    text: 翡翠劍
+  - key: IDS_NAME_DAS_WARRIOR_3MM
+    text: 颶風錘
+  - key: IDS_NAME_DAS_WARRIOR_3MM_A
+    text: 紫金錘
+  - key: IDS_NAME_DAS_WARRIOR_3MM_B
+    text: 冰霜錘
+  - key: IDS_NAME_DAS_WARRIOR_3MM_C
+    text: 烈焰錘
+  - key: IDS_NAME_DAS_WARRIOR_3MM_D
+    text: 翡翠錘
+  - key: IDS_NAME_DAS_WARRIOR_4SA
+    text: 颶風之守護
+  - key: IDS_NAME_DAS_WARRIOR_4SA_A
+    text: 紫金之守護
+  - key: IDS_NAME_DAS_WARRIOR_4SA_B
+    text: 冰霜之守護
+  - key: IDS_NAME_DAS_WARRIOR_4SA_C
+    text: 烈焰之守護
+  - key: IDS_NAME_DAS_WARRIOR_4SA_D
+    text: 自然之守護
+  - key: IDS_NAME_DAS_WARRIOR_5SM
+    text: 颶風之粉碎
+  - key: IDS_NAME_DAS_WARRIOR_5SM_A
+    text: 紫金之粉碎
+  - key: IDS_NAME_DAS_WARRIOR_5SM_B
+    text: 冰霜之粉碎
+  - key: IDS_NAME_DAS_WARRIOR_5SM_C
+    text: 烈焰之粉碎
+  - key: IDS_NAME_DAS_WARRIOR_5SM_D
+    text: 自然之粉碎
+  - key: IDS_NAME_DAS_WARRIOR_6SR
+    text: 颶風之破壞
+  - key: IDS_NAME_DAS_WARRIOR_6SR_A
+    text: 紫金之破壞
+  - key: IDS_NAME_DAS_WARRIOR_6SR_B
+    text: 冰霜之破壞
+  - key: IDS_NAME_DAS_WARRIOR_6SR_C
+    text: 烈焰之破壞
+  - key: IDS_NAME_DAS_WARRIOR_6SR_D
+    text: 自然之破壞
+  - key: IDS_NAME_DAS_WARRIOR_7AM
+    text: 颶風之掠奪
+  - key: IDS_NAME_DAS_WARRIOR_7AM_A
+    text: 紫金之掠奪
+  - key: IDS_NAME_DAS_WARRIOR_7AM_B
+    text: 冰霜之掠奪
+  - key: IDS_NAME_DAS_WARRIOR_7AM_C
+    text: 怒焰之掠奪
+  - key: IDS_NAME_DAS_WARRIOR_7AM_D
+    text: 自然之掠奪
+  - key: IDS_NAME_DAS_WARRIOR_8AR
+    text: 颶風之怒
+  - key: IDS_NAME_DAS_WARRIOR_8AR_A
+    text: 紫金之怒
+  - key: IDS_NAME_DAS_WARRIOR_8AR_B
+    text: 冰霜之怒
+  - key: IDS_NAME_DAS_WARRIOR_8AR_C
+    text: 烈焰之怒
+  - key: IDS_NAME_DAS_WARRIOR_8AR_D
+    text: 自然之怒
+  - key: IDS_NAME_DAS_WARRIOR_9AM
+    text: 颶風之毀滅
+  - key: IDS_NAME_DAS_WARRIOR_9AM_A
+    text: 紫金之毀滅
+  - key: IDS_NAME_DAS_WARRIOR_9AM_B
+    text: 冰霜之毀滅
+  - key: IDS_NAME_DAS_WARRIOR_9AM_C
+    text: 烈焰之毀滅
+  - key: IDS_NAME_DAS_WARRIOR_9AM_D
+    text: 自然之毀滅
+  - key: IDS_NAME_DAS_WARRIOR_10RR
+    text: 颶風鐮
+  - key: IDS_NAME_DAS_WARRIOR_10RR_A
+    text: 紫金鐮
+  - key: IDS_NAME_DAS_WARRIOR_10RR_B
+    text: 冰霜鐮
+  - key: IDS_NAME_DAS_WARRIOR_10RR_C
+    text: 烈焰鐮
+  - key: IDS_NAME_DAS_WARRIOR_10RR_D
+    text: 翡翠鐮
+  - key: IDS_NAME_DAS_WARRIOR_11SS
+    text: 飓風之消亡
+  - key: IDS_NAME_DAS_WARRIOR_11SS_A
+    text: 紫金之消亡
+  - key: IDS_NAME_DAS_WARRIOR_11SS_B
+    text: 冰霜之消亡
+  - key: IDS_NAME_DAS_WARRIOR_11SS_C
+    text: 怒焰之消亡
+  - key: IDS_NAME_DAS_WARRIOR_11SS_D
+    text: 自然之消亡
+  - key: IDS_BUTTON_BUY
+    text: 購買
+  - key: IDS_RATE_ETERNITY_WARRIOR_2
+    text: "勇敢的戰士啊，請您稍息片刻，為\n永恆戰士2進行評價。謝謝！"
+  - key: IDS_RECOMMEND_WEAPON
+    text: 推薦武器
+  - key: IDS_BUTTON_BUY_EQUIP
+    text: 購買並裝備
+  - key: IDS_SOUND
+    text: 音效：
+  - key: IDS_MUSIC
+    text: 音樂：
+  - key: IDS_ON
+    text: 開
+  - key: IDS_OFF
+    text: 關
+  - key: IDS_WARRIOR_CALL_YOU
+    text: 勇敢的戰士，讓我們重返戰場吧！
+  - key: IDS_QUEST
+    text: 任務
+  - key: IDS_REWARD
+    text: 獎勵：
+  - key: IDS_SERVER_SELECT
+    text: 選擇伺服器
+  - key: IDS_SELECT_SERVER_JOIN_MULTIPLAYER_GAME
+    text: 選擇加入多人遊戲
+  - key: IDS_SERVER_SELECT_TIPS
+    text: 您可以在設定中變更伺服器
+  - key: IDS_US
+    text: 北美
+  - key: IDS_ASIA
+    text: 亞洲
+  - key: IDS_EU
+    text: 歐洲
+  - key: IDS_FREE_GEMS
+    text: "免費\n寶石"
+  - key: IDS_MONSTER_CLASS_ZOMBIE
+    text: 殭屍
+  - key: IDS_MONSTER_CLASS_SKELETON
+    text: 骷髏
+  - key: IDS_MONSTER_CLASS_DEMON_WARRIOR
+    text: 惡魔戰士
+  - key: IDS_MONSTER_CLASS_SPIDER
+    text: 蜘蛛
+  - key: IDS_MONSTER_CLASS_GOAT
+    text: 羊頭人
+  - key: IDS_MONSTER_CLASS_GUARD
+    text: 守衛者
+  - key: IDS_MONSTER_CLASS_MINOTAUR
+    text: 牛頭人
+  - key: IDS_MONSTER_CLASS_SHADOW_WARRIOR
+    text: 黑暗武士
+  - key: IDS_ABOUT
+    text: 關於
+  - key: IDS_SERVER
+    text: 伺服器
+  - key: IDS_CURRENT_SERVER
+    text: '伺服器: {0}'
+  - key: IDS_DUNGEON2_FAIL_TIP
+    text: 別灰心，您可升級格擋技能的特殊功能，如此一來，即可殺死弓箭手
+  - key: IDS_IAP_PURCHASE_HUGE_SUCCESSFUL
+    text: 購買成功！
+  - key: IDS_ABOUT_CONTENT
+    text: "\n\n\n\n\nEternity Warriors 2\nv{0}\nGlu Mobile\n\n(C)2012 Glu Mobile Inc. All Rights Reserved.\nEternity Warriors 2, Glu and the \"Gman\" Logo are trademarks or registered trademarks of Glu Mobile Inc. in the U.S. and/or other countries.\nAll trademarks are the property of their respective owners.\nFor questions or support: we are here to help, please visit our support site http://www.glu.com/support to contact us.\n\nCredits:\\nBaixue Cheng\\nBaoyu Mou\\nBin Ye \\nBinbin Wei\\nBoyuan Sun\\nChun Xu\\nDaowei Huang\\nDave Jimenez\\nFubang Zhang\\nGregory Chapman\\nHaideng Zhang\\nHaijiao Ren\\nJian Jin\\nJiangyue Zhao\\nJingsen Fang\\nJuqiang Li\\nKejie Wang\\nKevin DuPuy\\nLiqun He\\nMiaomiao Li\\nMicah Russo\\nMing Tong\\nNan Li\\nNan Song\\nNan Yang\\nPeng Sun\\nPeng Zhang\\nQiang Wang\\nShengxin Liu\\nShuijing Zhao\\nTony Suen\\nWei Peng\\nWei Wu\\nWeifeng Song\\nWenjian Wang \\nWenkui Yang\\nXin Gao\\nXun Wu \\nYan Wang\\nYuhong Wang\\nYue Zhang\\nZhipeng Sun\\nZitao Na\\n\\nSpecial Thanks:\\nAlex Jones \\nBill Willis\\nBradly Bifulco\\nBrandon Stewart \\nCharles Barnard\\nEric Gross\\nGreg Chang\\nIsaac Stevenson\\nJack Brummet \\nJesse Taylor\\nJoseph Eckert\\nKun Wang\\nLeon Yao\\nLiang Liu\\nMartin Edelman\\nWeiye Yin\\nXinxin Wu\\nYi Qi\\nZehong Yin\\n\\n"
+  - key: IDS_ICLOUD_SAVE_OR_LOAD
+    text: 是否想載入遊戲或儲存遊戲至你的 iCloud 帳戶？
+  - key: IDS_ICLOUD_LOAD
+    text: 載入
+  - key: IDS_ICLOUD_SAVE
+    text: 儲存
+  - key: IDS_ICLOUD_LOGIN
+    text: 注意：你必須登入 iCloud，才能使用此項功能。
+  - key: IDS_ICLOUD_SERVICE_NOT_REACHED
+    text: 無法使用iCloud伺服器。
+  - key: IDS_ICLOUD_CONNECT_TIME_OUT
+    text: 載入資料之前與iCloud伺服器失去連線。請嘗試重新連線。
+  - key: IDS_ICLOUD_UNABLE_FIND_FILE
+    text: 無法從iCloud伺服器中找到所儲存的檔案。
+  - key: IDS_ICLOUD_SAVE_FILE_QUEUE
+    text: "你所儲存的檔案已排入序列，以便上傳至\niCloud伺服器。"
+  - key: IDS_ICLOUD_SAVE_FILE_SUCCESSFULLY_LOADED
+    text: 你儲存的檔案已成功地從iCloud伺服器下載。
+  - key: IDS_ICLOUD_REQUIRE_INTERNET
+    text: 此項功能須連接網路。
+  - key: IDS_MORE
+    text: 更多
+  - key: IDS_GAMES
+    text: 遊戲
+  - key: IDS_CONNECTING_TIME_OUT
+    text: 超時
+  - key: IDS_FLOOR_START
+    text: 過關開始！
+  - key: IDS_FLOOR_CLEAR
+    text: 過關成功！
+  - key: IDS_SKILL_UNLOCK_CHARGE
+    text: '[#ffff00]新技能解鎖：蓄力'
+  - key: IDS_TUTORIAL_USE_CHARGE
+    text: 按住蓄力技能鍵釋放蓄力。
+  - key: IDS_HP_TIP
+    text: 使用生命藥水回復生命。
+  - key: IDS_RAGE_TIP
+    text: 使用怒氣藥水回復怒氣。
+  - key: IDS_LEVEL_UP_BIG
+    text: 恭喜升級
+  - key: IDS_TODAY
+    text: 今日
+  - key: IDS_DAILY_BONUS
+    text: 每日登錄獎勵
+  - key: IDS_SUMMARY_TITLE
+    text: 戰鬥勝利！
+  - key: IDS_SOUND_MUSIC
+    text: 聲音
+  - key: IDS_ICLOUD
+    text: iCloud
+  - key: IDS_LEVEL
+    text: 等級 {0}
+  - key: IDS_TUTORIAL_USE_BLOCK
+    text: 點選按鈕，阻擋敵人的攻擊。
+  - key: IDS_DUNGEON_FLOOR1
+    text: 地下城 1
+  - key: IDS_DUNGEON_FLOOR2
+    text: 地下城 2
+  - key: IDS_DUNGEON_FLOOR3
+    text: 地下城 3
+  - key: IDS_DUNGEON_FLOOR4
+    text: 地下城 4
+  - key: IDS_DUNGEON_FLOOR5
+    text: 地下城 5
+  - key: IDS_DUNGEON_FLOOR6
+    text: 地下城 6
+  - key: IDS_DUNGEON_FLOOR7
+    text: 地下城 7
+  - key: IDS_DUNGEON_FLOOR8
+    text: 地下城 8
+  - key: IDS_DUNGEON_FLOOR9
+    text: 地下城 9
+  - key: IDS_DUNGEON_FLOOR10
+    text: 地下城 10
+  - key: IDS_UPGRADE
+    text: 升級
+  - key: IDS_SUCCESS_RATE
+    text: 成功率
+  - key: IDS_LOADING_REMIND_1
+    text: 金色武器最為罕見，威力最強大。
+  - key: IDS_LOADING_REMIND_2
+    text: 藍色武器比白色武器更強大。
+  - key: IDS_LOADING_REMIND_3
+    text: 蜘蛛洞穴和熔岩洞穴能掉落更好的寶物。
+  - key: IDS_LOADING_REMIND_4
+    text: 格擋技能可反擊遠程攻擊。
+  - key: IDS_LOADING_REMIND_5
+    text: 升級武器可提升武器攻擊力。
+  - key: IDS_LOADING_REMIND_6
+    text: 使用寶石升級武器，可得到 100% 成功。
+  - key: IDS_LOADING_REMIND_7
+    text: 強化武器，可能獲得毒屬性攻擊。
+  - key: IDS_LOADING_REMIND_8
+    text: 洞穴會增加難度，同時會掉落更好的寶物。
+  - key: IDS_LOADING_REMIND_9
+    text: 多人遊戲能獲得更多經驗和更好的寶物。
+  - key: IDS_LOADING_REMIND_10
+    text: 進入戰場前，請準備好生命藥水和怒氣藥水。
+  - key: IDS_LOADING_REMIND_11
+    text: 升級技能，可提升您的力量。
+  - key: IDS_LOADING_REMIND_12
+    text: 只有闖關成功，才能獲得所有拾取的寶物。
+  - key: IDS_DAILY_DAY
+    text: 第 {0} 天
+  - key: IDS_MULTI_USERNAME_PREFIX
+    text: 戰士 {0}
+  - key: IDS_MORE_GAME
+    text: "更多\n遊戲"
+  - key: IDS_TUTORIAL_BEAT_DUNGEON
+    text: 恭喜通過洞穴，現在您能挑戰更高難度的洞穴！
+  - key: IDS_TUTORIAL_SPIDER_LAIR_UNLOCK
+    text: 蜘蛛洞穴已解鎖，挑戰 10 波強大的敵人，即可獲得豐富的寶物。
+  - key: IDS_TUTORIAL_GEMS_UPGRADE_SKILL
+    text: 使用寶石能升級未解鎖的技能。
+  - key: IDS_DUNGEON_UNLOCK
+    text: 等級要求{0}
+  - key: IDS_TOWER_UNLOCK
+    text: 通關{0}
+  - key: IDS_BUTTON_LATER
+    text: 稍後評價
+  - key: IDS_NAME_IAP_GEM_1
+    text: 新手寶石包
+  - key: IDS_NAME_IAP_GEM_2
+    text: 戰士寶石福袋
+  - key: IDS_NAME_IAP_GEM_3
+    text: 勇者寶石福袋
+  - key: IDS_NAME_IAP_GEM_4
+    text: 惡魔寶石寶箱
+  - key: IDS_NAME_IAP_GEM_5
+    text: 英雄寶石寶箱
+  - key: IDS_NAME_IAP_GEM_6
+    text: 戰神寶石寶箱
+  - key: IDS_NAME_IAP_COIN_1
+    text: 新手銀幣包
+  - key: IDS_NAME_IAP_COIN_2
+    text: 戰士銀幣福袋
+  - key: IDS_NAME_IAP_COIN_3
+    text: 勇者銀幣福袋
+  - key: IDS_NAME_IAP_COIN_4
+    text: 惡魔銀幣寶箱
+  - key: IDS_NAME_IAP_COIN_5
+    text: 英雄銀幣寶箱
+  - key: IDS_NAME_IAP_COIN_6
+    text: 戰神銀幣寶箱
+  - key: IDS_IAP_SELL_BONUS
+    text: 獎勵
+  - key: IDS_WAVE_CLEARED
+    text: 第{0}波完成
+  - key: IDS_DAILY_DAY_MORE
+    text: 第 {0} 天+
+  - key: IDS_MULTI_WAIT_HOST
+    text: 等待主機開始遊戲
+  - key: IDS_SHOP_PACK_REAPER2_ELEMENT2_RAGE
+    text: 熔岩禮包
+  - key: IDS_SHOP_PACK_WARRIOR_4SA_ELEMENT3_RAGE
+    text: 冰霜禮包
+  - key: IDS_SELECT_LEVEL
+    text: 選擇一個關卡
+  - key: IDS_SELECT_ONSLAUGHT
+    text: 選擇一個關卡
+  - key: IDS_FILTER_PACK
+    text: 禮包
+  - key: IDS_SHOP_PACK_SWORD_ELEMENT3_RAGE
+    text: 遠古禮包
+  - key: IDS_NOTIFICATION
+    text: 通知：
+  - key: IDS_QUICK_JOIN
+    text: "快速\n加入"
+  - key: IDS_GAMECENTER
+    text: Game Center
+  - key: IDS_REVIVE_BY_OTHER
+    text: 你被隊友成功復活！
+  - key: IDS_REVIVE_OTHER_SUCCESS
+    text: 成功使隊友復活!
+  - key: IDS_REVIVE_OTHER_FAIL
+    text: 無法復活隊友!
+  - key: IDS_WARNING_NOT_ENOUGH_INVENTORY
+    text: 目前背包的空間不足，你缺乏足夠的空間存放寶物
+  - key: IDS_MULTI_INVITE
+    text: 你的好友邀請你加入多人連線模式，系統將停止你現有的遊戲以便加入他人的遊戲中。
+  - key: IDS_GAMECENTER_ME
+    text: 自己
+  - key: IDS_GAMECENTER_READY
+    text: 完成準備
+  - key: IDS_GAMECENTER_WAITING_IN_LOBBY
+    text: 在大廳等待著…
+  - key: IDS_GAMECENTER_SELECT_TOWER
+    text: 選擇塔型
+  - key: IDS_GAMECENTER_SELECT_FLOOR
+    text: 選擇樓層
+  - key: IDS_GAMECENTER_CREATE_ROOM
+    text: 建立房間
+  - key: IDS_GAMECENTER_WAITING_ROOM
+    text: 在房中等待著
+  - key: IDS_GAMECENTER_HOST_MASSAGE
+    text: 建立遊戲並與Game Center上的好友一起戰鬥
+  - key: IDS_GAMECENTER_GUEST_MASSAGE
+    text: 建立遊戲等待主機回覆中
+  - key: IDS_LOADING_REMIND_13
+    text: 持續按著集氣按鈕可呈現最大效果！
+  - key: IDS_BUFF_TITLE
+    text: 在遊戲中使用buff藥水
+  - key: IDS_BUFF_TIP
+    text: (每個buff持續戰鬥的效果僅能使用一次)
+  - key: IDS_BUFF_ATTACK_TIP
+    text: 增加傷害{0}%
+  - key: IDS_BUFF_DEFEND_TIP
+    text: 減少傷害{0}%
+  - key: IDS_BUFF_BUY
+    text: 購買並使用
+  - key: IDS_BUFF_USED
+    text: 已使用
+  - key: IDS_BUTTON_SWITCH_HOST
+    text: 切換主機
+  - key: IDS_YOU
+    text: 你
+  - key: IDS_YOUR_FRIEND
+    text: 你的好友
+  - key: IDS_FRIEND_DEAD
+    text: 你的好友已陣亡，抓緊時間讓他復活吧
+  - key: IDS_JOINING_ROOM
+    text: 加盟房間中…
+  - key: IDS_FREE_IAP
+    text: '內含附贈{0} '
+  - key: IDS_ELEMENT_UPGRADE_BEFORE
+    text: '[#ffaf00]將[#00ff00]{0} [#ffaf00]個元素合成[#00ff00]{1} [#ffaf00]個高級元素'
+  - key: IDS_ELEMENT_UPGRADE_SUCCESS
+    text: 成功升級元素
+  - key: IDS_ELEMENT_UPGRADE_FAIL
+    text: 元素升級失敗
+  - key: IDS_BUTTON_CONTINUE
+    text: 繼續
+  - key: IDS_GAMECENTER_CONNECTION_DISCONNECTED
+    text: 與GameCenter斷線
+  - key: IDS_ANDROID_1
+    text: 您的Glu Credit不足，是否需要購買？
+  - key: IDS_ANDROID_2
+    text: 是否購買{0} Glu Credit？
+  - key: IDS_ANDROID_3
+    text: 使用Glu Credit升級，可以 100% 升級成功。
+  - key: IDS_ANDROID_4
+    text: 勇敢的戰士啊，請您稍息片刻，為永恆戰士 2 進行評價。你將獲得5個免費Glu Credit！謝謝！
+  - key: IDS_ANDROID_5
+    text: 遊戲設定
+  - key: IDS_ANDROID_6
+    text: 使用Glu 點數可提昇你的戰鬥技能
+  - key: IDS_ANDROID_7
+    text: 使用Glu 點數可確保武器升級成功
+  - key: IDS_ANDROID_8
+    text: '{0} Glu Credits'
+  - key: IDS_ANDROID_9
+    text: Glu Credit包 1
+  - key: IDS_ANDROID_10
+    text: Glu Credit包 2
+  - key: IDS_ANDROID_11
+    text: Glu Credit包 3
+  - key: IDS_ANDROID_12
+    text: 免費 Glu Credits
+  - key: IDS_ANDROID_13
+    text: 已得到免費Glu Credit!!!
+  - key: IDS_ANDROID_14
+    text: Glu Credit 包
+  - key: IDS_ANDROID_15
+    text: 為本遊戲進行評價可獲得 5 Clu Credits！
+  - key: IDS_ANDROID_16
+    text: 收集 {0} 個Glu Credits包
+  - key: IDS_ANDROID_17
+    text: 收集 {0} 個Glu Credits包
+  - key: IDS_ANDROID_18
+    text: Glu Credits +{0}
+  - key: IDS_ANDROID_19
+    text: 新版本登場！立即從Google Play更新！
+  - key: IDS_ANDROID_20
+    text: 連線中，請稍候…
+  - key: IDS_ANDROID_21
+    text: 購買失敗
+  - key: IDS_ANDROID_22
+    text: 購買失敗
+  - key: IDS_ANDROID_23
+    text: ≥≤$¥£€
+  - key: IDS_ANDROID_24
+    text: 請為本遊戲進行評價吧！
+  - key: IDS_ANDROID_25
+    text: 新版本登場！立即從AMAZON更新！
+  - key: IDS_ANDROID_26
+    text: 通告
+  - key: IDS_ANDROID_27
+    text: 是否希望接收來自本遊戲的重要信息？
+  - key: IDS_ANDROID_28
+    text: 不，謝謝
+  - key: IDS_ANDROID_29
+    text: 退出遊戲
+  - key: IDS_ANDROID_30
+    text: 是否確定退出遊戲？
+  - key: IDS_ANDROID_31
+    text: 退出
+  - key: IDS_ANDROID_32
+    text: 不
+  - key: IDS_POPUP_FRIEND_QUIT_GAME
+    text: 你的好友已退出遊戲
+  - key: IDS_ALL_LEVEL_CLEARED
+    text: 過關！
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_HALLOWEEN1
+    text: 萬聖掃帚
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_HALLOWEEN2
+    text: 魔鬼三叉戟
+  - key: IDS_NAME_DAS_WARRIOR_12MM
+    text: 萬聖南瓜錘
+  - key: IDS_NAME_DAS_WARRIOR_13MM
+    text: 黃金南瓜錘
+  - key: IDS_NAME_ARMOR_DA_WARRIOR10
+    text: 萬聖臂甲
+  - key: IDS_NAME_ARMOR_DB_WARRIOR10
+    text: 萬聖護胸
+  - key: IDS_NAME_ARMOR_DH_WARRIOR10
+    text: 萬聖南瓜頭飾
+  - key: IDS_NAME_ARMOR_DS_WARRIOR10
+    text: 萬聖肩甲
+  - key: IDS_NAME_ARMOR_DH_WARRIOR11
+    text: 炫舞眼鏡
+  - key: IDS_JIANGNAN_STYLE_WEAPON_CONPARE
+    text: 增加無敵的舞蹈技能
+  - key: IDS_JIANGNAN_STYLE_DESCRIPTION
+    text: 我們跳舞吧，神奇的炫舞眼鏡！
+  - key: IDS_BONUS_DOUBLE_COINS
+    text: 雙倍金錢獎勵
+  - key: IDS_BONUS_DOUBLE_COINS_CHOOSE_TOWER
+    text: 選擇任意塔或地下城參加遊戲就可獲得雙倍的金錢獎勵。
+  - key: IDS_NAME_ARMOR_DL_WARRIOR10
+    text: 萬聖綁腿
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD_DRAGON_D
+    text: Dragon Slayer
+  - key: IDS_NAME_ELEMENT_DRAGON
+    text: Dragon Element
+  - key: IDS_DRAGON_TITTLE_0
+    text: 金鱗尋蹤者
+  - key: IDS_DRAGON_TITTLE_1
+    text: 金鱗獵人
+  - key: IDS_DRAGON_TITTLE_2
+    text: 金鱗剋星
+  - key: IDS_DRAGON_TITTLE_3
+    text: 螭龍尋蹤者
+  - key: IDS_DRAGON_TITTLE_4
+    text: 螭龍獵人
+  - key: IDS_DRAGON_TITTLE_5
+    text: 螭龍剋星
+  - key: IDS_DRAGON_TITTLE_6
+    text: 妖龍尋蹤者
+  - key: IDS_DRAGON_TITTLE_7
+    text: 妖龍獵人
+  - key: IDS_DRAGON_TITTLE_8
+    text: 妖龍剋星
+  - key: IDS_DRAGON_TITTLE_9
+    text: 神龍大帝
+  - key: IDS_DRAGON_POINT_TITLE
+    text: 威望
+  - key: IDS_DRAGON_POINT_SUMMARY
+    text: '威望:'
+  - key: IDS_DRAGON_LEVEL_INFO
+    text: 威武的勇士，歡迎來到巨龍的老巢！幹掉巨龍能贏得大量元素與威望。系統推薦盔甲能提供大量的元素防禦屬性。
+  - key: IDS_LOADING_REMIND_13
+    text: 參加多人模式中贏得更多威望
+  - key: IDS_LOADING_REMIND_14
+    text: 現在你可以看見所擁有裝備的最大潛在力量
+  - key: IDS_LOADING_REMIND_15
+    text: 當你試著升級的時候，你就能知道這些裝備將能發揮多大的威力
+  - key: IDS_MAP_TOWER5
+    text: 妖龍老巢
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV1
+    text: 綠龍
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV2
+    text: 蒼龍
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV3
+    text: 赤龍
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV4
+    text: 白龍
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV5
+    text: 黑龍
+  - key: IDS_DRAGON_FIGHT_WARNING_1
+    text: 巨龍現在受到晶體的能量保護！砸爛所有的水晶、斷絕牠一切力量的來源吧!
+  - key: IDS_DRAGON_FIGHT_WARNING_2
+    text: 巨龍能力減弱了，快點趁牠恢復前發動攻擊！
+  - key: IDS_DRAGON_FIGHT_WARNING_3
+    text: 在巨龍回頭前消滅所有的怪物！
+  - key: IDS_DRAGON_FIGHT_WARNING_4
+    text: 巨龍又回頭了！好好迎接巨龍的滔天怒火吧！
+  - key: IDS_QUEST_KILL_DRAGON_1
+    text: 斬殺綠龍
+  - key: IDS_QUEST_KILL_DRAGON_2
+    text: 斬殺蒼龍
+  - key: IDS_QUEST_KILL_DRAGON_3
+    text: 斬殺赤龍
+  - key: IDS_QUEST_KILL_DRAGON_4
+    text: 斬殺白龍
+  - key: IDS_QUEST_KILL_DRAGON_5
+    text: 斬殺黑龍
+  - key: IDS_NAME_ARMOR_DH_WARRIOR11_70
+    text: 螭龍殺手頭盔
+  - key: IDS_NAME_ARMOR_DS_WARRIOR11
+    text: 螭龍殺手肩甲
+  - key: IDS_NAME_ARMOR_DB_WARRIOR11
+    text: 螭龍殺手腰帶
+  - key: IDS_NAME_ARMOR_DA_WARRIOR11
+    text: 螭龍殺手臂甲
+  - key: IDS_NAME_ARMOR_DL_WARRIOR11
+    text: 螭龍殺手綁腿
+  - key: IDS_NAME_DAS_WARRIOR_13SS
+    text: 狂龍破壞者
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_DRAGON_AXE1
+    text: 狂龍毀滅者
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_12_XMAS
+    text: 冬季限定帽
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_XMAS_AXE1
+    text: 糖果法杖
+  - key: IDS_NAME_DAS_WARRIOR_14rr
+    text: 地獄喪鐘
+  - key: IDS_RENOWN_UNLOCK_TITLE
+    text: 解密了嶄新的頭銜！
+  - key: IDS_RENOWN_UNLOCK_DESCRIPTION
+    text: 現已收集足夠的威望可使你獲得全新的頭銜與獎勵！
+  - key: IDS_RENOWN_CURRENT
+    text: 你目前的威望值：
+  - key: IDS_MAX
+    text: 最大
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE8
+    text: 五彩戰斧
+  - key: IDS_NAME_DAS_WARRIOR_12SS
+    text: 雌雄雙劍
+  - key: IDS_SHOP_DRAGON_WEAPON_UNLOCK
+    text: 殺死{0}
+  - key: IDS_RECOMMEND_ARMOR
+    text: 推薦裝備
+  - key: IDS_RECOMMEND_WEAPON_ENTER_STAGE
+    text: 取得更威猛的武器來痛擊敵人吧！
+  - key: IDS_RECOMMEND_ARMOR_LEAVE_STAGE
+    text: 獲得更強大的盔甲來保護自己！
+  - key: IDS_RECOMMEND_HP_LEAVE_STAGE
+    text: 關鍵一秒，生命藥水就是你的救命絕招！
+  - key: IDS_RECOMMEND_RP_LEAVE_STAGE
+    text: 帶著更多怒氣藥水上場以求旗開得勝！
+  - key: IDS_UPGRADE_ELEMENT_FREE
+    text: '& 無須元素'
+  - key: IDS_UPGRADE_ALL
+    text: 升級全部
+  - key: IDS_RECOMMEND_USE_HC_UPGRADE
+    text: 使用寶石後可以免消耗任何元素並使得100%升級成功！
+  - key: IDS_THANK_FOR_PAYING
+    text: 感謝你一直以來對我們的支持！
+  - key: IDS_THANK_INTRODUCTION_FANCY_HAT
+    text: 為你量身訂製、獨一無二的夢幻頭盔！使用它就可免費在每次戰鬥中復活一次！
+  - key: IDS_INTRODUCTION_FANCY_HAT
+    text: 遭受致命一擊後，可得到10%生命值的回充(每回戰鬥僅供一次)
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_13_FANCY_HAT
+    text: 堅忍頭盔
+  - key: IDS_CHEST_KEY
+    text: 寶箱鑰匙
+  - key: IDS_CHEST_TUTORIAL
+    text: 開啟上鎖的寶箱！
+  - key: IDS_NAME_IAP_SPECIAL1
+    text: 寶石禮包 1
+  - key: IDS_NAME_IAP_SPECIAL2
+    text: 寶石禮包 2
+  - key: IDS_NAME_IAP_SPECIAL3
+    text: 寶石禮包 3
+  - key: IDS_NAME_IAP_SPECIAL4
+    text: 寶石禮包 4
+  - key: IDS_NAME_IAP_SPECIAL5
+    text: 寶石禮包 5
+  - key: IDS_PRIVACY_BUTTON
+    text: 隱私權政策
+  - key: IDS_GIFT_POPUP_TEXT
+    text: 你得到一份大禮：
+  - key: IDS_IAP_CARD_GIFT
+    text: "免費\n贈送"
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_FANCY_HAT_GENERAL
+    text: 戰神頭盔
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_FANCY_HAT_JINGU
+    text: 曜金頭環
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_FANCY_HAT_WHITEHAIR
+    text: 幻影霜髮
+  - key: IDS_INFO_FANCYHAT_WHITEHAIR
+    text: 進入任意神壇均可恢復5成怒氣值
+  - key: IDS_INFO_FANCYHAT_JINGU
+    text: 總體提升3成的怒氣值
+  - key: IDS_INFO_FANCYHAT_GENERAL
+    text: 每回暴擊後能獲得1點的怒氣值
+  - key: IDS_RECOMMEND_IAP_POPUP_TIME_LIMIT
+    text: 機會難得僅此一次！在限定時間內搶購商品可得內含附贈的2成寶石！
+  - key: IDS_QUEST_FINISH_FLOOR5
+    text: 完成遺忘神廟關卡
+  - key: IDS_QUEST_FINISH_HINT
+    text: 你已完成{0} 任務
+  - key: IDS_UPGRADE_RATE_LOW
+    text: .
+  - key: IDS_UPGRADE_RATE_FULL
+    text: .
+  - key: IDS_UPGRADE_RATE_ALL
+    text: .
+  - key: IDS_UPGRADE_ELEMENT_PROMPT
+    text: 你尚缺{0} 元素
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_DRAGON_SPEAR
+    text: 青龍長槍
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SNAKE_SPEAR
+    text: 幽冥蛇矛
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SNAKE_SWORD
+    text: 曜金蛇劍
+  - key: IDS_NAME_IAP_SPECIAL6
+    text: 寶石禮包 6
+  - key: IDS_NAME_IAP_SPECIAL7
+    text: 寶石禮包 7
+  - key: IDS_NAME_IAP_SPECIAL8
+    text: 寶石禮包 8
+  - key: IDS_NAME_BOSS_RUSH_WAVE_START
+    text: 第{0}回合開始
+  - key: IDS_NAME_BOSS_RUSH_REWARD
+    text: 獎勵：
+  - key: IDS_NAME_BOSS_RUSH_REMAIN
+    text: 剩餘次數：
+  - key: IDS_NAME_BOSS_RUSH_DESCRIPTION
+    text: 神勇的戰士將迎來嶄新的挑戰！每完成一個等級的挑戰，就能贏得精采的獎勵！每天你僅有兩次機會，可以嘗試克服任一等級的挑戰
+  - key: IDS_NAME_BOSS_RUSH_TIMER
+    text: 本次回合倒數計時：
+  - key: IDS_NAME_BOSS_RUSH_TIME_OVER
+    text: 時間終止！
+  - key: IDS_NAME_BOSS_RUSH_LOOT
+    text: 你將喪失：
+  - key: IDS_NAME_BOSS_RUSH_ADD_TIME
+    text: 增加時間
+  - key: IDS_NAME_SETTING_EQUIPMENT_DISPLAY
+    text: 顯示較差裝備：
+  - key: IDS_NAME_ARMOR_DS_WARRIOR12
+    text: 將軍肩甲
+  - key: IDS_NAME_ARMOR_DB_WARRIOR12
+    text: 將軍腰帶
+  - key: IDS_NAME_ARMOR_DA_WARRIOR12
+    text: 將軍臂甲
+  - key: IDS_NAME_ARMOR_DL_WARRIOR12
+    text: 將軍綁腿
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_12
+    text: 將軍戰矛
+  - key: IDS_LOADING_REMIND_16
+    text: 迎向激戰BOSS競技場模式，讓你每天獲得額外的獎勵！
+  - key: IDS_ARENA_FLOOR1
+    text: 激戰Boss 1
+  - key: IDS_ARENA_FLOOR2
+    text: 激戰Boss 2
+  - key: IDS_ARENA_FLOOR3
+    text: 激戰Boss 3
+  - key: IDS_ARENA_FLOOR4
+    text: 激戰Boss 4
+  - key: IDS_MBOX_NAME
+    text: 奇幻寶盒
+  - key: IDS_MBOX_DESCRIPTION
+    text: 你有機會得到：
+  - key: IDS_SHOP_AD_WARRIOR_AXE_MBOX_P_80
+    text: 邪神戰斧
+  - key: IDS_SHOP_DA_WARRIOR_MBOX_P_80
+    text: 邪神臂甲
+  - key: IDS_SHOP_DB_WARRIOR_MBOX_P_80
+    text: 邪神腰帶
+  - key: IDS_SHOP_DH_WARRIOR_MBOX_P_80
+    text: 邪神頭盔
+  - key: IDS_SHOP_DL_WARRIOR_MBOX_P_80
+    text: 邪神綁腿
+  - key: IDS_SHOP_DS_WARRIOR_MBOX_P_80
+    text: 邪神肩甲
+  - key: IDS_MBOX_IAP_HC
+    text: .
+  - key: IDS_MBOX_IAP_SC
+    text: .
+  - key: IDS_MBOX_OPEN1
+    text: 開啟1個寶盒
+  - key: IDS_MBOX_OPEN5
+    text: 開啟3個寶盒
+  - key: IDS_DAILY_QUEST
+    text: 每日挑戰
+  - key: IDS_MBOX_WAITING
+    text: 開啟中..
+  - key: IDS_REWARD_BOSS_RUSH
+    text: 獎勵
+  - key: IDS_EXP
+    text: 經驗
+  - key: IDS_MBOX_NAME_2
+    text: .
+  - key: IDS_QUEST_FLOOR_CLEAR_BOSS_RUSH
+    text: 累計完成任意關卡 {0} 次 (激戰Boss)
+  - key: IDS_NAME_COINS_PROMOTION
+    text: 銀幣
+  - key: IDS_BUTTON_STORY
+    text: 劇情
+  - key: IDS_BUTTON_BATTLE
+    text: PvP
+  - key: IDS_MBOX_GIVE_UP_INFO
+    text: 請問想直接領取獎品，或者放棄本次獎品並以{0}顆寶石的價錢再進行一次抽獎呢？
+  - key: IDS_MBOX_GIVE_UP
+    text: "再來一次\n {0}顆寶石"
+  - key: IDS_MBOX_GET_REWARD
+    text: 確定領取
+  - key: IDS_MBOX_OFF
+    text: "5折\n優惠"
+  - key: IDS_MBOX_GET_REWARD_INFO
+    text: 你得到的是
+  - key: IDS_RECOMMENDED_LEVEL
+    text: '建議闖關的等級: {0}+'
+  - key: IDS_LEVEL_SELECT_NORMAL_MODE_NAME
+    text: 普通模式
+  - key: IDS_LEVEL_SELECT_HARD_MODE_NAME
+    text: 困難模式
+  - key: IDS_LEVEL_SELECT_SWITCH_MODE
+    text: 困難模式
+  - key: IDS_LEVEL_SELECT_SWITCH_MODE_NORMAL
+    text: 普通模式
+  - key: IDS_LEVEL_SELECT_MULTIPLE_COINS
+    text: '{0}%枚銀幣'
+  - key: IDS_LEVEL_SELECT_MULTIPLE_EXP
+    text: '{0}%經驗'
+  - key: IDS_LEVEL_SELECT_MULTIPLE_RENOWN
+    text: '{0}%威望'
+  - key: IDS_LEVEL_SELECT_MULTIPLE_GEMS
+    text: '{0}%寶石'
+  - key: IDS_NAME_ARMOR_DA_WARRIOR18
+    text: 金螭巫蠱臂甲
+  - key: IDS_NAME_ARMOR_DB_WARRIOR18
+    text: 金螭巫蠱腰帶
+  - key: IDS_NAME_ARMOR_DH_WARRIOR18
+    text: 金螭巫蠱頭盔
+  - key: IDS_NAME_ARMOR_DL_WARRIOR18
+    text: 金螭巫蠱綁腿
+  - key: IDS_NAME_ARMOR_DS_WARRIOR18
+    text: 金螭巫蠱肩甲
+  - key: IDS_QUEST_FINISH_FLOOR_HARD1
+    text: 通關亡靈塔(困難模式)
+  - key: IDS_QUEST_FINISH_FLOOR_HARD2
+    text: 通關惡魔村落(困難模式)
+  - key: IDS_QUEST_FINISH_FLOOR_HARD3
+    text: 通關蜘蛛洞穴(困難模式)
+  - key: IDS_QUEST_FINISH_FLOOR_HARD4
+    text: 通關熔岩洞穴(困難模式)
+  - key: IDS_QUEST_FINISH_FLOOR_HARD5
+    text: 通關遺忘神廟(困難模式)
+  - key: IDS_QUEST_FLOOR_CLEAR_HARD
+    text: '{0}層已通關(困難模式)'
+  - key: IDS_HARD_MODE_UNLOCK
+    text: 你已成功解密困難模式
+  - key: IDS_RECOMMENDED_LEVEL_IN_DUNGEON
+    text: "建議闖關的\n等級{0}+"
+  - key: IDS_AIRPLAY_DIRECTION_KEY
+    text: 翻動選單
+  - key: IDS_AIRPLAY_CONFIRM_KEY
+    text: 確認
+  - key: IDS_IAP_CARD_AMOUNT_HC
+    text: '共計: {0} 寶石'
+  - key: IDS_IAP_CARD_AMOUNT_SC
+    text: '共計: {0} 銀幣'
+  - key: IDS_CH
+    text: 中國
+  - key: IDS_SERVER_IN_MAINTENANCE
+    text: "Server in\nMaintenance"
+  - key: IDS_PVP_PERSONAL_RANK
+    text: 排行榜
+  - key: IDS_PVP_PERSONAL_RANK_POINTS
+    text: 對戰點數
+  - key: IDS_PERSONAL_POWER_POINTS
+    text: 戰力等級
+  - key: IDS_PVP_REWARD_10_TIMES
+    text: 每日獎勵
+  - key: IDS_PVP_BATTLE_TIMES
+    text: .
+  - key: IDS_PVP_WINNING_RATE
+    text: 致勝率
+  - key: IDS_PVP_BATTLE_START
+    text: 戰鬥
+  - key: IDS_PVP_LOBBY
+    text: 競賽
+  - key: IDS_PVP_PERSONAL_RANK_CHECK
+    text: 查看
+  - key: IDS_PVP_GET_DAILY_REWARD
+    text: 取得每日獎勵
+  - key: IDS_PVP_CANCEL
+    text: 取消
+  - key: IDS_PVP_CONNECTING
+    text: 連線中..
+  - key: IDS_PVP_SEARCHING
+    text: 搜尋中..
+  - key: IDS_PVP_ROTTEN_POPUP
+    text: 歡迎！這是你今日的戰鬥點數！
+  - key: IDS_POPUP_FREEGEMS
+    text: 更多免費寶石！
+  - key: IDS_BUTTON_OFFERS
+    text: 特別優惠
+  - key: IDS_BUTTON_VIDEOS
+    text: 觀看影片
+  - key: IDS_PVP_ADD_ENERGY
+    text: ' +'
+  - key: IDS_PVP_BATTLE_ENERGY
+    text: 戰鬥能源
+  - key: IDS_PVP_ONE_ON_ONE
+    text: 1v1
+  - key: IDS_PVP_LAST_WEEK
+    text: 上週
+  - key: IDS_PVP_THIS_WEEK
+    text: 本週
+  - key: IDS_PVP_TOP_REWARD
+    text: 冠軍獎勵
+  - key: IDS_PVP_RESET_TIME
+    text: '本次競賽將結束於:'
+  - key: IDS_PVP_RANKING
+    text: 排行
+  - key: IDS_PVP_RANK_REWARD
+    text: 獎勵
+  - key: IDS_PVP_MELEE4
+    text: 隨機混戰
+  - key: IDS_PVP_SERVER_DOWN
+    text: 伺服器維修中
+  - key: IDS_PVP_NAME
+    text: 姓名
+  - key: IDS_PVP_COUNT_DOWN_H_M
+    text: '{0:D2}時 :{1:D2}分'
+  - key: IDS_PVP_COUNT_DOWN_M_S
+    text: '{0:D2}分 :{1:D2}秒'
+  - key: IDS_PVP_RANK_PERSENT
+    text: '#(Top {0}%)'
+  - key: IDS_PVP_REWARD_VALUE100
+    text: 前{0} 名可贏得 {1}-{2} 寶石
+  - key: IDS_PVP_REWARD_VALUE30
+    text: Top{0}% 可贏得 {1} 寶石
+  - key: IDS_PLAYER_NAME_GC_LOGIN
+    text: 你需要登入Game Center帳號才能讀取PvP排行榜相關資訊
+  - key: IDS_PLAYER_NAME_GC_USED
+    text: 你的Game Center帳號與系統連接記錄的帳戶不同，請確認登入帳戶並且稍後再試
+  - key: IDS_PLAYER_NAME_GC_CONFIRM
+    text: 目前所使用的Game Center帳號將永久與PvP排行榜設定關連，請問是否確定使用此帳號？
+  - key: IDS_PVP_DAILY_REWARD_POPUP
+    text: 歡迎回來！作為獎勵，每天你將會得到50點的戰鬥點數
+  - key: IDS_PVP_RANK_REWARD_POPUP
+    text: '上次競賽後你得到的點數是:'
+  - key: IDS_PVP_ADD_ENERGY_POPUP
+    text: 確認將使用{0} 寶石來填充戰鬥能源嗎？
+  - key: IDS_PVP_LOBBY_CONNECTING
+    text: 連接大廳
+  - key: IDS_PVP_GET_RANK
+    text: 取得排行榜資訊
+  - key: IDS_PVP_GET_PLAYER_INFO
+    text: 取得玩家資訊
+  - key: IDS_PVP_GET_REWARD
+    text: 領獎
+  - key: IDS_PVP_NEXT_LEVEL
+    text: 下個等級
+  - key: IDS_PVP_BATTLE_TIMES_REWARD
+    text: 戰鬥次數# 可得獎勵
+  - key: IDS_PVP_TOURNAMENT_END
+    text: 本次競賽已結束
+  - key: IDS_PVP_TIMES
+    text: '{0} 次競賽'
+  - key: IDS_PVP_COME_AG
+    text: 明天回來
+  - key: IDS_PVP_SUMMARY_ROUND
+    text: 第{0}回合
+  - key: IDS_PVP_SUMMARY_ROUND_FINISH
+    text: 第{0}結束!
+  - key: IDS_PVPSUMMWIN
+    text: 勝利
+  - key: IDS_PVPSUMMLOSE
+    text: 戰敗
+  - key: IDS_PVPSUMMDRAW
+    text: 平手
+  - key: IDS_PVPSUMMTITLE
+    text: 成績
+  - key: IDS_PVPSUMMRETURN
+    text: 繼續
+  - key: IDS_PVPSUMMNOTAVAILABLE
+    text: 無法使用
+  - key: IDS_PVPSUMMBATTLEFINISHED
+    text: 戰鬥結束！
+  - key: IDS_PVPSUMMLBLRANKSCORE
+    text: 戰鬥點數
+  - key: IDS_PVPSUMMLBLRANKSCORECHANGE
+    text: 點
+  - key: IDS_PVPSUMMLBLPOWERSCORE
+    text: 能量等級
+  - key: IDS_PVPSUMMBANNERSTART
+    text: 戰鬥開始
+  - key: IDS_PVPSUMMBANNEREND
+    text: 戰鬥結束！
+  - key: IDS_PVP_TOP_REWARD_30
+    text: Top{0}%
+  - key: IDS_PVP_PRACTICE_LOBBY
+    text: 練習賽
+  - key: IDS_PVP_PRACTICE_HINT_NOGC
+    text: 登入Game Center帳號並參與競賽就有機會獲得特殊獎勵！
+  - key: IDS_PVP_PRACTICE_HINT_JB
+    text: 越獄的設備只能參加練習賽
+  - key: IDS_PVP_PRACTICE_HINT_GC
+    text: 每週參加競賽可獲得特殊獎勵與珍貴寶石！
+  - key: IDS_PVP_GC_INVITE
+    text: 挑戰好友
+  - key: IDS_PVP_NO_ENERGY
+    text: 你的戰鬥能源不足！
+  - key: IDS_YOUR_OPPONENT
+    text: 對手
+  - key: IDS_BUFF_ADD_HP
+    text: 立刻填充生命值
+  - key: IDS_BUFF_ADD_RP
+    text: 立刻填充憤怒值
+  - key: IDS_BUFF_ADD_ATT
+    text: 暫時填充攻擊力
+  - key: IDS_BUFF_ADD_DEF
+    text: 暫時填充防禦力
+  - key: IDS_BUFF_DE_ATT
+    text: 暫時降低攻擊力
+  - key: IDS_BUFF_DE_DEF
+    text: 暫時降低防禦力
+  - key: IDS_BUFF_DE_SPEED
+    text: 暫時降低移動速度
+  - key: IDS_BUFF_FAST
+    text: 暫時增加移動速度
+  - key: IDS_BUFF_FIRE
+    text: 某時間內間隔造成火吻傷害
+  - key: IDS_BUFF_ADD_HP_DUR
+    text: 某時間內間隔填充健康值
+  - key: IDS_BUFF_ADD_RP_DUR
+    text: 某時間內間隔填充憤怒值
+  - key: IDS_BUFF_DE_RP_DUR
+    text: 某時間內間隔降低憤怒值
+  - key: IDS_BUFF_ICE
+    text: 暫時凍住一段時間
+  - key: IDS_BUFF_AVATAR
+    text: 暫時讓你更强大
+  - key: IDS_POPUP_MAINMENUPVP
+    text: 如果退出競賽你將喪失本次配對及戰鬥點數，確定要退出嗎？
+  - key: IDS_POPUP_MAINMENUPVE
+    text: 您確定要離開？您將失去所有拾取的寶物。
+  - key: IDS_NAME_ARMOR_DH_WARRIOR1_FANCYHAT
+    text: 冠軍頭盔1
+  - key: IDS_NAME_ARMOR_DH_WARRIOR2_FANCYHAT
+    text: 冠軍頭盔2
+  - key: IDS_NAME_ARMOR_DH_WARRIOR3_FANCYHAT
+    text: 冠軍頭盔3
+  - key: IDS_NAME_ARMOR_DH_WARRIOR4_FANCYHAT
+    text: 冠軍頭盔4
+  - key: IDS_NAME_ARMOR_DH_WARRIOR6_FANCYHAT
+    text: 冠軍頭盔5
+  - key: IDS_NAME_ARMOR_DH_WARRIOR7_FANCYHAT
+    text: 冠軍頭盔6
+  - key: IDS_NAME_ARMOR_DH_WARRIOR8_FANCYHAT
+    text: 冠軍頭盔7
+  - key: IDS_NAME_ARMOR_DH_WARRIOR18_FANCYHAT
+    text: 冠軍頭盔8
+  - key: IDS_PVP_UNLOCK_GC
+    text: 你想從連線記錄中取消Game Center帳號的關聯設定嗎？
+  - key: IDS_PVP_UNLOCK_GC_BUTTON
+    text: 確定取消帳號關聯
+  - key: IDS_PVP_DAILY_REWARD10_TIMES
+    text: 次競賽
+  - key: IDS_PVP_GC_LOBBY
+    text: ' (PVP)'
+  - key: IDS_PVP_TOURNAMENT_START
+    text: '下次競賽倒數:'
+  - key: IDS_PVP_RANK_REWARD_POPUP_TITTLE
+    text: 恭喜！
+  - key: IDS_PVP_RANK_REWARD_POPUP_CONTENT
+    text: 在競賽中獲得#{0}名！
+  - key: IDS_PVP_GC_UNBIND_SUCCESS
+    text: 成功解除關連設定！
+  - key: IDS_PVP_PRACTICE_QUIT_POPUP
+    text: 現在退出將棄賽，你確定要退出嗎？
+  - key: IDS_BUFF_ADD_HP_IG
+    text: 得到[#7fff00]恢復生命[#FFFFFF]的效果！
+  - key: IDS_BUFF_ADD_RP_IG
+    text: 得到[#7fff00]恢復怒氣[#FFFFFF]的效果！
+  - key: IDS_BUFF_ADD_ATT_IG
+    text: 得到[#7fff00]提昇攻擊力[#FFFFFF]的效果！
+  - key: IDS_BUFF_ADD_DEF_IG
+    text: 得到[#7fff00]提昇防禦力[#FFFFFF]的效果！
+  - key: IDS_BUFF_DE_ATT_IG
+    text: 得到[#FF0000]減少攻擊力[#FFFFFF]的效果！
+  - key: IDS_BUFF_DE_DEF_IG
+    text: 得到[#FF0000]減少防禦力[#FFFFFF]的效果！
+  - key: IDS_BUFF_DE_SPEED_IG
+    text: 得到[#FF0000]慢動作[#FFFFFF]的效果！
+  - key: IDS_BUFF_FAST_IG
+    text: 得到[#7fff00]加快[#FFFFFF]的效果！
+  - key: IDS_BUFF_FIRE_IG
+    text: 得到[#FF0000]火焰[#FFFFFF]的效果！
+  - key: IDS_BUFF_ADD_HP_DUR_IG
+    text: 得到[#7fff00] HP破錶[#FFFFFF]的效果！
+  - key: IDS_BUFF_ADD_RP_DUR_IG
+    text: 得到[#7fff00]憤怒破錶[#FFFFFF]的效果！
+  - key: IDS_BUFF_ICE_IG
+    text: 得到[#FF0000]凍結[#FFFFFF]的效果！
+  - key: IDS_BUFF_AVATAR_IG
+    text: 得到[#7fff00]形體變大[#FFFFFF]的效果！
+  - key: IDS_PVP_SERVER_UNABLE
+    text: 無法連上競賽的伺服器，請稍後再試
+  - key: IDS_RANK_BATTLE_TIMES
+    text: '今日總賽數:'
+  - key: IDS_RANK_BATTLE_TOTAL
+    text: '總戰鬥數:'
+  - key: IDS_RANK_BATTLES_DES
+    text: 戰鬥越多所得獎勵越棒！
+  - key: IDS_PVP_DAILY_REWARD_NEXT_LEVEL
+    text: '達到下一級獎勵所需戰鬥數:'
+  - key: IDS_PVP_DAILY_REWARD_NEXT_REWARD
+    text: 下一級獎勵：
+  - key: IDS_PVP_RANK_REWARD_BTN
+    text: 領取獎品
+  - key: IDS_PVP_GC_NAME_ERROR
+    text: 讀取帳號失敗
+  - key: IDS_PVPLOADTUTORIAL
+    text: "滾地閃躲可讓你閃掉任何攻擊，\n必須明智地使用，否則容易讓你迅速地喪失後勁"
+  - key: IDS_USER_ID
+    text: 'ID:'
+  - key: IDS_PVPSUMMWIN_INGAME
+    text: 勝利
+  - key: IDS_PVPSUMMLOSE_INGAME
+    text: 戰敗
+  - key: IDS_PVP_SUMMARY_ROUND_INGAME
+    text: 第{0}回合
+  - key: IDS_PVP_RANK_TOTAL
+    text: 總排行
+  - key: IDS_PVP_RANK_MBOX_FREE
+    text: '{0} 次免費抽獎'
+  - key: IDS_PVP_RANK_MBOX_FREE_POPUP
+    text: '{0} 次免費抽獎'
+  - key: IDS_MBOX_FREE_BUTTON_LEFT
+    text: 剩下{0} 次
+  - key: IDS_MBOX_FREE_BUTTON_FREE
+    text: 免費抽獎
+  - key: IDS_PVP_VERSION_UPDATE
+    text: 必須更新至最新版本才能參與pvp對戰
+  - key: IDS_ICLOUD_LOAD_CD
+    text: 在最後一次登入後，必須在 {0}小時後才能再次登入
+  - key: IDS_BUTTON_MATCH
+    text: 配對
+  - key: IDS_PVP_TOTAL_REQUIRE
+    text: '需求:'
+  - key: IDS_PVE_LOBBY_MATCH_INTRO
+    text: 只能與相同等級的玩家進行配對
+  - key: IDS_PVP_GET_ALLTIMEREWARD
+    text: 搜索獎勵中…
+  - key: IDS_PVP_RECEIVED_ALLTIMEREWARD
+    text: 你已領取過獎勵
+  - key: IDS_PVP_GETFAILED_ALLTIMEREWARD
+    text: 取得獎勵失敗
+  - key: IDS_PVPSUMMLBLSTREAKBONUS
+    text: 連勝獎勵
+  - key: IDS_PVPSTREAKCOUNT
+    text: '連勝數: {0}'
+  - key: IDS_DATA_INVALID_POPUP
+    text: 目前系統偵測到你的數據設定有所異常，無法參與多人遊戲
+  - key: IDS_LOADING_POWER_RATING
+    text: 「戰力等級」，是依照你的經驗等級、技能等級，還有設備總強度評估出來的等級
+  - key: IDS_PVP_PERSONAL_RANK_LOBBY
+    text: "對戰點數\n排行榜"
+  - key: IDS_PVP_GETSERVERDATA
+    text: 連線中，請稍候…
+  - key: IDS_GET_SERVER_TIME_ERROR
+    text: 此項功能須連接網路。
+  - key: IDS_HC_FULL
+    text: 親愛的玩家，目前你已擁有足夠的寶石了，可以考慮將這些寶石投資在商店中的新武器或者其他裝備上，豐富你的裝備！
+  - key: IDS_NAME_ARMOR_DA_WARRIOR16
+    text: 嗜血武判臂甲
+  - key: IDS_NAME_ARMOR_DB_WARRIOR16
+    text: 嗜血武判腰帶
+  - key: IDS_NAME_ARMOR_DH_WARRIOR16
+    text: 嗜血武判頭盔
+  - key: IDS_NAME_ARMOR_DL_WARRIOR16
+    text: 嗜血武判綁腿
+  - key: IDS_NAME_ARMOR_DS_WARRIOR16
+    text: 嗜血武判肩甲
+  - key: IDS_NAME_WEAPON_DAS_WARRIOR16
+    text: 萬人斬狂霸雙劍
+  - key: IDS_NAME_WEAPON_AD_WARRIOR16
+    text: 破天斬狂霸戰斧
+  - key: IDS_SHOP_PVPITEM_UNLOCK
+    text: "參加{0}場PVP競賽\n在戰鬥中解密新武器"
+  - key: IDS_INTRODUCTION_PVP_DAMAGE
+    text: 使你在PVP戰鬥中提升15%的攻擊力
+  - key: IDS_INTRODUCTION_PVP_DEFENSE
+    text: 使你的對手在PVP戰鬥中減少3%的攻擊力
+  - key: IDS_SHOP_PVP_INFO
+    text:
+  - key: IDS_NAME_ARMOR_DA_WARRIOR17
+    text: 強勢萬聖臂甲
+  - key: IDS_NAME_ARMOR_DB_WARRIOR17
+    text: 強勢萬聖護胸
+  - key: IDS_NAME_ARMOR_DH_WARRIOR17
+    text: 強勢萬聖南瓜頭飾
+  - key: IDS_NAME_ARMOR_DS_WARRIOR17
+    text: 強勢萬聖肩甲
+  - key: IDS_NAME_ARMOR_DL_WARRIOR17
+    text: 強勢萬聖綁腿
+  - key: IDS_NAME_DAS_WARRIOR_12MM_76
+    text: 強勢萬聖南瓜錘
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_HALLOWEEN1_76
+    text: 強勢萬聖掃帚
+  - key: IDS_NAME_DAS_WARRIOR_13MM_76
+    text: 嶄新黃金南瓜錘
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_HALLOWEEN2_76
+    text: 嶄新魔鬼三叉戟
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT1
+    text: 冠軍肩甲1
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT2
+    text: 冠軍肩甲2
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT3
+    text: 冠軍肩甲3
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT4
+    text: 冠軍肩甲4
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT5
+    text: 冠軍肩甲5
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT6
+    text: 冠軍肩甲6
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT7
+    text: 冠軍肩甲7
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT8
+    text: 冠軍肩甲8
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT9
+    text: 冠軍肩甲9
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT10
+    text: 冠軍肩甲10
+  - key: IDS_SALES_PACK_HC_FREE_SPINS1
+    text: 1
+  - key: IDS_SALES_PACK_HC_FREE_SPINS2
+    text: 2
+  - key: IDS_SALES_PACK_HC_FREE_SPINS3
+    text: 3
+  - key: IDS_SALES_PACK_HC_FREE_SPINS4
+    text: 4
+  - key: IDS_SALES_PACK_HC_FREE_SPINS5
+    text: 5
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE1
+    text: 虐殺戰斧
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE2
+    text: 血翼戰斧
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE3
+    text: 狂嘯刺刀
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE4
+    text: 絕命三叉戟
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE5
+    text: 哀鳴鬼鐮
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS1
+    text: 嘯天絕命劍
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS2
+    text: 震地絕命劍
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS3
+    text: 終極審判斧
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS4
+    text: 終極深淵劍
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS5
+    text: 聖潔天使劍
+  - key: IDS_PROMOTION_IAP_SPECIAL_EVENT
+    text: "限時搶購，獨家專屬超值活動開搶了！\n任意購買寶石禮包，就贈送神祕寶盒抽獎機會，讓你有個完美的開始"
+  - key: IDS_PROMOTION_IAP
+    text: 限時搶購，任意購買寶石禮包，就贈送神祕寶盒抽獎機會
+  - key: IDS_PROMOTION_IAP_FREE_SPIN_RECEIVE
+    text: 得到{0}次免費抽獎機會！
+  - key: IDS_PROMOTION_IAP_FREE_SPIN_ACTIVE
+    text: "獨家專屬超值活動開搶了，\n快快點下主選單，了解活動內容！"
+  - key: IDS_TUTORIAL_MOVE_FORWARD_CONTROLER
+    text: 使用方向按鈕移動
+  - key: IDS_TUTORIAL_USE_SKILL_CONTROLER
+    text: 按住(B)可進行衝刺
+  - key: IDS_TUTORIAL_CLEAR_YOUR_WAY_CONTROLER
+    text: 按住(X)擺動
+  - key: IDS_TUTORIAL_OPEN_INVENTORY_CONTROLER
+    text: 點開背包，可查看你的裝備(A)
+  - key: IDS_TUTORIAL_UPGRADE_YOUR_WEAPON_CONTROLER
+    text: 將武器升級，可使你的武器更強大(A)
+  - key: IDS_BUTTON_BUY_HEALTH_POTION_CONTROLER
+    text: 購買藥水(A)
+  - key: IDS_RAGE_TIP_CONTROLER
+    text: 使用怒氣藥水恢復怒氣值(L)
+  - key: IDS_HP_TIP_CONTROLER
+    text: 使用生命藥水恢復生命值(R)
+  - key: IDS_TUTORIAL_USE_BLOCK_CONTROLER
+    text: 延長你的防禦時間，好抵擋敵人的攻擊(A)
+  - key: IDS_TUTORIAL_USE_CHARGE_CONTROLER
+    text: 持續按著(Y)，可使你集氣施展更強招數
+  - key: IDS_CONTROLLER_BUTTON_DIRECTION_KEY
+    text: 移動
+  - key: IDS_CONTROLLER_BUTTON_LEFT_KEY
+    text: 怒氣藥水
+  - key: IDS_CONTROLLER_BUTTON_RIGHT_KEY_PVE
+    text: 生命藥水
+  - key: IDS_CONTROLLER_BUTTON_RIGHT_KEY_PVP
+    text: 閃躲
+  - key: IDS_CONTROLLER_BUTTON_PAUSE_KEY
+    text: 暫停
+  - key: IDS_CONTROLLER_BUTTON_A_KEY
+    text: 防禦
+  - key: IDS_CONTROLLER_BUTTON_B_KEY
+    text: 衝刺
+  - key: IDS_CONTROLLER_BUTTON_X_KEY
+    text: 攻擊
+  - key: IDS_CONTROLLER_BUTTON_Y_KEY
+    text: 集氣
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_12_XMAS_76
+    text: 嶄新冬季限定帽
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_XMAS_AXE1_76
+    text: 嶄新糖果法杖
+  - key: IDS_NAME_DAS_WARRIOR_14rr_76
+    text: 嶄新地獄喪鐘
+  - key: IDS_CONTROLLER_BUTTON_LEFT_KEY_MENU
+    text: 切換到左側的選項卡
+  - key: IDS_CONTROLLER_BUTTON_RIGHT_KEY_MENU
+    text: 切換到右側的選項卡
+  - key: IDS_CONTROLLER_BUTTON_A_KEY_MENU
+    text: 確認
+  - key: IDS_CONTROLLER_BUTTON_B_KEY_MENU
+    text: 返回
+  - key: IDS_CONTROLLER_BUTTON_X_KEY_MENU
+    text: N/A
+  - key: IDS_CONTROLLER_BUTTON_Y_KEY_MENU
+    text: 物品詳細信息
+  - key: IDS_CONTROLLER_BUTTON_PAUSE_KEY_MENU
+    text: 遊戲設定
+  - key: IDS_BUTTON_BUY_SOMETHING_CONTROLLER
+    text: 現在去買一瓶藥水。(A)
+  - key: IDS_BUTTON_START_YOU_TRIP_CONTROLLER
+    text: 做得好，讓我們重返戰場！(B)
+  - key: IDS_TUTORIAL_UNLOCK_ATTACK_SEQUENCE_CONTROLLER
+    text: 升級衝刺技能的效果。(Y)
+  - key: IDS_TUTORIAL_SKILL_UPGRADE_CONTROLLER
+    text: 做得好，技能升級完成。現在，讓我們返回戰場！(A)
+  - key: IDS_VIP_BRONZE
+    text: VIP BRONZE
+  - key: IDS_VIP_SILVER
+    text: VIP SILVER
+  - key: IDS_VIP_GOLD
+    text: VIP GOLD
+  - key: IDS_VIP_PLATINUM
+    text: VIP PLATINUM
+  - key: IDS_POPUP_BU_HC_ANDROID
+    text: 您的Glu Credit不足，是否需要購買？
+  - key: IDS_NAME_IAP_CREDITS_1
+    text: Glu Credit包 1
+  - key: IDS_NAME_IAP_CREDITS_2
+    text: Glu Credit包 2
+  - key: IDS_NAME_IAP_CREDITS_3
+    text: Glu Credit包 3
+  - key: IDS_NAME_IAP_CREDITS_4
+    text: Glu Credit包 4
+  - key: IDS_NAME_IAP_CREDITS_5
+    text: Glu Credit包 5
+  - key: IDS_NAME_IAP_CREDITS_6
+    text: Glu Credit包 6
+  - key: IDS_NAME_CREDITS
+    text: '{0} Glu Credits'
+  - key: IDS_IAP_BUY_GEMS_ANDROID
+    text: 是否購買{0} Glu Credit？
+  - key: IDS_TUTORIAL_UPGRADE_WEAPON_HC_ANDROID
+    text: 使用Glu Credit升級，可以 100% 升級成功。
+  - key: IDS_FREE_GEMS_ANDROID
+    text: "免費\nCredits"
+  - key: IDS_RATE_ETERNITY_WARRIOR_2_ANDROID
+    text: 勇敢的戰士啊，請您稍息片刻，為永恆戰士 2 進行評價。你將獲得5個免費Glu Credit！謝謝！
+  - key: IDS_ABOUT_CONTENT_ANDROID
+    text: "\n\n\n\n\nEternity Warriors 2\nv{0}\nGlu Mobile\n\n(C)2012 Glu Mobile Inc. All Rights Reserved.\nEternity Warriors 2, Glu and the \"Gman\" Logo are trademarks or registered trademarks of Glu Mobile Inc. in the U.S. and/or other countries.\nAll trademarks are the property of their respective owners.\nUse of this software is subject to Glu’s terms of use and privacy policy located at www.glu.com.\nFor questions or support: we are here to help, please visit our support site http://www.glu.com/support to contact us.\n\nCredits:\\nBaixue Cheng\\nBin Ye \\nBinbin Wei\\nBoyuan Sun\\nChun Xu\\nFubang Zhang\\nGregory Chapman\\nHaideng Zhang\\nJian Jin\\nJingsen Fang\\nKejie Wang\\nKevin DuPuy\\nLiqun He\\nMicah Russo\\nMing Tong\\nNan Li\\nNan Song\\nNan Yang\\nPeng Sun\\nPeng Zhang\\nQiang Wang\\nShengxin Liu\\nShuijing Zhao\\nWei Peng\\nWei Wu\\nWeifeng Song\\nWenjian Wang \\nWenkui Yang\\nXin Gao\\nXun Wu \\nYan Wang\\nYue Zhang\\n\\n\\nAndroid Team:\\nSourabh Ahuja\\nSrikanth Basappa\\nSkyler Bauermeister\\nJonathan Lalas\\nSumit Lonkar\\nNicholas Miyake\\nMichael Mok\\nAnthony Quezada\\nJitendra Rane\\nJoshua Ray\\nSwaroop Rayudu\\n\\nSpecial Thanks:\\nAlex Jones \\nBill Willis\\nBradly Bifulco\\nBrandon Stewart \\nCharles Barnard\\nEric Gross\\nGreg Chang\\nIsaac Stevenson\\nJack Brummet \\nJesse Taylor\\nJoseph Eckert\\nKun Wang\\nLeon Yao\\nLiang Liu\\nMartin Edelman\\nWeiye Yin\\nXinxin Wu\\nYi Qi\\nZehong Yin\\n\\n\\n"
+  - key: IDS_TAPJOY_AWARDED
+    text: 已得到免費Glu Credit!!!
+  - key: IDS_EXIT_PROMPT
+    text: 是否確定退出遊戲？
+  - key: IDS_EXIT_TITLE
+    text: 退出遊戲
+  - key: IDS_SOUND_OPTIONS
+    text: 遊戲設定
+  - key: IDS_TUTORIAL_GEMS_UPGRADE_SKILL_ANDROID
+    text: 使用Glu 點數可提昇你的戰鬥技能
+  - key: IDS_LOADING_REMIND_6_ANDROID
+    text: 使用Glu 點數可確保武器升級成功
+  - key: IDS_NOTIFICATIONS
+    text: 通告
+  - key: IDS_NOTIFICATION_TEXT
+    text: 是否希望接收來自本遊戲的重要信息？
+  - key: IDS_BEST_VALUE
+    text: 超值！
+  - key: IDS_VIEW_INVITES
+    text: View Invites
+  - key: IDS_INVITES_FRIEND
+    text: 邀請好友
+  - key: IDS_LEADERBOARDS
+    text: 排行榜
+  - key: IDS_ACHIEVEMENTS
+    text: 成就
+  - key: IDS_SIGN_OUT
+    text: 登出
+  - key: IDS_SIGN_IN
+    text: 登入
+  - key: IDS_DISPLAY_NAME
+    text: 尚未設定 Google+ 的顯示名稱
+  - key: IDS_ROOM_INFO
+    text: 正在交換空間資訊
+  - key: IDS_PLAYER_INFO
+    text: 正在交換玩家資訊
+  - key: IDS_MULTIPLAYER_NOT_SUPPORTED
+    text: 目前所使用的 Google Play 版本，不支援您的裝置進行多人遊戲。
+  - key: IDS_LOCAL_DATA_SIZE
+    text: 本機資料大小
+  - key: IDS_BYTES
+    text: 位元組
+  - key: IDS_DATA_SIZE
+    text: 伺服器資料大小
+  - key: IDS_RESOLVE_USING
+    text: 用此解决：
+  - key: IDS_ERROR_ROOM
+    text: 建立空間時發生錯誤
+  - key: IDS_GAME_NO_COMPATIBLE
+    text: 遊戲與其他玩家不相容
+  - key: IDS_OP_LEVEL_NOT_UNLOCKED
+    text: 其他玩家尚未解鎖此等級
+  - key: IDS_LEVEL_NOT_UNLOCKED
+    text: 等級尚未解鎖
+  - key: IDS_RESTART
+    text: 重新開始
+  - key: IDS_ATTENSION
+    text: 注意
+  - key: IDS_GAME_RESTARTED
+    text: 遊戲將重新開始
+  - key: IDS_G_SI_REQUIRED
+    text: 必須先登入 Google+
+  - key: IDS_SI_GOOGLE_CLOUD
+    text: 為讓資料能儲存在雲端，您是否要登入 Google+ 帳號？
+  - key: IDS_ICLOUD_LOGIN_ANDROID
+    text: 注意：你必須登入 Cloud，才能使用此項功能。
+  - key: IDS_ICLOUD_SERVICE_NOT_REACHED_ANDROID
+    text: 無法使用Cloud伺服器。
+  - key: IDS_ICLOUD_SAVE_OR_LOAD_ANDROID
+    text: 是否想載入遊戲或儲存遊戲至你的 Cloud 帳戶？
+  - key: IDS_ICLOUD_CONNECT_TIME_OUT_ANDROID
+    text: 載入資料之前與Cloud伺服器失去連線。請嘗試重新連線。
+  - key: IDS_ICLOUD_UNABLE_FIND_FILE_ANDROID
+    text: 無法從Cloud伺服器中找到所儲存的檔案。
+  - key: IDS_ICLOUD_SAVE_FILE_QUEUE_ANDROID
+    text: "你所儲存的檔案已排入序列，以便上傳至\nCloud伺服器。"
+  - key: IDS_ICLOUD_SAVE_FILE_SUCCESSFULLY_LOADED_ANDROID
+    text: 你儲存的檔案已成功地從Cloud伺服器下載。
+  - key: IDS_ICLOUD_REQUIRE_INTERNET_ANDROID
+    text: 此項功能須連接網路。
+  - key: IDS_ICLOUD_ANDROID
+    text: Cloud
+  - key: IDS_MBOX_GIVE_UP_INFO_ANDROID
+    text: 請問想直接領取獎品，或者放棄本次獎品並以{0}顆寶石的價錢再進行一次抽獎呢？
+  - key: IDS_MBOX_GIVE_UP_ANDROID
+    text: "再來一次\n {0}顆寶石"
+  - key: IDS_MASSAGE_CREATING_ROOM_ANDROID
+    text: 建立遊戲中
+  - key: IDS_IAP_CARD_AMOUNT_HC_ANDROID
+    text: '共計: {0} Credits'
+  - key: IDS_LEVEL_SELECT_MULTIPLE_GEMS_ANDROID
+    text: '{0}% Glu Credits'
+  - key: IDS_PVP_PRACTICE_HINT_GC_ANDROID
+    text: 每週參加競賽可獲得特殊獎勵與珍貴寶石！
+  - key: IDS_PVP_PRACTICE_HINT_NOGC_ANDROID
+    text: 登入Game Center帳號並參與競賽就有機會獲得特殊獎勵！
+  - key: IDS_PVP_UNLOCK_GC_BUTTON_ANDROID
+    text: 確定取消帳號關聯
+  - key: IDS_PVP_ADD_ENERGY_POPUP_ANDROID
+    text: 確認將使用{0} 寶石來填充戰鬥能源嗎？
+  - key: IDS_PVP_UNLOCK_GC_ANDROID
+    text: 你想從連線記錄中取消Google+帳號的關聯設定嗎？
+  - key: IDS_PLAYER_NAME_GC_CONFIRM_ANDROID
+    text: 目前所使用的Google+帳號將永久與PvP排行榜設定關連，請問是否確定使用此帳號？
+  - key: IDS_PLAYER_NAME_GC_USED_ANDROID
+    text: 你的Google+帳號與系統連接記錄的帳戶不同，請確認登入帳戶並且稍後再試
+  - key: IDS_PLAYER_NAME_GC_LOGIN_ANDROID
+    text: 你需要登入Google+帳號才能讀取PvP排行榜相關資訊
+  - key: IDS_PLAYER_NAME_GC_CONFIRM_ANDROID
+    text: 目前所使用的Google+帳號將永久與PvP排行榜設定關連，請問是否確定使用此帳號？
+  - key: IDS_GAMECENTER_HOST_MASSAGE_ANDROID
+    text: 建立遊戲並與Google+上的好友一起戰鬥
+  - key: IDS_GAMECENTER_ANDROID
+    text: Google+
+  - key: IDS_PLAYER_ANDROID
+    text: 玩家
+  - key: IDS_NO_CONNECTION_WARNING_ANDROID
+    text: WARNING! Poor Connection.
+  - key: IDS_PVP_PRACTICE_HINT_JB_ANDROID
+    text: 越獄的設備只能參加練習賽
+  - key: IDS_TSTORE_PURCHASE_HC
+    text: Do you want to purchase {0} Glu Credits for {1}?
+  - key: IDS_TSTORE_PURCHASE_SC
+    text: Do you want to purchase {0} Coins for {1}?
+  - key: IDS_SKIP
+    text: 跳過
+  - key: IDS_RECOMMEND_IAP_POPUP_TIME_LIMIT_ANDROID
+    text: 機會難得僅此一次！在限定時間內搶購商品可得內含附贈的2成寶石！
+  - key: IDS_PROMOTION_IAP_SPECIAL_EVENT_ANDROID
+    text: "限時搶購，獨家專屬超值活動開搶了！\n任意購買寶石禮包，就贈送神祕寶盒抽獎機會，讓你有個完美的開始"
+  - key: IDS_PROMOTION_IAP_ANDROID
+    text: 限時搶購，任意購買寶石禮包，就贈送神祕寶盒抽獎機會

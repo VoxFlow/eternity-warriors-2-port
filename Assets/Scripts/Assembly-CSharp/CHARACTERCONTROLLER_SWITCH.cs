@@ -1,0 +1,6 @@
+public enum CHARACTERCONTROLLER_SWITCH
+{
+	USING_SYS_CC = 0,
+	USING_RC = 1,
+	USING_TC = 2
+}

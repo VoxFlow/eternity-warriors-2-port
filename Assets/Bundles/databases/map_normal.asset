@@ -1,0 +1,1123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68fda0a24dd4b3fe2616dad972d07795, type: 3}
+  m_Name: map_normal
+  m_EditorClassIdentifier:
+  _dataTable:
+  - _mapId: floor_01_map_00_tutorial
+    _name: purpose_map_01
+    _desc: victory_detials_01
+    _sceneId: Tower_1st_tutorial
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_default
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_default
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_default
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_default
+        _enemyAmount: 3
+        _enemyType: enemy
+    _branchGroup: []
+    _allWaveGroup:
+    - _mode: once
+      _value: 3
+  - _mapId: floor_01_map_01_normal
+    _name: purpose_map_01
+    _desc: victory_detials_01
+    _sceneId: Tower_1st_floor_01
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_default
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_default
+        _enemyAmount: 6
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_default
+        _enemyAmount: 5
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_default
+        _enemyAmount: 8
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_default
+        _enemyAmount: 6
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_giant_tower1
+        _enemyAmount: 1
+        _enemyType: boss
+      - _enemyId: skeleton_default
+        _enemyAmount: 2
+        _enemyType: enemy
+      - _enemyId: zombie_default
+        _enemyAmount: 2
+        _enemyType: enemy
+    _branchGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_default
+        _enemyAmount: 4
+        _enemyType: enemy
+    _allWaveGroup:
+    - _mode: once
+      _value: 3
+  - _mapId: floor_02_map_01_normal
+    _name: purpose_map_01
+    _desc: victory_detials_02
+    _sceneId: Tower_1st_floor_02
+    _areaId: 0
+    _victoryJudgeStr: kills
+    _victoryNumber: 300
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: element_lv4
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: fire
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_tutorial
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_default
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_default
+        _enemyAmount: 5
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_default
+        _enemyAmount: 8
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_giant
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: skeleton_default
+        _enemyAmount: 4
+        _enemyType: enemy
+    _branchGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_default
+        _enemyAmount: 2
+        _enemyType: enemy
+      - _enemyId: skeleton_default
+        _enemyAmount: 2
+        _enemyType: enemy
+    _allWaveGroup:
+    - _mode: once
+      _value: 5
+  - _mapId: floor_02_map_02_normal
+    _name: purpose_map_01
+    _desc: victory_detials_02
+    _sceneId: Tower_1st_floor_02
+    _areaId: 0
+    _victoryJudgeStr: kills
+    _victoryNumber: 300
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: element_lv4
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: fire
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 10
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_default
+        _enemyAmount: 9
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 10
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_giant
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: skeleton_default
+        _enemyAmount: 5
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 10
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: Rare_zombie_default
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: zombie_default
+        _enemyAmount: 7
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 10
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_axe_giant_normal2
+        _enemyAmount: 1
+        _enemyType: boss
+      - _enemyId: skeleton_default
+        _enemyAmount: 2
+        _enemyType: enemy
+    _branchGroup: []
+    _allWaveGroup:
+    - _mode: once
+      _value: 5
+  - _mapId: floor_03_map_01_normal
+    _name: purpose_map_01
+    _desc: victory_detials_02
+    _sceneId: Tower_1st_floor_03
+    _areaId: 0
+    _victoryJudgeStr: kills
+    _victoryNumber: 300
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: element_lv4
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: fire
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_axe1
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_axe1
+        _enemyAmount: 5
+        _enemyType: enemy
+      - _enemyId: zombie_giant
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_axe2
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_axe2
+        _enemyAmount: 2
+        _enemyType: enemy
+      - _enemyId: zombie_giant
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: skeleton_axe1
+        _enemyAmount: 2
+        _enemyType: enemy
+    _branchGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_default
+        _enemyAmount: 8
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_axe_giant
+        _enemyAmount: 1
+        _enemyType: special
+    _allWaveGroup:
+    - _mode: once
+      _value: 5
+  - _mapId: floor_03_map_02_normal
+    _name: purpose_map_01
+    _desc: victory_detials_02
+    _sceneId: Tower_1st_floor_03
+    _areaId: 0
+    _victoryJudgeStr: kills
+    _victoryNumber: 300
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: element_lv4
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: fire
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 10
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_default_lv2
+        _enemyAmount: 3
+        _enemyType: enemy
+      - _enemyId: zombie_default_lv2
+        _enemyAmount: 3
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 11
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_axe_giant
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: skeleton_axe2
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 11
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_default_lv2
+        _enemyAmount: 8
+        _enemyType: enemy
+      - _enemyId: zombie_giant
+        _enemyAmount: 2
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 11
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: Rare_skeleton_axe2
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: skeleton_axe2
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 11
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: demon_warrior_default
+        _enemyAmount: 1
+        _enemyType: boss
+      - _enemyId: skeleton_axe1
+        _enemyAmount: 4
+        _enemyType: enemy
+    _branchGroup: []
+    _allWaveGroup:
+    - _mode: once
+      _value: 5
+  - _mapId: floor_04_map_01_normal
+    _name: purpose_map_01
+    _desc: victory_detials_02
+    _sceneId: Tower_1st_floor_04
+    _areaId: 0
+    _victoryJudgeStr: kills
+    _victoryNumber: 300
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: element_lv4
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: fire
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_tutorial
+        _enemyAmount: 5
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_default
+        _enemyAmount: 10
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_poison
+        _enemyAmount: 3
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_poison
+        _enemyAmount: 3
+        _enemyType: special
+      - _enemyId: zombie_giant
+        _enemyAmount: 1
+        _enemyType: enemy
+    _branchGroup: []
+    _allWaveGroup:
+    - _mode: once
+      _value: 5
+  - _mapId: floor_04_map_02_normal
+    _name: purpose_map_01
+    _desc: victory_detials_02
+    _sceneId: Tower_1st_floor_04
+    _areaId: 0
+    _victoryJudgeStr: kills
+    _victoryNumber: 300
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: element_lv4
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: fire
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 10
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_default_lv2
+        _enemyAmount: 10
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 10
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_poison
+        _enemyAmount: 5
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 11
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_default_lv2
+        _enemyAmount: 8
+        _enemyType: enemy
+      - _enemyId: zombie_poison
+        _enemyAmount: 4
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 11
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: Rare_zombie_poison
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: zombie_poison
+        _enemyAmount: 5
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 11
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: guard_default
+        _enemyAmount: 1
+        _enemyType: boss
+      - _enemyId: zombie_default
+        _enemyAmount: 1
+        _enemyType: enemy
+    _branchGroup:
+    - _mode: 0
+      _triggerId: 10
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_axe_giant
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: skeleton_axe2
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 11
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_default_lv2
+        _enemyAmount: 6
+        _enemyType: enemy
+      - _enemyId: zombie_giant
+        _enemyAmount: 2
+        _enemyType: special
+    _allWaveGroup:
+    - _mode: once
+      _value: 5
+  - _mapId: floor_05_map_01_normal
+    _name: purpose_map_01
+    _desc: victory_detials_02
+    _sceneId: Tower_1st_floor_05
+    _areaId: 0
+    _victoryJudgeStr: kills
+    _victoryNumber: 300
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: element_lv4
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: fire
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_default_lv2
+        _enemyAmount: 10
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_axe_giant
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: skeleton_axe1
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_axe1
+        _enemyAmount: 6
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: demon_warrior_default
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: zombie_poison
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: Rare_demon_warrior_default
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: zombie_poison
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_axe2
+        _enemyAmount: 6
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: guard_default
+        _enemyAmount: 1
+        _enemyType: boss
+      - _enemyId: zombie_giant
+        _enemyAmount: 2
+        _enemyType: enemy
+    _branchGroup: []
+    _allWaveGroup:
+    - _mode: once
+      _value: 5
+  - _mapId: T2_floor_01_map_01_normal
+    _name: purpose_map_01
+    _desc: victory_detials_01
+    _sceneId: Tower_2nd_floor_01
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: goat_axe
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: goat_axe
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: zombie_plus
+        _enemyAmount: 4
+        _enemyType: enemy
+    _branchGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_plus
+        _enemyAmount: 5
+        _enemyType: enemy
+      - _enemyId: skeleton_plus
+        _enemyAmount: 3
+        _enemyType: special
+    _allWaveGroup:
+    - _mode: once
+      _value: 3
+  - _mapId: T2_floor_01_map_02_normal
+    _name: purpose_map_01
+    _desc: victory_detials_01
+    _sceneId: Tower_2nd_floor_01
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 10
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_archer
+        _enemyAmount: 2
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 10
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_archer
+        _enemyAmount: 3
+        _enemyType: special
+      - _enemyId: Elite_goat_spear
+        _enemyAmount: 1
+        _enemyType: boss
+    _branchGroup: []
+    _allWaveGroup:
+    - _mode: once
+      _value: 3
+  - _mapId: T2_floor_02_map_01_normal
+    _name: purpose_map_02
+    _desc: victory_detials_01
+    _sceneId: Tower_2nd_floor_02
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: wizard_goat
+        _enemyAmount: 2
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: wizard_goat
+        _enemyAmount: 2
+        _enemyType: special
+      - _enemyId: goat_axe
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_archer_ice
+        _enemyAmount: 3
+        _enemyType: enemy
+      - _enemyId: goat_spear
+        _enemyAmount: 1
+        _enemyType: special
+    _branchGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_plus
+        _enemyAmount: 4
+        _enemyType: enemy
+      - _enemyId: skeleton_plus
+        _enemyAmount: 4
+        _enemyType: special
+    _allWaveGroup:
+    - _mode: once
+      _value: 3
+  - _mapId: T2_floor_02_map_02_normal
+    _name: purpose_map_02
+    _desc: victory_detials_01
+    _sceneId: Tower_2nd_floor_02
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 10
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_skeleton_archer_ice
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: skeleton_archer_ice
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 10
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_archer_ice
+        _enemyAmount: 2
+        _enemyType: special
+      - _enemyId: goat_spear
+        _enemyAmount: 1
+        _enemyType: enemy
+      - _enemyId: wizard_goat_ice
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 10
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_demon_warrior_hammer
+        _enemyAmount: 1
+        _enemyType: boss
+      - _enemyId: wizard_goat_ice
+        _enemyAmount: 2
+        _enemyType: special
+      - _enemyId: Elite_skeleton_archer_ice
+        _enemyAmount: 1
+        _enemyType: special
+    _branchGroup: []
+    _allWaveGroup:
+    - _mode: once
+      _value: 3
+  - _mapId: T2_floor_03_map_01_normal
+    _name: purpose_map_02
+    _desc: victory_detials_01
+    _sceneId: Tower_2nd_floor_03
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_archer_ice
+        _enemyAmount: 2
+        _enemyType: special
+      - _enemyId: skeleton_plus
+        _enemyAmount: 2
+        _enemyType: enemy
+      - _enemyId: zombie_plus
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: goat_axe
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: goat_spear
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: wizard_goat_ice
+        _enemyAmount: 1
+        _enemyType: enemy
+    _branchGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_plus
+        _enemyAmount: 6
+        _enemyType: enemy
+      - _enemyId: goat_axe
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_plus
+        _enemyAmount: 6
+        _enemyType: enemy
+      - _enemyId: goat_spear
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_plus
+        _enemyAmount: 4
+        _enemyType: enemy
+      - _enemyId: wizard_goat
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 3
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_plus
+        _enemyAmount: 4
+        _enemyType: enemy
+      - _enemyId: wizard_goat_ice
+        _enemyAmount: 1
+        _enemyType: special
+    _allWaveGroup:
+    - _mode: once
+      _value: 3
+  - _mapId: T2_floor_03_map_02_normal
+    _name: purpose_map_02
+    _desc: victory_detials_01
+    _sceneId: Tower_2nd_floor_03
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 10
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_goat_spear
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: wizard_goat
+        _enemyAmount: 2
+        _enemyType: enemy
+      - _enemyId: skeleton_archer_ice
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 10
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_guard_yeti
+        _enemyAmount: 1
+        _enemyType: boss
+      - _enemyId: goat_spear
+        _enemyAmount: 2
+        _enemyType: enemy
+      - _enemyId: wizard_goat_ice
+        _enemyAmount: 2
+        _enemyType: special
+    _branchGroup: []
+    _allWaveGroup:
+    - _mode: once
+      _value: 3
+  - _mapId: T2_floor_04_map_01_normal
+    _name: purpose_map_02
+    _desc: victory_detials_01
+    _sceneId: Tower_2nd_floor_04
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_plus
+        _enemyAmount: 6
+        _enemyType: enemy
+      - _enemyId: skeleton_archer_ice
+        _enemyAmount: 3
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_wizard_goat_ice
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: goat_spear
+        _enemyAmount: 2
+        _enemyType: enemy
+      - _enemyId: skeleton_archer_ice
+        _enemyAmount: 3
+        _enemyType: enemy
+    _branchGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_plus
+        _enemyAmount: 4
+        _enemyType: enemy
+      - _enemyId: skeleton_archer
+        _enemyAmount: 3
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: goat_axe
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: skeleton_archer
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: goat_spear
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: wizard_goat
+        _enemyAmount: 2
+        _enemyType: enemy
+    _allWaveGroup:
+    - _mode: once
+      _value: 3
+  - _mapId: T2_floor_04_map_02_normal
+    _name: purpose_map_02
+    _desc: victory_detials_01
+    _sceneId: Tower_2nd_floor_04
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 10
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_demon_warrior_hammer
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Elite_wizard_goat_ice
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 10
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_shadow_warrior
+        _enemyAmount: 1
+        _enemyType: boss
+      - _enemyId: zombie_plus
+        _enemyAmount: 1
+        _enemyType: enemy
+    _branchGroup: []
+    _allWaveGroup:
+    - _mode: once
+      _value: 3
+  - _mapId: T2_floor_05_map_01_normal
+    _name: purpose_map_02
+    _desc: victory_detials_01
+    _sceneId: Tower_2nd_floor_05
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_plus
+        _enemyAmount: 10
+        _enemyType: enemy
+      - _enemyId: skeleton_archer
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_guard_yeti
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: skeleton_archer_ice
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: skeleton_plus
+        _enemyAmount: 8
+        _enemyType: enemy
+      - _enemyId: wizard_goat
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_shadow_warrior
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: wizard_goat_ice
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: goat_spear
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: skeleton_archer
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_minotaur
+        _enemyAmount: 1
+        _enemyType: boss
+      - _enemyId: zombie_plus
+        _enemyAmount: 1
+        _enemyType: enemy
+    _branchGroup: []
+    _allWaveGroup:
+    - _mode: once
+      _value: 3

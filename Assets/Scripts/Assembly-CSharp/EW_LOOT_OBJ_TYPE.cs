@@ -1,0 +1,7 @@
+public enum EW_LOOT_OBJ_TYPE
+{
+	LOOT_MONEY = 0,
+	LOOT_EQUIPMENT = 1,
+	LOOT_ELEMENT = 2,
+	LOOT_NONE = 3
+}

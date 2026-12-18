@@ -1,0 +1,2518 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68fda0a24dd4b3fe2616dad972d07795, type: 3}
+  m_Name: map_endless
+  m_EditorClassIdentifier:
+  _dataTable:
+  - _mapId: dungeon_01_map_01
+    _name: purpose_map_01
+    _desc: victory_detials_01
+    _sceneId: Dungeon_1st_arena
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: spider_tiny
+        _enemyAmount: 8
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: spider_tiny
+        _enemyAmount: 6
+        _enemyType: enemy
+      - _enemyId: zombie_default_lv3
+        _enemyAmount: 6
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: zombie_poison_lv3
+        _enemyAmount: 5
+        _enemyType: enemy
+      - _enemyId: zombie_giant_lv3
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: spider_small
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: spider_small
+        _enemyAmount: 4
+        _enemyType: enemy
+      - _enemyId: zombie_default_lv3
+        _enemyAmount: 8
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: spider_small
+        _enemyAmount: 4
+        _enemyType: enemy
+      - _enemyId: Rare_demon_warrior_default
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 3
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: zombie_poison_lv3
+        _enemyAmount: 6
+        _enemyType: enemy
+      - _enemyId: skeleton_axe2_lv3
+        _enemyAmount: 6
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 3
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: spider_huge
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: spider_tiny
+        _enemyAmount: 10
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 4
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: zombie_default_lv3
+        _enemyAmount: 10
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 4
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_zombie_guard
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: zombie_default_lv3
+        _enemyAmount: 10
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 4
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: Boss_zombie_guard
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: spider_tiny
+        _enemyAmount: 10
+        _enemyType: enemy
+      - _enemyId: Rare_demon_warrior_default
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 5
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: spider_small
+        _enemyAmount: 3
+        _enemyType: enemy
+      - _enemyId: zombie_default_lv3
+        _enemyAmount: 10
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 5
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: spider_small
+        _enemyAmount: 6
+        _enemyType: enemy
+      - _enemyId: skeleton_axe_giant_lv3
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 5
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: spider_small
+        _enemyAmount: 5
+        _enemyType: enemy
+      - _enemyId: guard_elite_lv2
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Rare_guard
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 6
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: spider_tiny
+        _enemyAmount: 10
+        _enemyType: enemy
+      - _enemyId: guard_default_lv3
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 6
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: spider_tiny
+        _enemyAmount: 8
+        _enemyType: enemy
+      - _enemyId: demon_warrior_elite_lv2
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 7
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: spider_small
+        _enemyAmount: 4
+        _enemyType: enemy
+      - _enemyId: zombie_poison_lv3
+        _enemyAmount: 6
+        _enemyType: enemy
+      - _enemyId: zombie_giant_lv3
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 7
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: Rare_demon_warrior_default
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: skeleton_axe_giant_lv3
+        _enemyAmount: 2
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 8
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: skeleton_default_lv3
+        _enemyAmount: 10
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 8
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: guard_elite_lv2
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: spider_tiny
+        _enemyAmount: 8
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 9
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: spider_huge
+        _enemyAmount: 2
+        _enemyType: special
+      - _enemyId: zombie_poison_lv3
+        _enemyAmount: 7
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 9
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: spider_huge
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: spider_tiny
+        _enemyAmount: 10
+        _enemyType: enemy
+      - _enemyId: Rare_guard
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 9
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_guard
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: spider_small
+        _enemyAmount: 6
+        _enemyType: enemy
+      - _enemyId: spider_tiny
+        _enemyAmount: 8
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 9
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: Boss_guard
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Rare_guard
+        _enemyAmount: 1
+        _enemyType: special
+    _branchGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: spider_small
+        _enemyAmount: 3
+        _enemyType: enemy
+      - _enemyId: spider_tiny
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: spider_small
+        _enemyAmount: 3
+        _enemyType: enemy
+      - _enemyId: spider_tiny
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: spider_small
+        _enemyAmount: 3
+        _enemyType: enemy
+      - _enemyId: spider_tiny
+        _enemyAmount: 4
+        _enemyType: enemy
+    _allWaveGroup:
+    - _mode: once
+      _value: 3
+  - _mapId: dungeon_02_map_01
+    _name: purpose_map_01
+    _desc: victory_detials_01
+    _sceneId: Dungeon_2nd
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: goat_axe_lv3
+        _enemyAmount: 2
+        _enemyType: enemy
+      - _enemyId: zombie_plus_lv3
+        _enemyAmount: 6
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: spider_tiny
+        _enemyAmount: 6
+        _enemyType: enemy
+      - _enemyId: zombie_default_lv3
+        _enemyAmount: 6
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: demon_warrior_elite_lv3
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: skeleton_archer_lv3
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_demon_warrior_hammer_lv2
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: skeleton_archer_fire_lava
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: spider_small
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: goat_spear_lv3
+        _enemyAmount: 2
+        _enemyType: enemy
+      - _enemyId: skeleton_plus_lv3
+        _enemyAmount: 6
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: spider_small
+        _enemyAmount: 4
+        _enemyType: enemy
+      - _enemyId: Rare_demon_warrior_default
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 3
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: zombie_poison_lv3
+        _enemyAmount: 6
+        _enemyType: enemy
+      - _enemyId: skeleton_axe2_lv3
+        _enemyAmount: 6
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 3
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_zombie_guard_lv3
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: wizard_goat_lava
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 4
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: zombie_default_lv3
+        _enemyAmount: 10
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 4
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: spider_huge_lava
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: guard_elite_lv3
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: goat_axe_lv3
+        _enemyAmount: 1
+        _enemyType: enemy
+      - _enemyId: goat_spear_lv3
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 4
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: Boss_zombie_guard
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: spider_tiny
+        _enemyAmount: 10
+        _enemyType: enemy
+      - _enemyId: Rare_demon_warrior_default
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 5
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: spider_small
+        _enemyAmount: 3
+        _enemyType: enemy
+      - _enemyId: zombie_default_lv3
+        _enemyAmount: 10
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 5
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_shadow_warrior_lv2
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: skeleton_archer_ice_lava
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 5
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: spider_small
+        _enemyAmount: 5
+        _enemyType: enemy
+      - _enemyId: guard_elite_lv2
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Rare_guard
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 6
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: spider_tiny
+        _enemyAmount: 10
+        _enemyType: enemy
+      - _enemyId: guard_default_lv3
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 6
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_wizard_goat_ice_lv2
+        _enemyAmount: 2
+        _enemyType: special
+      - _enemyId: wizard_goat_lava
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 7
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_guard_lv3
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: wizard_goat_lava
+        _enemyAmount: 3
+        _enemyType: enemy
+      - _enemyId: skeleton_archer_fire_lava
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 7
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: Rare_demon_warrior_default
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: skeleton_axe_giant_lv3
+        _enemyAmount: 2
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 8
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: skeleton_default_lv3
+        _enemyAmount: 10
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 8
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_goat_spear_lv2
+        _enemyAmount: 2
+        _enemyType: special
+      - _enemyId: skeleton_archer_ice_lava
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 9
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_minotaur_lv2
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: skeleton_archer_fire_lava
+        _enemyAmount: 3
+        _enemyType: enemy
+      - _enemyId: skeleton_archer_ice_lava
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 9
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: spider_huge
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: spider_tiny
+        _enemyAmount: 10
+        _enemyType: enemy
+      - _enemyId: Rare_guard
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 9
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: Boss_guard
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Rare_guard
+        _enemyAmount: 1
+        _enemyType: special
+    _branchGroup: []
+    _allWaveGroup:
+    - _mode: once
+      _value: 3
+  - _mapId: dungeon_02_map_02
+    _name: purpose_map_01
+    _desc: victory_detials_01
+    _sceneId: Dungeon_2nd
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: goat_axe_lv3
+        _enemyAmount: 3
+        _enemyType: enemy
+      - _enemyId: zombie_plus_lv3
+        _enemyAmount: 10
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: spider_tiny
+        _enemyAmount: 6
+        _enemyType: enemy
+      - _enemyId: zombie_default_lv3
+        _enemyAmount: 6
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: demon_warrior_elite_lv3
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: skeleton_archer_lv3
+        _enemyAmount: 5
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_demon_warrior_hammer_lv2
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: skeleton_archer_fire_lava
+        _enemyAmount: 5
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: spider_small
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: goat_spear_lv3
+        _enemyAmount: 3
+        _enemyType: enemy
+      - _enemyId: skeleton_plus_lv3
+        _enemyAmount: 10
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: spider_small
+        _enemyAmount: 4
+        _enemyType: enemy
+      - _enemyId: Rare_demon_warrior_default
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 3
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: zombie_poison_lv3
+        _enemyAmount: 6
+        _enemyType: enemy
+      - _enemyId: skeleton_axe2_lv3
+        _enemyAmount: 6
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 3
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_zombie_guard_lv3
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: wizard_goat_lava
+        _enemyAmount: 5
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 4
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: zombie_default_lv3
+        _enemyAmount: 10
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 4
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: spider_huge_lava
+        _enemyAmount: 2
+        _enemyType: special
+      - _enemyId: guard_elite_lv3
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: goat_axe_lv3
+        _enemyAmount: 2
+        _enemyType: enemy
+      - _enemyId: goat_spear_lv3
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 4
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: Boss_zombie_guard
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: spider_tiny
+        _enemyAmount: 10
+        _enemyType: enemy
+      - _enemyId: Rare_demon_warrior_default
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 5
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: spider_small
+        _enemyAmount: 3
+        _enemyType: enemy
+      - _enemyId: zombie_default_lv3
+        _enemyAmount: 10
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 5
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_shadow_warrior_lv2
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: skeleton_archer_ice_lava
+        _enemyAmount: 6
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 5
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: spider_small
+        _enemyAmount: 5
+        _enemyType: enemy
+      - _enemyId: guard_elite_lv2
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Rare_guard
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 6
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: spider_tiny
+        _enemyAmount: 10
+        _enemyType: enemy
+      - _enemyId: guard_default_lv3
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 6
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_wizard_goat_ice_lv2
+        _enemyAmount: 2
+        _enemyType: special
+      - _enemyId: wizard_goat_lava
+        _enemyAmount: 6
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 7
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_guard_lv3
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: wizard_goat_lava
+        _enemyAmount: 3
+        _enemyType: enemy
+      - _enemyId: skeleton_archer_fire_lava
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 7
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: Rare_demon_warrior_default
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: skeleton_axe_giant_lv3
+        _enemyAmount: 2
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 8
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: skeleton_default_lv3
+        _enemyAmount: 10
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 8
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_goat_spear_lv2
+        _enemyAmount: 3
+        _enemyType: special
+      - _enemyId: skeleton_archer_ice_lava
+        _enemyAmount: 6
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 9
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_minotaur_lv2
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: skeleton_archer_fire_lava
+        _enemyAmount: 4
+        _enemyType: enemy
+      - _enemyId: skeleton_archer_ice_lava
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 9
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: spider_huge
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: spider_tiny
+        _enemyAmount: 10
+        _enemyType: enemy
+      - _enemyId: Rare_guard
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 9
+      _triggerRatePercent: 0
+      _enemySpawnDataList:
+      - _enemyId: Boss_guard
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Rare_guard
+        _enemyAmount: 1
+        _enemyType: special
+    _branchGroup: []
+    _allWaveGroup:
+    - _mode: once
+      _value: 3
+  - _mapId: dungeon_03_map_01
+    _name: purpose_map_01
+    _desc: victory_detials_01
+    _sceneId: Dungeon_3rd
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d3_mummy_default
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d3_skeleton
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d3_goat_anubis
+        _enemyAmount: 1
+        _enemyType: enemy
+      - _enemyId: d3_mummy_default
+        _enemyAmount: 3
+        _enemyType: enemy
+      - _enemyId: d3_skeleton
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d3_skeleton_axe1
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d3_skeleton_archer
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d3_minotaur_skeleton
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d3_wizard_goat_ammit
+        _enemyAmount: 2
+        _enemyType: enemy
+      - _enemyId: d3_mummy_giant
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_d3_spider_huge
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d3_wizard_goat_ammit
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 3
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d3_skeleton_archer_ice
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d3_mummy_giant
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 3
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d3_goat_spear_anubis
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Boss_d3_skeleton_axe_giant
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 4
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_d3_spider_huge
+        _enemyAmount: 2
+        _enemyType: special
+      - _enemyId: Elite_d3_skeleton_archer_ice
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d3_skeleton_archer
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 5
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d3_wizard_goat_ammit_ice
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d3_mummy_giant
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 6
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_d3_minotaur_skeleton
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d3_skeleton_archer
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 7
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_d3_cobra_warrior
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d3_wizard_goat_ammit
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 8
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d3_minotaur_skeleton
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Elite_d3_skeleton_archer_ice
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Elite_d3_wizard_goat_ammit_ice
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 9
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_d3_cobra_warrior
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Boss_d3_minotaur_skeleton
+        _enemyAmount: 1
+        _enemyType: special
+    _branchGroup: []
+    _allWaveGroup:
+    - _mode: once
+      _value: 3
+  - _mapId: dungeon_03_map_02
+    _name: purpose_map_01
+    _desc: victory_detials_01
+    _sceneId: Dungeon_3rd
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d3_mummy_default
+        _enemyAmount: 3
+        _enemyType: enemy
+      - _enemyId: d3_skeleton
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d3_goat_spear_anubis
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d3_goat_anubis
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d3_skeleton_axe1
+        _enemyAmount: 3
+        _enemyType: enemy
+      - _enemyId: d3_skeleton_archer
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_d3_skeleton_axe_giant
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d3_skeleton_axe1
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d3_wizard_goat_ammit
+        _enemyAmount: 2
+        _enemyType: enemy
+      - _enemyId: d3_mummy_giant
+        _enemyAmount: 1
+        _enemyType: enemy
+      - _enemyId: Elite_d3_minotaur_skeleton
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_d3_spider_huge
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d3_wizard_goat_ammit
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 3
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d3_skeleton_archer_ice
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d3_mummy_giant
+        _enemyAmount: 3
+        _enemyType: enemy
+      - _enemyId: d3_skeleton_archer
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 3
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d3_goat_spear_anubis
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Boss_d3_skeleton_axe_giant
+        _enemyAmount: 2
+        _enemyType: special
+      - _enemyId: d3_goat_anubis
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 4
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_d3_spider_huge
+        _enemyAmount: 2
+        _enemyType: special
+      - _enemyId: Elite_d3_skeleton_archer_ice
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d3_skeleton_archer
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 5
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d3_wizard_goat_ammit_ice
+        _enemyAmount: 2
+        _enemyType: special
+      - _enemyId: d3_mummy_giant
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 6
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_d3_minotaur_skeleton
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d3_skeleton_archer
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 7
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_d3_cobra_warrior
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d3_wizard_goat_ammit
+        _enemyAmount: 3
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 8
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d3_minotaur_skeleton
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Elite_d3_skeleton_archer_ice
+        _enemyAmount: 2
+        _enemyType: special
+      - _enemyId: Elite_d3_wizard_goat_ammit_ice
+        _enemyAmount: 1
+        _enemyType: special
+    - _mode: 0
+      _triggerId: 9
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_d3_cobra_warrior
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Boss_d3_minotaur_skeleton
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Boss_d3_spider_huge
+        _enemyAmount: 1
+        _enemyType: special
+    _branchGroup: []
+    _allWaveGroup:
+    - _mode: once
+      _value: 3
+  - _mapId: dungeon_04_map_01
+    _name: purpose_map_01
+    _desc: victory_detials_01
+    _sceneId: Dungeon_4th
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_d4_dragon_lv1
+        _enemyAmount: 1
+        _enemyType: boss
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv1_g1_rare_zombie_poison
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Elite_d4_lv1_g1_zombie_poison
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv1_g1_guard_default
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Elite_d4_lv1_g1_skeleton_default
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv1_g2_demon_warrior_default
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Elite_d4_lv1_g2_zombie_giant
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv1_g2_Boss_zombie_guard
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Elite_d4_lv1_g1_zombie_poison
+        _enemyAmount: 4
+        _enemyType: enemy
+    _branchGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Dragon_crystal_lv1
+        _enemyAmount: 3
+        _enemyType: crystal
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv1_g1_rare_zombie_poison
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Elite_d4_lv1_g1_zombie_poison
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv1_g1_guard_default
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Elite_d4_lv1_g1_skeleton_default
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv1_g2_demon_warrior_default
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Elite_d4_lv1_g2_zombie_giant
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv1_g2_Boss_zombie_guard
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Elite_d4_lv1_g1_zombie_poison
+        _enemyAmount: 4
+        _enemyType: enemy
+    _allWaveGroup:
+    - _mode: once
+      _value: 3
+  - _mapId: dungeon_04_map_02
+    _name: purpose_map_01
+    _desc: victory_detials_01
+    _sceneId: Dungeon_4th_2
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_d4_dragon_lv2
+        _enemyAmount: 1
+        _enemyType: boss
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv2_skeleton_archer_ice
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv2_skeleton_axe1
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv2_wizard_goat_ammit_ice
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv2_skeleton_default
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv2_guard_elite
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv2_skeleton_axe2_lv3
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv2_Rare_demon_warrior_hammer_lv2
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv2_skeleton_plus
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv2_demon_warrior_elite
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv2_skeleton_axe_giant_lv2
+        _enemyAmount: 2
+        _enemyType: enemy
+    _branchGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Dragon_crystal_lv2
+        _enemyAmount: 3
+        _enemyType: crystal
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv2_skeleton_archer_ice
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv2_skeleton_axe1
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv2_wizard_goat_ammit_ice
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv2_skeleton_default
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv2_guard_elite
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv2_skeleton_axe2_lv3
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv2_Rare_demon_warrior_hammer_lv2
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv2_skeleton_plus
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv2_demon_warrior_elite
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv2_skeleton_axe_giant_lv2
+        _enemyAmount: 2
+        _enemyType: enemy
+    _allWaveGroup:
+    - _mode: once
+      _value: 3
+  - _mapId: dungeon_04_map_03
+    _name: purpose_map_01
+    _desc: victory_detials_01
+    _sceneId: Dungeon_4th_3
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_d4_dragon_lv3
+        _enemyAmount: 1
+        _enemyType: boss
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv3_Elite_d3_minotaur_skeleton
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv3_d3_skeleton_axe1
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv3_Boss_d3_skeleton_axe_giant
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv3_skeleton_plus
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv3_Boss_guard
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv3_skeleton_archer
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv3_spider_huge
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv3_spider_tiny
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv3_Elite_goat_spear
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv3_goat_axe
+        _enemyAmount: 4
+        _enemyType: enemy
+    _branchGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Dragon_crystal_lv3
+        _enemyAmount: 3
+        _enemyType: crystal
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv3_Elite_d3_minotaur_skeleton
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv3_d3_skeleton_axe1
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv3_Boss_d3_skeleton_axe_giant
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv3_skeleton_plus
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv3_Boss_guard
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv3_skeleton_archer
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv3_spider_huge
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv3_spider_tiny
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv3_Elite_goat_spear
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv3_goat_axe
+        _enemyAmount: 4
+        _enemyType: enemy
+    _allWaveGroup:
+    - _mode: once
+      _value: 3
+  - _mapId: dungeon_04_map_04
+    _name: purpose_map_01
+    _desc: victory_detials_01
+    _sceneId: Dungeon_4th_4
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_d4_dragon_lv4
+        _enemyAmount: 1
+        _enemyType: boss
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv4_spider_huge_lava
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv4_spider_tiny
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv4_Elite_skeleton_archer_ice
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv4_wizard_goat_ice_lv3
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv4_Elite_demon_warrior_hammer
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv4_wizard_goat
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv4_Boss_d3_skeleton_axe_giant
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv4_skeleton_archer_fire_lava
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv4_Elite_minotaur
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv4_goat_axe
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv4_Rare_skeleton_archer
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv4_skeleton_default
+        _enemyAmount: 4
+        _enemyType: enemy
+    _branchGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Dragon_crystal_lv4
+        _enemyAmount: 3
+        _enemyType: crystal
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv4_spider_huge_lava
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv4_spider_tiny
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv4_Elite_skeleton_archer_ice
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv4_wizard_goat_ice_lv3
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv4_Elite_demon_warrior_hammer
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv4_wizard_goat
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv4_Boss_d3_skeleton_axe_giant
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv4_skeleton_archer_fire_lava
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv4_Elite_minotaur
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv4_goat_axe
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv4_Rare_skeleton_archer
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv4_skeleton_default
+        _enemyAmount: 4
+        _enemyType: enemy
+    _allWaveGroup:
+    - _mode: once
+      _value: 3
+  - _mapId: dungeon_04_map_05
+    _name: purpose_map_01
+    _desc: victory_detials_01
+    _sceneId: Dungeon_4th_5
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Boss_d4_dragon_lv5
+        _enemyAmount: 1
+        _enemyType: boss
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv5_Boss_d3_spider_huge
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv5_spider_small
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv5_Elite_wizard_goat_ice
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv5_wizard_goat_ice
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv5_Boss_d3_minotaur_skeleton
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv5_skeleton_archer_fire_lava
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv5_Boss_d3_cobra_warrior
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv5_skeleton_archer_ice_lava
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv5_Rare_goat_spear
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv5_wizard_goat_lava
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv5_Elite_d3_wizard_goat_ammit_ice
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv5_skeleton_axe2_lv3
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv5_Boss_minotaur
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv5_skeleton_archer_ice_lava
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv5_Boss_shadow_warrior
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv5_skeleton_archer_fire_lava
+        _enemyAmount: 2
+        _enemyType: enemy
+    _branchGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Dragon_crystal_lv5
+        _enemyAmount: 3
+        _enemyType: crystal
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv5_Boss_d3_spider_huge
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv5_spider_small
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv5_Elite_wizard_goat_ice
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv5_wizard_goat_ice
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv5_Boss_d3_minotaur_skeleton
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv5_skeleton_archer_fire_lava
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv5_Boss_d3_cobra_warrior
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv5_skeleton_archer_ice_lava
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv5_Rare_goat_spear
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv5_wizard_goat_lava
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv5_Elite_d3_wizard_goat_ammit_ice
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv5_skeleton_axe2_lv3
+        _enemyAmount: 4
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv5_Boss_minotaur
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv5_skeleton_archer_ice_lava
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: Elite_d4_lv5_Boss_shadow_warrior
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: Monster_d4_lv5_skeleton_archer_fire_lava
+        _enemyAmount: 2
+        _enemyType: enemy
+    _allWaveGroup:
+    - _mode: once
+      _value: 3
+  - _mapId: dungeon_05_map_01
+    _name: purpose_map_01
+    _desc: victory_detials_01
+    _sceneId: Dungeon_5th_1
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv1_wave_1_Rare_demon_warrior_default
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv1_wave_1_Enemy_skeleton_archer_ice
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv1_wave_1_Boss_d3_skeleton_axe_giant
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv1_wave_1_Enemy_skeleton_archer_poison
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv1_wave_2_Elite_d3_minotaur_skeleton_green1
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv1_wave_2_Elite_d3_minotaur_skeleton_green2
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv1_wave_2_Elite_d3_minotaur_skeleton_green1
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv1_wave_2_Elite_d3_minotaur_skeleton_green2
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv1_wave_3_Elite_guard_yeti
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv1_wave_3_Rare_zombie_default
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv1_wave_3_Elite_demon_warrior
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv1_wave_3_Elite_goat_spear
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 3
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv1_wave_4_Rare_skeleton_archer
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv1_wave_4_Enemy_skeleton_archer_fire
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 3
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv1_wave_4_Elite_d3_goat_spear_anubis
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv1_wave_4_Enemy_d3_skeleton_axe_giant
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 4
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv1_wave_5_Boss_d3_spider_huge_green1
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv1_wave_5_Boss_d3_spider_huge_green2
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 4
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv1_wave_5_Boss_d3_spider_huge_green1
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv1_wave_5_Boss_d3_spider_huge_green2
+        _enemyAmount: 1
+        _enemyType: enemy
+    _branchGroup: []
+    _allWaveGroup:
+    - _mode: once
+      _value: 3
+  - _mapId: dungeon_05_map_02
+    _name: purpose_map_01
+    _desc: victory_detials_01
+    _sceneId: Dungeon_5th_2
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv2_wave_1_Rare_guard_blue1
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv2_wave_1_Rare_guard_blue2
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv2_wave_1_Rare_guard_blue1
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv2_wave_1_Rare_guard_blue2
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv2_wave_2_Enemy_spider_huge_lava
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv2_wave_2_Rare_zombie_default
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv2_wave_2_Rare_skeleton_archer
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv2_wave_2_Rare_zombie_default
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv2_wave_3_Rare_demon_warrior_hammer_blue1
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv2_wave_3_Rare_demon_warrior_hammer_blue2
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv2_wave_3_Boss_zombie_guard
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv2_wave_3_Enemy_skeleton_archer_poison
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 3
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv2_wave_4_Elite_demon_warrior_hammer
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv2_wave_4_Elite_wizard_goat_ice
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 3
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv2_wave_4_Elite_guard
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv2_wave_4_Enemy_skeleton_archer_fire
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 4
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv2_wave_5_Boss_shadow_warrior
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv2_wave_5_Enemy_skeleton_archer_ice
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 4
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv2_wave_5_Boss_shadow_warrior
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv2_wave_5_Enemy_skeleton_archer_thunder
+        _enemyAmount: 2
+        _enemyType: enemy
+    _branchGroup: []
+    _allWaveGroup:
+    - _mode: once
+      _value: 3
+  - _mapId: dungeon_05_map_03
+    _name: purpose_map_01
+    _desc: victory_detials_01
+    _sceneId: Dungeon_5th_3
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv3_wave_1_Enemy_spider_huge_red1
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv3_wave_1_Enemy_spider_huge_red2
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv3_wave_1_Enemy_spider_huge_red1
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv3_wave_1_Enemy_spider_huge_red2
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv3_wave_2_Boss_d3_skeleton_axe_giant
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv3_wave_2_Enemy_skeleton_archer_poison
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv3_wave_2_Boss_zombie_guard
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv3_wave_2_Enemy_skeleton_archer_poison
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv3_wave_3_Elite_d3_wizard_goat_ammit_ice
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv3_wave_3_Elite_d3_wizard_goat_ammit_ice
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv3_wave_3_Elite_d3_wizard_goat_ammit_ice
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv3_wave_3_Elite_d3_wizard_goat_ammit_ice
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 3
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv3_wave_4_Elite_demon_warrior_red1
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv3_wave_4_Elite_demon_warrior_red2
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 3
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv3_wave_4_Elite_guard_yeti
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv3_wave_4_Elite_d3_skeleton_archer_ice
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 4
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv3_wave_5_Boss_minotaur_red1
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv3_wave_5_Boss_minotaur_red2
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 4
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv3_wave_5_Boss_minotaur_red1
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv3_wave_5_Boss_minotaur_red2
+        _enemyAmount: 1
+        _enemyType: enemy
+    _branchGroup: []
+    _allWaveGroup:
+    - _mode: once
+      _value: 3
+  - _mapId: dungeon_05_map_04
+    _name: purpose_map_01
+    _desc: victory_detials_01
+    _sceneId: Dungeon_5th_4
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv4_wave_1_Boss_guard_purple1
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv4_wave_1_Boss_guard_purple2
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv4_wave_1_Rare_demon_warrior_hammer_purple1
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv4_wave_1_Rare_demon_warrior_hammer_purple2
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv4_wave_2_Boss_d3_spider_huge
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv4_wave_2_Enemy_spider_huge_lava
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv4_wave_2_Elite_minotaur_purple1
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv4_wave_2_Elite_minotaur_purple2
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv4_wave_3_Elite_demon_warrior
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv4_wave_3_Elite_d3_skeleton_archer_ice
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv4_wave_3_Elite_guard
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv4_wave_3_Rare_wizard_goat
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 3
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv4_wave_4_Boss_minotaur
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv4_wave_4_Elite_d3_goat_spear_anubis
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 3
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv4_wave_4_Boss_zombie_guard
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv4_wave_4_Elite_d3_goat_spear_anubis
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 4
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv4_wave_5_Boss_d3_cobra_warrior_purple1
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv4_wave_5_Boss_d3_cobra_warrior_purple2
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 4
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv4_wave_5_Boss_d3_cobra_warrior_purple1
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv4_wave_5_Boss_d3_cobra_warrior_purple2
+        _enemyAmount: 1
+        _enemyType: enemy
+    _branchGroup: []
+    _allWaveGroup:
+    - _mode: once
+      _value: 3
+  - _mapId: BattleField_01_map_01
+    _name: purpose_map_01
+    _desc: victory_detials_01
+    _sceneId: BattleField_1st
+    _areaId: 0
+    _victoryJudgeStr: 0
+    _victoryNumber: 0
+    _failJudgeStr: under time
+    _failNumber: 0
+    _rewardStr: coins
+    _rewardAmount: 777
+    _spawnMode: area_spawn
+    _mapEffectMode: poison
+    _mapEffectValue: 0.3
+    _waveGroup:
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv4_wave_1_Boss_guard_purple1
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv4_wave_1_Boss_guard_purple2
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 0
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv4_wave_1_Rare_demon_warrior_hammer_purple1
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv4_wave_1_Rare_demon_warrior_hammer_purple2
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv4_wave_2_Boss_d3_spider_huge
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv4_wave_2_Enemy_spider_huge_lava
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 1
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv4_wave_2_Elite_minotaur_purple1
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv4_wave_2_Elite_minotaur_purple2
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv4_wave_3_Elite_demon_warrior
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv4_wave_3_Elite_d3_skeleton_archer_ice
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 2
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv4_wave_3_Elite_guard
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv4_wave_3_Rare_wizard_goat
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 3
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv4_wave_4_Boss_minotaur
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv4_wave_4_Elite_d3_goat_spear_anubis
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 3
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv4_wave_4_Boss_zombie_guard
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv4_wave_4_Elite_d3_goat_spear_anubis
+        _enemyAmount: 2
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 4
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv4_wave_5_Boss_d3_cobra_warrior_purple1
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv4_wave_5_Boss_d3_cobra_warrior_purple2
+        _enemyAmount: 1
+        _enemyType: enemy
+    - _mode: 0
+      _triggerId: 4
+      _triggerRatePercent: 1
+      _enemySpawnDataList:
+      - _enemyId: d5_lv4_wave_5_Boss_d3_cobra_warrior_purple1
+        _enemyAmount: 1
+        _enemyType: special
+      - _enemyId: d5_lv4_wave_5_Boss_d3_cobra_warrior_purple2
+        _enemyAmount: 1
+        _enemyType: enemy
+    _branchGroup: []
+    _allWaveGroup:
+    - _mode: once
+      _value: 3

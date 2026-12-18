@@ -1,0 +1,15 @@
+<!-- EW2 port (2026-11-18, IL2CPP switch; EW2Build v11): keep the game's own code whole on IL2CPP builds. The shipped game ran
+     on Mono with no stripping; it reaches methods by name (SendMessage, Invoke, LitJSON reflection over its data classes), which
+     the linker cannot see. Stripping level Minimal already keeps user assemblies; this file states it so a higher level cannot
+     silently remove them. -->
+<linker>
+  <assembly fullname="Assembly-CSharp" preserve="all"/>
+  <assembly fullname="Assembly-CSharp-firstpass" preserve="all"/>
+  <assembly fullname="LitJSON" preserve="all"/>
+  <assembly fullname="Photon3Unity3D" preserve="all"/>
+  <!-- second review 2026-12-02 (S4): EW2U4CharacterMove fills a ControllerColliderHit's private fields by reflection to send the
+       game's OnControllerColliderHit; keep them on IL2CPP whatever the stripping level -->
+  <assembly fullname="UnityEngine.PhysicsModule">
+    <type fullname="UnityEngine.ControllerColliderHit" preserve="all"/>
+  </assembly>
+</linker>

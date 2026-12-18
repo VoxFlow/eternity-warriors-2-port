@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1167429637238200
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 4405668716922342}
+  - 114: {fileID: 114550770880805792}
+  - 114: {fileID: 114027148194583936}
+  - 114: {fileID: 114912761754423209}
+  m_Layer: 0
+  m_Name: PluginManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4405668716922342
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1167429637238200}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 13.271758, y: -6.1789155, z: 13.852205}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+--- !u!114 &114550770880805792
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1167429637238200}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1509256cfda56ccf310b5f6e6e1dd9fb, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &114027148194583936
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1167429637238200}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 864107e699566a6950e415510dd1f134, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  _AdmarvalSiteIdForIphone: 41283
+  _AdmarvalSiteIdForIpad: 41284
+  _AdmarvalPartnerId: 
+  _StagePushKey: 
+  _StageSecretKey: 
+  _LivePushKey: 
+  _LiveSecretKey: 
+  _ratingURL: http://gcs.glu.com/gcs/iphone/iphone.jsp?t=ewarriors2&src=ewarriors2&p=iphone&page=review
+  _StagePlayHavenToken: 
+  _StagePlayHavenSecretKey: 
+  _LivePlayHavenToken: 
+  _LivePlayHavenSecretKey: 
+  _PlayHavenPlacementMoregame: more_games
+  _PlayHavenPlacementLaunchgame: game_launch
+  _PlayHavenPlacementStoreLaunch: store_launch
+  _PlayHavenPlacementTjclosed: tj_closed
+  _PlayHavenPlacementIapCancelledInStore: iap_cancelled_in_store
+  _PlayHavenPlacementTutorialStart: tutorial_start
+  _PlayHavenPlacementTutorialEnd: tutorial_end
+  _PlayHavenPlacementLevelCompleted: level_completed
+  _stageChartBoostAppId: 
+  _stageChartBoostAppSignature: 
+  _liveChartBoostAppId: 
+  _liveChartBoostAppSignature: 
+  _TapjoyAppKey: 
+  _TapjoySecretKey: 
+  _TapjoyPPE_ID: 
+--- !u!114 &114912761754423209
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1167429637238200}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ac445ecb30133287c2ed39aac223c4a, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1167429637238200}
+  m_IsPrefabParent: 1
+  m_IsExploded: 0

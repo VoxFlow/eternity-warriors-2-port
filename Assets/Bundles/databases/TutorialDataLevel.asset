@@ -1,0 +1,578 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e108ec59a58de8c51551bc35884cb061, type: 3}
+  m_Name: TutorialDataLevel
+  m_EditorClassIdentifier:
+  _tutorials:
+  - _id: hide_hud_10
+    _enable: 1
+    _enterConditions:
+    - _type: 4
+      _valueInt: 0
+      _valueStr:
+    _enterActions:
+    - _type: 0
+      _hud:
+        _head: 1
+        _sc: 0
+        _hc: 0
+        _pause: 0
+        _bag: 0
+        _mana: 0
+        _hp: 0
+        _skill_1: 0
+        _skill_2: 0
+        _skill_3: 0
+        _skill_4: 1
+        _attack: 0
+        _special: 0
+      _strId:
+      _strIdGamepad:
+      _time: 0
+      _uiPrefab: {fileID: 0}
+    _exitConditions:
+    - _type: 8
+      _valueInt: 0
+      _valueStr:
+    _exitActions: []
+  - _id: move_forward_20
+    _enable: 1
+    _enterConditions:
+    - _type: 4
+      _valueInt: 1
+      _valueStr:
+    _enterActions:
+    - _type: 1
+      _hud:
+        _head: 1
+        _sc: 0
+        _hc: 0
+        _pause: 0
+        _bag: 0
+        _mana: 0
+        _hp: 0
+        _skill_1: 0
+        _skill_2: 0
+        _skill_3: 0
+        _skill_4: 1
+        _attack: 0
+        _special: 1
+      _strId: IDS_TUTORIAL_MOVE_FORWARD
+      _strIdGamepad: IDS_TUTORIAL_MOVE_FORWARD_CONTROLER
+      _time: -100
+      _uiPrefab: {fileID: 0}
+    - _type: 5
+      _hud:
+        _head: 1
+        _sc: 0
+        _hc: 0
+        _pause: 0
+        _bag: 0
+        _mana: 0
+        _hp: 0
+        _skill_1: 0
+        _skill_2: 0
+        _skill_3: 0
+        _skill_4: 1
+        _attack: 0
+        _special: 1
+      _strId:
+      _strIdGamepad:
+      _time: 0
+      _uiPrefab: {fileID: 0}
+    _exitConditions:
+    - _type: 3
+      _valueInt: 0
+      _valueStr:
+    _exitActions:
+    - _type: 4
+      _hud:
+        _head: 0
+        _sc: 0
+        _hc: 0
+        _pause: 0
+        _bag: 0
+        _mana: 0
+        _hp: 0
+        _skill_1: 0
+        _skill_2: 0
+        _skill_3: 0
+        _skill_4: 1
+        _attack: 0
+        _special: 1
+      _strId:
+      _strIdGamepad:
+      _time: 0
+      _uiPrefab: {fileID: 0}
+    - _type: 6
+      _hud:
+        _head: 0
+        _sc: 0
+        _hc: 0
+        _pause: 0
+        _bag: 0
+        _mana: 0
+        _hp: 0
+        _skill_1: 0
+        _skill_2: 0
+        _skill_3: 0
+        _skill_4: 1
+        _attack: 0
+        _special: 1
+      _strId:
+      _strIdGamepad:
+      _time: 0
+      _uiPrefab: {fileID: 0}
+  - _id: good_job_t0_30
+    _enable: 1
+    _enterConditions:
+    - _type: 2
+      _valueInt: 0
+      _valueStr:
+    _enterActions:
+    - _type: 2
+      _hud:
+        _head: 1
+        _sc: 0
+        _hc: 0
+        _pause: 0
+        _bag: 0
+        _mana: 0
+        _hp: 0
+        _skill_1: 0
+        _skill_2: 0
+        _skill_3: 0
+        _skill_4: 1
+        _attack: 0
+        _special: 1
+      _strId: IDS_TUTORIAL_MOVE_FORWARD
+      _strIdGamepad: IDS_TUTORIAL_MOVE_FORWARD_CONTROLER
+      _time: 0
+      _uiPrefab: {fileID: 0}
+    - _type: 1
+      _hud:
+        _head: 1
+        _sc: 0
+        _hc: 0
+        _pause: 0
+        _bag: 0
+        _mana: 0
+        _hp: 0
+        _skill_1: 0
+        _skill_2: 0
+        _skill_3: 0
+        _skill_4: 1
+        _attack: 0
+        _special: 1
+      _strId: IDS_TUTORIAL_GOOD_JOB
+      _strIdGamepad: IDS_TUTORIAL_GOOD_JOB
+      _time: 0.5
+      _uiPrefab: {fileID: 0}
+    _exitConditions:
+    - _type: 8
+      _valueInt: 0
+      _valueStr:
+    _exitActions: []
+  - _id: clear_your_way_t1_40
+    _enable: 1
+    _enterConditions:
+    - _type: 2
+      _valueInt: 1
+      _valueStr:
+    _enterActions:
+    - _type: 1
+      _hud:
+        _head: 1
+        _sc: 0
+        _hc: 0
+        _pause: 0
+        _bag: 0
+        _mana: 0
+        _hp: 0
+        _skill_1: 0
+        _skill_2: 0
+        _skill_3: 0
+        _skill_4: 1
+        _attack: 0
+        _special: 1
+      _strId: IDS_TUTORIAL_CLEAR_YOUR_WAY
+      _strIdGamepad: IDS_TUTORIAL_CLEAR_YOUR_WAY_CONTROLER
+      _time: 3
+      _uiPrefab: {fileID: 0}
+    - _type: 0
+      _hud:
+        _head: 1
+        _sc: 0
+        _hc: 0
+        _pause: 0
+        _bag: 0
+        _mana: 0
+        _hp: 0
+        _skill_1: 0
+        _skill_2: 0
+        _skill_3: 0
+        _skill_4: 1
+        _attack: 1
+        _special: 0
+      _strId:
+      _strIdGamepad:
+      _time: 0
+      _uiPrefab: {fileID: 0}
+    - _type: 9
+      _hud:
+        _head: 1
+        _sc: 0
+        _hc: 0
+        _pause: 0
+        _bag: 0
+        _mana: 0
+        _hp: 0
+        _skill_1: 0
+        _skill_2: 0
+        _skill_3: 0
+        _skill_4: 1
+        _attack: 0
+        _special: 1
+      _strId:
+      _strIdGamepad:
+      _time: 0
+      _uiPrefab: {fileID: 0}
+    _exitConditions:
+    - _type: 3
+      _valueInt: 1
+      _valueStr:
+    _exitActions:
+    - _type: 10
+      _hud:
+        _head: 0
+        _sc: 0
+        _hc: 0
+        _pause: 0
+        _bag: 0
+        _mana: 0
+        _hp: 0
+        _skill_1: 0
+        _skill_2: 0
+        _skill_3: 0
+        _skill_4: 1
+        _attack: 0
+        _special: 1
+      _strId:
+      _strIdGamepad:
+      _time: 0
+      _uiPrefab: {fileID: 0}
+  - _id: great_let_fight_t2_50
+    _enable: 1
+    _enterConditions:
+    - _type: 2
+      _valueInt: 2
+      _valueStr:
+    _enterActions:
+    - _type: 1
+      _hud:
+        _head: 1
+        _sc: 0
+        _hc: 0
+        _pause: 0
+        _bag: 0
+        _mana: 0
+        _hp: 0
+        _skill_1: 0
+        _skill_2: 0
+        _skill_3: 0
+        _skill_4: 1
+        _attack: 0
+        _special: 1
+      _strId: IDS_TUTORIAL_LET_FIGHT
+      _strIdGamepad:
+      _time: 1
+      _uiPrefab: {fileID: 0}
+    _exitConditions:
+    - _type: 8
+      _valueInt: 1
+      _valueStr:
+    _exitActions:
+    - _type: 4
+      _hud:
+        _head: 0
+        _sc: 0
+        _hc: 0
+        _pause: 0
+        _bag: 0
+        _mana: 0
+        _hp: 0
+        _skill_1: 0
+        _skill_2: 0
+        _skill_3: 0
+        _skill_4: 1
+        _attack: 0
+        _special: 1
+      _strId:
+      _strIdGamepad:
+      _time: 0
+      _uiPrefab: {fileID: 0}
+  - _id: show_sc_60
+    _enable: 1
+    _enterConditions:
+    - _type: 5
+      _valueInt: 2
+      _valueStr:
+    _enterActions:
+    - _type: 0
+      _hud:
+        _head: 1
+        _sc: 1
+        _hc: 0
+        _pause: 0
+        _bag: 0
+        _mana: 0
+        _hp: 0
+        _skill_1: 0
+        _skill_2: 0
+        _skill_3: 0
+        _skill_4: 1
+        _attack: 1
+        _special: 0
+      _strId:
+      _strIdGamepad:
+      _time: 1
+      _uiPrefab: {fileID: 0}
+    _exitConditions:
+    - _type: 8
+      _valueInt: 1
+      _valueStr:
+    _exitActions: []
+  - _id: open_treasure_chest _t3_70
+    _enable: 1
+    _enterConditions:
+    - _type: 2
+      _valueInt: 3
+      _valueStr:
+    _enterActions:
+    - _type: 1
+      _hud:
+        _head: 1
+        _sc: 1
+        _hc: 0
+        _pause: 0
+        _bag: 0
+        _mana: 0
+        _hp: 0
+        _skill_1: 0
+        _skill_2: 0
+        _skill_3: 0
+        _skill_4: 1
+        _attack: 1
+        _special: 1
+      _strId: IDS_TUTORIAL_OPEN_TREASURE_CHEST
+      _strIdGamepad:
+      _time: -100
+      _uiPrefab: {fileID: 0}
+    - _type: 9
+      _hud:
+        _head: 1
+        _sc: 1
+        _hc: 0
+        _pause: 0
+        _bag: 0
+        _mana: 0
+        _hp: 0
+        _skill_1: 0
+        _skill_2: 0
+        _skill_3: 0
+        _skill_4: 1
+        _attack: 1
+        _special: 1
+      _strId:
+      _strIdGamepad:
+      _time: 0
+      _uiPrefab: {fileID: 0}
+    _exitConditions:
+    - _type: 7
+      _valueInt: 1
+      _valueStr:
+    _exitActions:
+    - _type: 2
+      _hud:
+        _head: 0
+        _sc: 0
+        _hc: 0
+        _pause: 0
+        _bag: 0
+        _mana: 0
+        _hp: 0
+        _skill_1: 0
+        _skill_2: 0
+        _skill_3: 0
+        _skill_4: 1
+        _attack: 0
+        _special: 1
+      _strId: IDS_TUTORIAL_OPEN_TREASURE_CHEST
+      _strIdGamepad:
+      _time: 0
+      _uiPrefab: {fileID: 0}
+    - _type: 10
+      _hud:
+        _head: 0
+        _sc: 0
+        _hc: 0
+        _pause: 0
+        _bag: 0
+        _mana: 0
+        _hp: 0
+        _skill_1: 0
+        _skill_2: 0
+        _skill_3: 0
+        _skill_4: 1
+        _attack: 0
+        _special: 1
+      _strId:
+      _strIdGamepad:
+      _time: 0
+      _uiPrefab: {fileID: 0}
+  - _id: use_skill_80
+    _enable: 1
+    _enterConditions:
+    - _type: 2
+      _valueInt: 4
+      _valueStr:
+    _enterActions:
+    - _type: 0
+      _hud:
+        _head: 1
+        _sc: 1
+        _hc: 0
+        _pause: 0
+        _bag: 0
+        _mana: 0
+        _hp: 0
+        _skill_1: 1
+        _skill_2: 0
+        _skill_3: 0
+        _skill_4: 1
+        _attack: 1
+        _special: 0
+      _strId:
+      _strIdGamepad:
+      _time: 0
+      _uiPrefab: {fileID: 0}
+    - _type: 1
+      _hud:
+        _head: 1
+        _sc: 1
+        _hc: 0
+        _pause: 0
+        _bag: 0
+        _mana: 0
+        _hp: 0
+        _skill_1: 0
+        _skill_2: 0
+        _skill_3: 0
+        _skill_4: 1
+        _attack: 1
+        _special: 1
+      _strId: IDS_TUTORIAL_USE_SKILL
+      _strIdGamepad: IDS_TUTORIAL_USE_SKILL_CONTROLER
+      _time: -100
+      _uiPrefab: {fileID: 0}
+    - _type: 7
+      _hud:
+        _head: 1
+        _sc: 1
+        _hc: 0
+        _pause: 0
+        _bag: 0
+        _mana: 0
+        _hp: 0
+        _skill_1: 0
+        _skill_2: 0
+        _skill_3: 0
+        _skill_4: 1
+        _attack: 1
+        _special: 1
+      _strId:
+      _strIdGamepad:
+      _time: 0
+      _uiPrefab: {fileID: 0}
+    _exitConditions:
+    - _type: 3
+      _valueInt: 2
+      _valueStr:
+    _exitActions:
+    - _type: 2
+      _hud:
+        _head: 0
+        _sc: 0
+        _hc: 0
+        _pause: 0
+        _bag: 0
+        _mana: 0
+        _hp: 0
+        _skill_1: 0
+        _skill_2: 0
+        _skill_3: 0
+        _skill_4: 1
+        _attack: 0
+        _special: 1
+      _strId: IDS_TUTORIAL_USE_SKILL
+      _strIdGamepad: IDS_TUTORIAL_USE_SKILL_CONTROLER
+      _time: 0
+      _uiPrefab: {fileID: 0}
+    - _type: 8
+      _hud:
+        _head: 0
+        _sc: 0
+        _hc: 0
+        _pause: 0
+        _bag: 0
+        _mana: 0
+        _hp: 0
+        _skill_1: 0
+        _skill_2: 0
+        _skill_3: 0
+        _skill_4: 1
+        _attack: 0
+        _special: 1
+      _strId:
+      _strIdGamepad:
+      _time: 0
+      _uiPrefab: {fileID: 0}
+  - _id: kill_all_t5_90
+    _enable: 1
+    _enterConditions:
+    - _type: 2
+      _valueInt: 5
+      _valueStr:
+    _enterActions:
+    - _type: 1
+      _hud:
+        _head: 1
+        _sc: 1
+        _hc: 0
+        _pause: 0
+        _bag: 1
+        _mana: 0
+        _hp: 0
+        _skill_1: 1
+        _skill_2: 0
+        _skill_3: 0
+        _skill_4: 1
+        _attack: 1
+        _special: 1
+      _strId: IDS_TUTORIAL_KILL_ALL
+      _strIdGamepad:
+      _time: 3
+      _uiPrefab: {fileID: 0}
+    _exitConditions:
+    - _type: 8
+      _valueInt: 3
+      _valueStr:
+    _exitActions: []

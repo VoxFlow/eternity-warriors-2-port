@@ -1,0 +1,134 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b81492da652cb0ad00ea2bd807a58899, type: 3}
+  m_Name: ArmorForgeAttributeDataBase
+  m_EditorClassIdentifier:
+  dataTable:
+  - _attributeId: hp
+    _weight: 50
+    _dataType: 0
+    _displayNameId: IDS_HP
+    _contentList:
+    - _worth: 0.1
+      _min: 1
+      _max: 103
+    - _worth: 0.1
+      _min: 93
+      _max: 268
+    - _worth: 0.1
+      _min: 241
+      _max: 502
+    - _worth: 0.1
+      _min: 452
+      _max: 758
+    - _worth: 0.1
+      _min: 682
+      _max: 1019
+  - _attributeId: fire_resist
+    _weight: 10
+    _dataType: 0
+    _displayNameId: IDS_FIRE_RESIST
+    _contentList:
+    - _worth: 1
+      _min: 1
+      _max: 21
+    - _worth: 1
+      _min: 19
+      _max: 54
+    - _worth: 1
+      _min: 49
+      _max: 100
+    - _worth: 1
+      _min: 90
+      _max: 152
+    - _worth: 1
+      _min: 137
+      _max: 204
+  - _attributeId: posion_resist
+    _weight: 10
+    _dataType: 0
+    _displayNameId: IDS_POSION_RESIST
+    _contentList:
+    - _worth: 1
+      _min: 1
+      _max: 21
+    - _worth: 1
+      _min: 19
+      _max: 54
+    - _worth: 1
+      _min: 49
+      _max: 100
+    - _worth: 1
+      _min: 90
+      _max: 152
+    - _worth: 1
+      _min: 137
+      _max: 204
+  - _attributeId: thunder_resist
+    _weight: 10
+    _dataType: 0
+    _displayNameId: IDS_THUNDER_RESIST
+    _contentList:
+    - _worth: 1
+      _min: 1
+      _max: 21
+    - _worth: 1
+      _min: 19
+      _max: 54
+    - _worth: 1
+      _min: 49
+      _max: 100
+    - _worth: 1
+      _min: 90
+      _max: 152
+    - _worth: 1
+      _min: 137
+      _max: 204
+  - _attributeId: ice_resist
+    _weight: 10
+    _dataType: 0
+    _displayNameId: IDS_ICE_RESIST
+    _contentList:
+    - _worth: 1
+      _min: 1
+      _max: 21
+    - _worth: 1
+      _min: 19
+      _max: 54
+    - _worth: 1
+      _min: 49
+      _max: 100
+    - _worth: 1
+      _min: 90
+      _max: 152
+    - _worth: 1
+      _min: 137
+      _max: 204
+  - _attributeId: def
+    _weight: 50
+    _dataType: 0
+    _displayNameId: IDS_DEF
+    _contentList:
+    - _worth: 1
+      _min: 1
+      _max: 6
+    - _worth: 1
+      _min: 6
+      _max: 16
+    - _worth: 1
+      _min: 14
+      _max: 30
+    - _worth: 1
+      _min: 27
+      _max: 45
+    - _worth: 1
+      _min: 41
+      _max: 61

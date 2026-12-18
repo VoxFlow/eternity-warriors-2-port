@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96037a7b1afa8a0b2d9d8d01f6c70477, type: 3}
+  m_Name: TutorialDataUI
+  m_EditorClassIdentifier:
+  _tutorials:
+  - _id: show_summary_10
+    _textPrefab: {fileID: 1585014682905002, guid: a3da4f665a3349a4699b07c23be82c42, type: 2}
+    _strId: IDS_TUTORIAL_OPEN_INVENTORY
+    _strIdGamepad: IDS_TUTORIAL_OPEN_INVENTORY_CONTROLER
+    _uiPrefab: {fileID: 1872680487566917, guid: 03b7a78a1c1c95547945d2791f10a39f, type: 2}
+  - _id: enter_inventory_20
+    _textPrefab: {fileID: 0}
+    _strId: IDS_BUTTON_SELECT_THIS_WEAPON
+    _strIdGamepad: IDS_BUTTON_SELECT_THIS_WEAPON
+    _uiPrefab: {fileID: 0}
+  - _id: select_axe_30
+    _textPrefab: {fileID: 0}
+    _strId: IDS_TUTORIAL_CLICK_SALVAGE
+    _strIdGamepad: IDS_TUTORIAL_CLICK_SALVAGE
+    _uiPrefab: {fileID: 0}
+  - _id: show_salvage_confirm_40
+    _textPrefab: {fileID: 0}
+    _strId:
+    _strIdGamepad:
+    _uiPrefab: {fileID: 0}
+  - _id: show_salvage_success_50
+    _textPrefab: {fileID: 0}
+    _strId: IDS_TUTORIAL_ELEMENT_IS_FOR_WEAPON_UPGRADE
+    _strIdGamepad: IDS_TUTORIAL_ELEMENT_IS_FOR_WEAPON_UPGRADE
+    _uiPrefab: {fileID: 0}
+  - _id: click_upgrade_60
+    _textPrefab: {fileID: 1699314508740401, guid: 41d437b69df614249bdaa946d0aa1bdc, type: 2}
+    _strId: IDS_TUTORIAL_UPGRADE_YOUR_WEAPON
+    _strIdGamepad: IDS_TUTORIAL_UPGRADE_YOUR_WEAPON_CONTROLER
+    _uiPrefab: {fileID: 1913906322545840, guid: cf1ad150b14d7ba4fa3608d4723283e8, type: 2}
+  - _id: show_upgrade_70
+    _textPrefab: {fileID: 0}
+    _strId:
+    _strIdGamepad:
+    _uiPrefab: {fileID: 1416326715792388, guid: f090c4656ff7f644bbcce12657d856dd, type: 2}
+  - _id: show_upgrade_success_80
+    _textPrefab: {fileID: 0}
+    _strId:
+    _strIdGamepad:
+    _uiPrefab: {fileID: 1170083387557019, guid: 90d503b383c367b4b96bad30f6a7d6fd, type: 2}
+  - _id: click_store_90
+    _textPrefab: {fileID: 1042825744934165, guid: 0e843978a337487449f0121541e89588, type: 2}
+    _strId: IDS_BUTTON_BUY_SOMETHING
+    _strIdGamepad: IDS_BUTTON_BUY_SOMETHING_CONTROLLER
+    _uiPrefab: {fileID: 1045240836154625, guid: 79dee39907d437c46ac1d0592316c1da, type: 2}
+  - _id: show_store_100
+    _textPrefab: {fileID: 1169013867641569, guid: b4b9d4ecc5301fb469ef8d6446f40f5a, type: 2}
+    _strId: IDS_BUTTON_BUY_HEALTH_POTION
+    _strIdGamepad: IDS_BUTTON_BUY_HEALTH_POTION_CONTROLER
+    _uiPrefab: {fileID: 1193459884399449, guid: 9e6ef61ab0695c2479646c4dfca31f6b, type: 2}
+  - _id: after_buy_110
+    _textPrefab: {fileID: 1751112435890395, guid: f30cbc5cdf7e7764da2a45eefcbfb078, type: 2}
+    _strId: IDS_BUTTON_START_YOU_TRIP
+    _strIdGamepad: IDS_BUTTON_START_YOU_TRIP_CONTROLLER
+    _uiPrefab: {fileID: 1456492327402934, guid: 434d8d64ff2bb484ca6325711f5426e8, type: 2}
+  - _id: skill_10
+    _textPrefab: {fileID: 1829106499518801, guid: e3bcd885420db9c469596a246495a109, type: 2}
+    _strId: IDS_TUTORIAL_UNLOCK_ATTACK_SEQUENCE
+    _strIdGamepad: IDS_TUTORIAL_UNLOCK_ATTACK_SEQUENCE_CONTROLLER
+    _uiPrefab: {fileID: 1104448701270017, guid: 5a0c991c2a785c94bb14d5a6f2a52481, type: 2}
+  - _id: skill_20
+    _textPrefab: {fileID: 1829106499518801, guid: e3bcd885420db9c469596a246495a109, type: 2}
+    _strId: IDS_TUTORIAL_SKILL_UPGRADE
+    _strIdGamepad: IDS_TUTORIAL_SKILL_UPGRADE_CONTROLLER
+    _uiPrefab: {fileID: 0}
+  - _id: upgradeFail_10
+    _textPrefab: {fileID: 1391170011537233, guid: e688bd20a39036b4c89e64443847eef4, type: 2}
+    _strId: IDS_TUTORIAL_UPGRADE_WEAPON_HC_ANDROID
+    _strIdGamepad: IDS_TUTORIAL_UPGRADE_WEAPON_HC
+    _uiPrefab: {fileID: 0}
+  - _id: upgradeFail_20
+    _textPrefab: {fileID: 0}
+    _strId:
+    _strIdGamepad:
+    _uiPrefab: {fileID: 1350742742893612, guid: f2e5efb4d1d41c546904986ab56e40bb, type: 2}
+  - _id: skill_30
+    _textPrefab: {fileID: 1829106499518801, guid: e3bcd885420db9c469596a246495a109, type: 2}
+    _strId: IDS_TUTORIAL_GEMS_UPGRADE_SKILL_ANDROID
+    _strIdGamepad: IDS_TUTORIAL_GEMS_UPGRADE_SKILL_ANDROID
+    _uiPrefab: {fileID: 1456492327402934, guid: 434d8d64ff2bb484ca6325711f5426e8, type: 2}

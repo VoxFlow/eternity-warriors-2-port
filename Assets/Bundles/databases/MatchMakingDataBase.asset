@@ -1,0 +1,500 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25ee5b88c19f1800be02be35cc85570b, type: 3}
+  m_Name: MatchMakingDataBase
+  m_EditorClassIdentifier:
+  _dataTable:
+  - _towerId: tower_01
+    _lobbyInfo:
+    - _lobbyID: T1_1
+      _lobbyNameIDS: IDS_MAP_FLOOR1
+      _levelIdArr:
+      - tower_01_level_01_normal
+      _GCPlayerLvLimited: 5
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: T1_2
+      _lobbyNameIDS: IDS_MAP_FLOOR2
+      _levelIdArr:
+      - tower_01_level_02_normal
+      _GCPlayerLvLimited: 6
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: T1_3
+      _lobbyNameIDS: IDS_MAP_FLOOR3
+      _levelIdArr:
+      - tower_01_level_03_normal
+      _GCPlayerLvLimited: 8
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: T1_4
+      _lobbyNameIDS: IDS_MAP_FLOOR4
+      _levelIdArr:
+      - tower_01_level_04_normal
+      _GCPlayerLvLimited: 10
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: T1_5
+      _lobbyNameIDS: IDS_MAP_FLOOR5
+      _levelIdArr:
+      - tower_01_level_05_normal
+      _GCPlayerLvLimited: 11
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: T1_6
+      _lobbyNameIDS: IDS_MAP_FLOOR6
+      _levelIdArr:
+      - tower_01_level_06_hard
+      _GCPlayerLvLimited: 13
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: T1_7
+      _lobbyNameIDS: IDS_MAP_FLOOR7
+      _levelIdArr:
+      - tower_01_level_07_hard
+      _GCPlayerLvLimited: 14
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: T1_8
+      _lobbyNameIDS: IDS_MAP_FLOOR8
+      _levelIdArr:
+      - tower_01_level_08_hard
+      _GCPlayerLvLimited: 16
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: T1_9
+      _lobbyNameIDS: IDS_MAP_FLOOR9
+      _levelIdArr:
+      - tower_01_level_09_hard
+      _GCPlayerLvLimited: 17
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: T1_10
+      _lobbyNameIDS: IDS_MAP_FLOOR10
+      _levelIdArr:
+      - tower_01_level_10_hard
+      _GCPlayerLvLimited: 18
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+  - _towerId: tower_02
+    _lobbyInfo:
+    - _lobbyID: T2_1
+      _lobbyNameIDS: IDS_MAP_FLOOR1
+      _levelIdArr:
+      - tower_02_level_01_normal
+      _GCPlayerLvLimited: 18
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: T2_2
+      _lobbyNameIDS: IDS_MAP_FLOOR2
+      _levelIdArr:
+      - tower_02_level_02_normal
+      _GCPlayerLvLimited: 20
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: T2_3
+      _lobbyNameIDS: IDS_MAP_FLOOR3
+      _levelIdArr:
+      - tower_02_level_03_normal
+      _GCPlayerLvLimited: 20
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: T2_4
+      _lobbyNameIDS: IDS_MAP_FLOOR4
+      _levelIdArr:
+      - tower_02_level_04_normal
+      _GCPlayerLvLimited: 22
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: T2_5
+      _lobbyNameIDS: IDS_MAP_FLOOR5
+      _levelIdArr:
+      - tower_02_level_05_normal
+      _GCPlayerLvLimited: 23
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: T2_6
+      _lobbyNameIDS: IDS_MAP_FLOOR6
+      _levelIdArr:
+      - tower_02_level_06_hard
+      _GCPlayerLvLimited: 23
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: T2_7
+      _lobbyNameIDS: IDS_MAP_FLOOR7
+      _levelIdArr:
+      - tower_02_level_07_hard
+      _GCPlayerLvLimited: 23
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: T2_8
+      _lobbyNameIDS: IDS_MAP_FLOOR8
+      _levelIdArr:
+      - tower_02_level_08_hard
+      _GCPlayerLvLimited: 24
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: T2_9
+      _lobbyNameIDS: IDS_MAP_FLOOR9
+      _levelIdArr:
+      - tower_02_level_09_hard
+      _GCPlayerLvLimited: 26
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: T2_10
+      _lobbyNameIDS: IDS_MAP_FLOOR10
+      _levelIdArr:
+      - tower_02_level_10_hard
+      _GCPlayerLvLimited: 27
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+  - _towerId: dungeon_01
+    _lobbyInfo:
+    - _lobbyID: D1_1
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR1
+      _levelIdArr:
+      - dungeon_01_map_01_normal
+      _GCPlayerLvLimited: 25
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D1_2
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR2
+      _levelIdArr:
+      - dungeon_01_map_02_normal
+      _GCPlayerLvLimited: 28
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D1_3
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR3
+      _levelIdArr:
+      - dungeon_01_map_03_normal
+      _GCPlayerLvLimited: 30
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D1_4
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR4
+      _levelIdArr:
+      - dungeon_01_map_04_normal
+      _GCPlayerLvLimited: 31
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D1_5
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR5
+      _levelIdArr:
+      - dungeon_01_map_05_normal
+      _GCPlayerLvLimited: 32
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D1_6
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR6
+      _levelIdArr:
+      - dungeon_01_map_06_normal
+      _GCPlayerLvLimited: 34
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D1_7
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR7
+      _levelIdArr:
+      - dungeon_01_map_07_normal
+      _GCPlayerLvLimited: 35
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D1_8
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR8
+      _levelIdArr:
+      - dungeon_01_map_08_normal
+      _GCPlayerLvLimited: 37
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D1_9
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR9
+      _levelIdArr:
+      - dungeon_01_map_09_normal
+      _GCPlayerLvLimited: 38
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D1_10
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR10
+      _levelIdArr:
+      - dungeon_01_map_10_normal
+      _GCPlayerLvLimited: 40
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+  - _towerId: dungeon_02
+    _lobbyInfo:
+    - _lobbyID: D2_1
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR1
+      _levelIdArr:
+      - dungeon_02_map_01_normal
+      _GCPlayerLvLimited: 35
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D2_2
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR2
+      _levelIdArr:
+      - dungeon_02_map_02_normal
+      _GCPlayerLvLimited: 40
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D2_3
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR3
+      _levelIdArr:
+      - dungeon_02_map_03_normal
+      _GCPlayerLvLimited: 43
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D2_4
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR4
+      _levelIdArr:
+      - dungeon_02_map_04_normal
+      _GCPlayerLvLimited: 45
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D2_5
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR5
+      _levelIdArr:
+      - dungeon_02_map_05_normal
+      _GCPlayerLvLimited: 47
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D2_6
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR6
+      _levelIdArr:
+      - dungeon_02_map_06_normal
+      _GCPlayerLvLimited: 49
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D2_7
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR7
+      _levelIdArr:
+      - dungeon_02_map_07_normal
+      _GCPlayerLvLimited: 51
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D2_8
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR8
+      _levelIdArr:
+      - dungeon_02_map_08_normal
+      _GCPlayerLvLimited: 52
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D2_9
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR9
+      _levelIdArr:
+      - dungeon_02_map_09_normal
+      _GCPlayerLvLimited: 53
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D2_10
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR10
+      _levelIdArr:
+      - dungeon_02_map_10_normal
+      _GCPlayerLvLimited: 54
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+  - _towerId: dungeon_03
+    _lobbyInfo:
+    - _lobbyID: D3_1
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR1
+      _levelIdArr:
+      - dungeon_03_map_01_normal
+      _GCPlayerLvLimited: 40
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D3_2
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR2
+      _levelIdArr:
+      - dungeon_03_map_02_normal
+      _GCPlayerLvLimited: 44
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D3_3
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR3
+      _levelIdArr:
+      - dungeon_03_map_03_normal
+      _GCPlayerLvLimited: 48
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D3_4
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR4
+      _levelIdArr:
+      - dungeon_03_map_04_normal
+      _GCPlayerLvLimited: 50
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D3_5
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR5
+      _levelIdArr:
+      - dungeon_03_map_05_normal
+      _GCPlayerLvLimited: 52
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D3_6
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR6
+      _levelIdArr:
+      - dungeon_03_map_06_normal
+      _GCPlayerLvLimited: 53
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D3_7
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR7
+      _levelIdArr:
+      - dungeon_03_map_07_normal
+      _GCPlayerLvLimited: 54
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D3_8
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR8
+      _levelIdArr:
+      - dungeon_03_map_08_normal
+      _GCPlayerLvLimited: 55
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D3_9
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR9
+      _levelIdArr:
+      - dungeon_03_map_09_normal
+      _GCPlayerLvLimited: 56
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+    - _lobbyID: D3_10
+      _lobbyNameIDS: IDS_DUNGEON_FLOOR10
+      _levelIdArr:
+      - dungeon_03_map_10_normal
+      _GCPlayerLvLimited: 57
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 4 AND MatchLV < PlayerLV + 4
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+  - _towerId: dungeon_04
+    _lobbyInfo:
+    - _lobbyID: D4_1
+      _lobbyNameIDS: IDS_NAME_BOSS_D4_DRAGON_LV1
+      _levelIdArr:
+      - dungeon_04_map_01_normal
+      _GCPlayerLvLimited: 15
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+      - MatchLV > PlayerLV - 11 AND MatchLV < PlayerLV + 11
+    - _lobbyID: D4_2
+      _lobbyNameIDS: IDS_NAME_BOSS_D4_DRAGON_LV2
+      _levelIdArr:
+      - dungeon_04_map_02_normal
+      _GCPlayerLvLimited: 30
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+      - MatchLV > PlayerLV - 11 AND MatchLV < PlayerLV + 11
+    - _lobbyID: D4_3
+      _lobbyNameIDS: IDS_NAME_BOSS_D4_DRAGON_LV3
+      _levelIdArr:
+      - dungeon_04_map_03_normal
+      _GCPlayerLvLimited: 40
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+      - MatchLV > PlayerLV - 11 AND MatchLV < PlayerLV + 11
+    - _lobbyID: D4_4
+      _lobbyNameIDS: IDS_NAME_BOSS_D4_DRAGON_LV4
+      _levelIdArr:
+      - dungeon_04_map_04_normal
+      _GCPlayerLvLimited: 50
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+      - MatchLV > PlayerLV - 11 AND MatchLV < PlayerLV + 11
+    - _lobbyID: D4_5
+      _lobbyNameIDS: IDS_NAME_BOSS_D4_DRAGON_LV5
+      _levelIdArr:
+      - dungeon_04_map_05_normal
+      _GCPlayerLvLimited: 60
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+      - MatchLV > PlayerLV - 11 AND MatchLV < PlayerLV + 11
+  - _towerId: dungeon_05
+    _lobbyInfo:
+    - _lobbyID: D5_1
+      _lobbyNameIDS: IDS_ARENA_FLOOR1
+      _levelIdArr:
+      - dungeon_05_map_01_normal
+      _GCPlayerLvLimited: 30
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+      - MatchLV > PlayerLV - 11 AND MatchLV < PlayerLV + 11
+    - _lobbyID: D5_2
+      _lobbyNameIDS: IDS_ARENA_FLOOR2
+      _levelIdArr:
+      - dungeon_05_map_02_normal
+      _GCPlayerLvLimited: 40
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+      - MatchLV > PlayerLV - 11 AND MatchLV < PlayerLV + 11
+    - _lobbyID: D5_3
+      _lobbyNameIDS: IDS_ARENA_FLOOR3
+      _levelIdArr:
+      - dungeon_05_map_03_normal
+      _GCPlayerLvLimited: 55
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+      - MatchLV > PlayerLV - 11 AND MatchLV < PlayerLV + 11
+    - _lobbyID: D5_4
+      _lobbyNameIDS: IDS_ARENA_FLOOR4
+      _levelIdArr:
+      - dungeon_05_map_04_normal
+      _GCPlayerLvLimited: 70
+      _multiplayerConditions:
+      - MatchLV > PlayerLV - 6 AND MatchLV < PlayerLV + 6
+      - MatchLV > PlayerLV - 11 AND MatchLV < PlayerLV + 11

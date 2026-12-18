@@ -1,0 +1,2432 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5f79921028f2e949b841be399aa49eb, type: 3}
+  m_Name: LanguageDataBaseJA
+  m_EditorClassIdentifier:
+  stringTable:
+  - key: IDS_LOOT
+    text: '{0}{1}{2} 発見'
+  - key: IDS_LEVELUP
+    text: レベル{0}になった！体力が増加！
+  - key: IDS_ACHIEVEMENT
+    text: .
+  - key: IDS_CHEST
+    text: .
+  - key: IDS_REVIVE
+    text: 復活した!
+  - key: IDS_INFO_MC_DEAD
+    text: 倒れてしまった!
+  - key: IDS_INFO_LOSE_WARNING
+    text: '復活させないと失います:'
+  - key: IDS_BUTTON_GIVE_UP
+    text: 降参
+  - key: IDS_BUTTON_REVIVE
+    text: 復活
+  - key: IDS_POPUP_EXIT
+    text: 本当に諦めますか? 集めた全ての戦利品を失います。
+  - key: IDS_POPUP_BU_HC
+    text: ジェムが足りません。買い足しますか?
+  - key: IDS_POPUP_BU_SC
+    text: コインが足りません。買い足しますか?
+  - key: IDS_BUTTON_YES
+    text: はい
+  - key: IDS_BUTTON_NO
+    text: いいえ
+  - key: IDS_BUTTON_OK
+    text: OK
+  - key: IDS_BUTTON_UPGRADE
+    text: アップグレード
+  - key: IDS_BUTTON_EQUIP
+    text: 装備
+  - key: IDS_BUTTON_SALVAGE
+    text: .
+  - key: IDS_BUTTON_SELL
+    text: 売る
+  - key: IDS_POPUP_SALVAGE
+    text: .
+  - key: IDS_POPUP_SALVAGE_RESULT
+    text: .
+  - key: IDS_HINT_SALVAGE
+    text: .
+  - key: IDS_TITLE_COMPLETE_LEVEL
+    text: クリア!
+  - key: IDS_TITLE_TIMEUP
+    text: .
+  - key: IDS_BUTTON_INVENTORY
+    text: インベントリ
+  - key: IDS_BUTTON_NEXT_LEVEL
+    text: 次
+  - key: IDS_TITLE_FAILED
+    text: ゲームオーバー！
+  - key: IDS_KILL_BOSS
+    text: ボスキャラを倒した!
+  - key: IDS_AS_CANCEL_TITLE
+    text: キャンセル
+  - key: IDS_AS_CANCEL_TEXT
+    text: 続行しますか?
+  - key: IDS_AS_BUTTON_ONE
+    text: はい
+  - key: IDS_AS_BUTTON_TWO
+    text: OK
+  - key: IDS_AS_CHECK_VERSION
+    text: 'バージョンを確認中… '
+  - key: IDS_AS_MISSING_FILES_TITLE
+    text: 足りません!
+  - key: IDS_AS_MISSING_FILES_TEXT
+    text: ファイルが不足しています!
+  - key: IDS_AS_MISSING_FILES_BUTTON_ONE
+    text: OK
+  - key: IDS_AS_NO_INTERNET_TITLE
+    text: 接続できませんでした
+  - key: IDS_AS_NO_INTERNET_TEXT
+    text: 続行しますか?
+  - key: IDS_AS_NO_INTERNET_BUTTON_ONE
+    text: OK
+  - key: IDS_AS_CONNECTION_ERROR_TITLE
+    text: エラー
+  - key: IDS_AS_CONNECTION_ERROR_TEXT
+    text: 接続できませんでした、もう一度試してください.
+  - key: IDS_AS_CONNECTION_ERROR_BUTTON_ONE
+    text: OK
+  - key: IDS_AS_UPDATE_REQUIRED_TITLE
+    text: .
+  - key: IDS_AS_UPDATE_REQUIRED_TEXT
+    text: 続行しますか?
+  - key: IDS_AS_UPDATE_REQUIRED_BUTTON_ONE
+    text: OK
+  - key: IDS_AS_UPDATE_AVAILABLE_TITLE
+    text: 新バージョン！
+  - key: IDS_AS_UPDATE_AVAILABLE_TEXT
+    text: 新しいバージョンがあります！今すぐストアからダウンロードしてください！
+  - key: IDS_AS_UPDATE_AVAILABLE_BUTTON_ONE
+    text: ダウンロードしています...
+  - key: IDS_AS_UPDATE_AVAILABLE_BUTTON_TWO
+    text: スキップ
+  - key: IDS_AS_DOWNLOADING_TEXT
+    text: ダウンロードしています...
+  - key: IDS_AS_LOADING_TEXT
+    text: ロードしています...
+  - key: IDS_DOOR_OPEN
+    text: ドアが開きました!
+  - key: IDS_ATTACK
+    text: +{0} 攻撃力
+  - key: IDS_FIRE_ATT
+    text: +{0} 火攻撃力
+  - key: IDS_POSION_ATT
+    text: +{0} 毒攻撃力
+  - key: IDS_THUNDER_ATT
+    text: +{0} 雷攻撃力
+  - key: IDS_ICE_ATT
+    text: +{0} 氷攻撃力
+  - key: IDS_CRIT_RATE
+    text: クリティカルダメージ率
+  - key: IDS_CRIT_DAMAGE
+    text: クリティカルダメージ
+  - key: IDS_EXP_ADD
+    text: .
+  - key: IDS_RAGE_RESTORE
+    text: .
+  - key: IDS_MANA_RESTORE
+    text: .
+  - key: IDS_HP_RESTORE
+    text: .
+  - key: IDS_RUN_SPEED_P
+    text: .
+  - key: IDS_HP
+    text: +{0} HP
+  - key: IDS_MANA
+    text: .
+  - key: IDS_FIRE_RESIST
+    text: +{0} 火防御力
+  - key: IDS_POSION_RESIST
+    text: +{0} 毒防御力
+  - key: IDS_THUNDER_RESIST
+    text: +{0} 雷防御力
+  - key: IDS_ICE_RESIST
+    text: +{0} 氷防御力
+  - key: IDS_DEF
+    text: +{0} 防御力
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1
+    text: 刃こぼれアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1_A
+    text: 木製アックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1_B
+    text: 肉屋のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1_C
+    text: 初心者のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1_D
+    text: 兵士の斧
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2
+    text: 野蛮人のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2_A
+    text: 鉄のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2_B
+    text: 銅のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2_C
+    text: 鋼鉄のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2_D
+    text: 銀のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3
+    text: 血のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3_A
+    text: アーチのアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3_B
+    text: 古代のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3_C
+    text: 盗賊のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3_D
+    text: 炎のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4
+    text: 百戦錬磨のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4_A
+    text: ダブルアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4_B
+    text: 肉切りアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4_C
+    text: 痛恨のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4_D
+    text: 絶望のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1
+    text: スパイクリーパー
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1_A
+    text: 死のリーパー
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1_B
+    text: 悪夢のリーパー
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1_C
+    text: ブラックリーパー
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1_D
+    text: 裁きのリーパー
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2
+    text: 悪魔のリーパー
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2_A
+    text: 溶岩のリーパー
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2_B
+    text: ヒスイのリーパー
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2_C
+    text: 悪霊のリーパー
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2_D
+    text: 不気味なリーパー
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1
+    text: 鋭いソード
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1_A
+    text: 制裁のソード
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1_B
+    text: 死のソード
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1_C
+    text: 烈火のソード
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1_D
+    text: 神聖なソード
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2
+    text: 魂のソード
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2_A
+    text: 亡霊のソード
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2_B
+    text: 古代のソード
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2_C
+    text: 痛恨のソード
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2_D
+    text: 将軍のソード
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5
+    text: 金のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5_A
+    text: 制裁のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5_B
+    text: 烈火のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5_C
+    text: 栄光のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5_D
+    text: 戦いのアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6
+    text: 亡霊のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6_A
+    text: 魔王のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6_B
+    text: 魂のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6_C
+    text: 骨のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6_D
+    text: 呪われたアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7
+    text: 断絶のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7_A
+    text: 黄泉のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7_B
+    text: スカラベアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7_C
+    text: 灼熱のアックス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7_D
+    text: 神秘のアックス
+  - key: IDS_NAME_ARMOR_DH_WARRIOR0
+    text: 頭装備なし
+  - key: IDS_NAME_ARMOR_DH_WARRIOR1
+    text: 戦士のヘルム
+  - key: IDS_NAME_ARMOR_DH_WARRIOR2
+    text: タイタンのヘルム
+  - key: IDS_NAME_ARMOR_DH_WARRIOR3
+    text: 王家のヘルム
+  - key: IDS_NAME_ARMOR_DH_WARRIOR4
+    text: 戦いのヘルム
+  - key: IDS_NAME_ARMOR_DH_WARRIOR5
+    text: 暗殺者のヘルム
+  - key: IDS_NAME_ARMOR_DH_WARRIOR6
+    text: 将軍のヘルム
+  - key: IDS_NAME_ARMOR_DH_WARRIOR7
+    text: ドラゴンのヘルム
+  - key: IDS_NAME_ARMOR_DH_WARRIOR8
+    text: 悪魔のヘルム
+  - key: IDS_NAME_ARMOR_DS_WARRIOR1
+    text: 戦士のショルダー
+  - key: IDS_NAME_ARMOR_DS_WARRIOR2
+    text: タイタンのショルダー
+  - key: IDS_NAME_ARMOR_DS_WARRIOR3
+    text: 王家のショルダー
+  - key: IDS_NAME_ARMOR_DS_WARRIOR4
+    text: 戦いのショルダー
+  - key: IDS_NAME_ARMOR_DS_WARRIOR5
+    text: 暗殺者のショルダー
+  - key: IDS_NAME_ARMOR_DS_WARRIOR6
+    text: 将軍のショルダー
+  - key: IDS_NAME_ARMOR_DS_WARRIOR7
+    text: ドラゴンのショルダー
+  - key: IDS_NAME_ARMOR_DS_WARRIOR8
+    text: 悪魔のショルダー
+  - key: IDS_NAME_ARMOR_DB_WARRIOR1
+    text: 戦士のベルト
+  - key: IDS_NAME_ARMOR_DB_WARRIOR2
+    text: タイタンのベルト
+  - key: IDS_NAME_ARMOR_DB_WARRIOR3
+    text: 王家のベルト
+  - key: IDS_NAME_ARMOR_DB_WARRIOR4
+    text: 戦いのベルト
+  - key: IDS_NAME_ARMOR_DB_WARRIOR5
+    text: 暗殺者のベルト
+  - key: IDS_NAME_ARMOR_DB_WARRIOR6
+    text: 将軍のベルト
+  - key: IDS_NAME_ARMOR_DB_WARRIOR7
+    text: ドラゴンのベルト
+  - key: IDS_NAME_ARMOR_DB_WARRIOR8
+    text: 悪魔のベルト
+  - key: IDS_NAME_ARMOR_DA_WARRIOR1
+    text: 戦士のアーム
+  - key: IDS_NAME_ARMOR_DA_WARRIOR2
+    text: タイタンのアーム
+  - key: IDS_NAME_ARMOR_DA_WARRIOR3
+    text: 王家のアーム
+  - key: IDS_NAME_ARMOR_DA_WARRIOR4
+    text: 戦いのアーム
+  - key: IDS_NAME_ARMOR_DA_WARRIOR5
+    text: 暗殺者のアーム
+  - key: IDS_NAME_ARMOR_DA_WARRIOR6
+    text: 将軍のアーム
+  - key: IDS_NAME_ARMOR_DA_WARRIOR7
+    text: ドラゴンのアーム
+  - key: IDS_NAME_ARMOR_DA_WARRIOR8
+    text: 悪魔のアーム
+  - key: IDS_NAME_ARMOR_DL_WARRIOR1
+    text: 戦士のレギンス
+  - key: IDS_NAME_ARMOR_DL_WARRIOR2
+    text: タイタンのレギンス
+  - key: IDS_NAME_ARMOR_DL_WARRIOR3
+    text: 王家のレギンス
+  - key: IDS_NAME_ARMOR_DL_WARRIOR4
+    text: 戦いのレギンス
+  - key: IDS_NAME_ARMOR_DL_WARRIOR5
+    text: 暗殺者のレギンス
+  - key: IDS_NAME_ARMOR_DL_WARRIOR6
+    text: 将軍のレギンス
+  - key: IDS_NAME_ARMOR_DL_WARRIOR7
+    text: ドラゴンのレギンス
+  - key: IDS_NAME_ARMOR_DL_WARRIOR8
+    text: 悪魔のレギンス
+  - key: IDS_NAME_ARMOR_DH_WARRIOR9
+    text: ファラオのヘルム
+  - key: IDS_NAME_ARMOR_DS_WARRIOR9
+    text: ファラオのショルダー
+  - key: IDS_NAME_ARMOR_DB_WARRIOR9
+    text: ファラオのベルト
+  - key: IDS_NAME_ARMOR_DA_WARRIOR9
+    text: ファラオのアーム
+  - key: IDS_NAME_ARMOR_DL_WARRIOR9
+    text: ファラオのレギンス
+  - key: IDS_NAME_ELEMENT_LEVEL1
+    text: レベル1エレメント
+  - key: IDS_NAME_ELEMENT_LEVEL2
+    text: レベル2エレメント
+  - key: IDS_NAME_ELEMENT_LEVEL3
+    text: レベル3エレメント
+  - key: IDS_NAME_ELEMENT_LEVEL4
+    text: レベル4エレメント
+  - key: IDS_NAME_ELEMENT_LEVEL5
+    text: レベル5エレメント
+  - key: IDS_NAME_DRUG_HP
+    text: 回復ポーション
+  - key: IDS_NAME_DRUG_MANA
+    text: .
+  - key: IDS_NAME_DRUG_RAGE
+    text: 憤怒ポーション
+  - key: IDS_TUTORIAL_MOVE_FORWARD
+    text: "左側に表示される方向パネルで\n移動しよう"
+  - key: IDS_TUTORIAL_CLEAR_YOUR_WAY
+    text: 攻撃ボタンを押して武器を使おう。押している間は武器を振るぞ。
+  - key: IDS_TUTORIAL_GOOD_JOB
+    text: よくやった!
+  - key: IDS_TUTORIAL_LET_FIGHT
+    text: 悪魔を倒してクリアしよう。
+  - key: IDS_TUTORIAL_USE_SKILL
+    text: スペシャルスキルボタンを長押ししよう。
+  - key: IDS_TUTORIAL_KILL_ALL
+    text: "悪魔を倒して次のフロアへ\n進もう。"
+  - key: IDS_TUTORIAL_OPEN_INVENTORY
+    text: インベントリを確認しよう。
+  - key: IDS_TUTORIAL_CLICK_SALVAGE
+    text: .
+  - key: IDS_TUTORIAL_ELEMENT_IS_FOR_WEAPON_UPGRADE
+    text: .
+  - key: IDS_TUTORIAL_UPGRADE_YOUR_WEAPON
+    text: 武器をアップグレードして強化しよう。
+  - key: IDS_TUTORIAL_BUY_LIFE_POTION
+    text: .
+  - key: IDS_TUTORIAL_BACK_TO_BATTLE
+    text: .
+  - key: IDS_TUTORIAL_GO_TO_NEXT_LEVEL
+    text: .
+  - key: IDS_TUTORIAL_USE_LIFE_POTION
+    text: .
+  - key: IDS_TUTORIAL_REVIVE_BY_GEMS
+    text: .
+  - key: IDS_NAME_DRUG_HP_10
+    text: 回復ポーション × 10
+  - key: IDS_NAME_DRUG_RAGE_10
+    text: 憤怒ポーション × 10
+  - key: IDS_NAME_GEMS
+    text: '{0}ジェム'
+  - key: IDS_NAME_COINS
+    text: '{0}コイン'
+  - key: IDS_TUTORIAL_OPEN_TREASURE_CHEST
+    text: 宝箱を武器で叩いて中身を確認しよう。
+  - key: IDS_TUTORIAL_LEVEL_CLEAR
+    text: クリア!
+  - key: IDS_TUTORIAL_YOU_HAVE_GOT
+    text: '獲得:'
+  - key: IDS_NAME_GEMS_110
+    text: 110ジェム
+  - key: IDS_NAME_COINS_5500
+    text: 5500コイン
+  - key: IDS_NAME_GEMS_260
+    text: 260ジェム
+  - key: IDS_NAME_COINS_13000
+    text: 13000コイン
+  - key: IDS_NAME_GEMS_640
+    text: 640ジェム
+  - key: IDS_NAME_COINS_32000
+    text: 32000コイン
+  - key: IDS_NAME_GEMS_2000
+    text: 2000ジェム
+  - key: IDS_NAME_COINS_100000
+    text: 100000コイン
+  - key: IDS_NAME_GEMS_5200
+    text: 5200ジェム
+  - key: IDS_NAME_COINS_260000
+    text: 260000コイン
+  - key: IDS_IAP_PURCHASE_SUCCESSFUL
+    text: 購入しました!
+  - key: IDS_IAP_PURCHASE_FAILED
+    text: 購入失敗!
+  - key: IDS_MAP_TOWER1
+    text: ゾンビの塔
+  - key: IDS_MAP_TOWER2
+    text: 凍える避難所
+  - key: IDS_MAP_DUNGEON1
+    text: スパイダーの巣
+  - key: IDS_MAP_DUNGEON2
+    text: 地獄の業火
+  - key: IDS_MAP_DUNGEON3
+    text: 忘れ去られた墓場
+  - key: IDS_MAP_DUNGEON5
+    text: ボスラッシュ
+  - key: IDS_MAP_FLOOR1
+    text: フロア1
+  - key: IDS_MAP_FLOOR2
+    text: フロア2
+  - key: IDS_MAP_FLOOR3
+    text: フロア3
+  - key: IDS_MAP_FLOOR4
+    text: フロア4
+  - key: IDS_MAP_FLOOR5
+    text: フロア5
+  - key: IDS_MAP_FLOOR6
+    text: フロア6
+  - key: IDS_MAP_FLOOR7
+    text: フロア7
+  - key: IDS_MAP_FLOOR8
+    text: フロア8
+  - key: IDS_MAP_FLOOR9
+    text: フロア9
+  - key: IDS_MAP_FLOOR10
+    text: フロア10
+  - key: IDS_MAP_ENDLESS
+    text: ダンジョン
+  - key: IDS_BUTTON_SINGLE_PLAY
+    text: シングルプレイ
+  - key: IDS_BUTTON_MULTI_PLAY
+    text: マルチプレイ
+  - key: IDS_BUTTON_SHOP
+    text: ショップ
+  - key: IDS_BUTTON_INVENTORY
+    text: インベントリ
+  - key: IDS_BUTTON_LOBBY
+    text: ロビー
+  - key: IDS_BUTTON_CREATE
+    text: 作成
+  - key: IDS_BUTTON_QUICK_JOIN
+    text: .
+  - key: IDS_BUTTON_NORMAL
+    text: ノーマル
+  - key: IDS_BUTTON_HARD
+    text: ハード
+  - key: IDS_BUTTON_LEVEL_SELECT
+    text: .
+  - key: IDS_BUTTON_LOADING
+    text: ロードしています...
+  - key: IDS_BUTTON_NEXT
+    text: 次
+  - key: IDS_BUTTON_SCORE
+    text: .
+  - key: IDS_BUTTON_RANK
+    text: ランク
+  - key: IDS_BUTTON_BONUS
+    text: ボーナス
+  - key: IDS_BUTTON_OPEN_INVENTORY
+    text: .
+  - key: IDS_BUTTON_SELECT_THIS_WEAPON
+    text: .
+  - key: IDS_BUTTON_SURE_TO_SALVAGE_THIS_ITEM
+    text: .
+  - key: IDS_BUTTON_ELEMENT_FOR_UPGRADE
+    text: .
+  - key: IDS_BUTTON_UPGRADE_YOUR_WEAPON
+    text: .
+  - key: IDS_BUTTON_BUY_SOMETHING
+    text: ポーションを購入しよう。
+  - key: IDS_BUTTON_BUY_HEALTH_POTION
+    text: タップして回復ポーションを購入しよう。
+  - key: IDS_BUTTON_START_YOU_TRIP
+    text: さあ、戦いに戻るぞ!
+  - key: IDS_GUEST
+    text: ゲスト
+  - key: IDS_LEVEL_LIMIT
+    text: レベル {0}
+  - key: IDS_SKILL_UNLOCK_BLOCK
+    text: '[#ffff00]新スキルがアンロックされました: ブロック'
+  - key: IDS_SKILL_BLOCK
+    text: ブロック
+  - key: IDS_APP_TEXT1
+    text: デバイス設定でアプリ内課金が無効にされています。アイテムを購入する場合は、この機能を有効にしてください。
+  - key: IDS_COPYRIGHT
+    text: (c) 2012.Glu Mobile Inc. All rights reserved  Eternity Warriors 2, Glu, the g-man logo are the trademarks and/or registered trademarks of Glu Mobile Inc. and its affiliates in the United States and/or other jurisdictions. Your use of Eternity Warriors 2 is subject to Glu Mobile's Terms of Use (www.glu.com/terms) and Privacy Policy. (www.glu.com/privacy)
+  - key: IDS_NEXT_FLOOR
+    text: 次のエリアをロードしています...
+  - key: IDS_YOU_GET
+    text: '収集物:'
+  - key: IDS_NEW_ATTRIBUTE
+    text: '新しいスキル :'
+  - key: IDS_SELECT_TOWER
+    text: タップしてロケーションを選択
+  - key: IDS_LOAD_NEXT_AREA
+    text: 次のエリアをロードしています...
+  - key: IDS_FILTER_SINGLE
+    text: シングル
+  - key: IDS_FILTER_HEAVY
+    text: ヘビー
+  - key: IDS_FILTER_HELM
+    text: ヘルム
+  - key: IDS_FILTER_SHOULDER
+    text: ショルダー
+  - key: IDS_FILTER_CHEST
+    text: ベルト
+  - key: IDS_FILTER_ARMS
+    text: アーム
+  - key: IDS_FILTER_LEGS
+    text: レギンス
+  - key: IDS_FILTER_ELEMENT
+    text: エレメント
+  - key: IDS_FILTER_POTIONS
+    text: ポーション
+  - key: IDS_FILTER_WEAPON
+    text: 武器
+  - key: IDS_FILTER_IAP
+    text: バンク
+  - key: IDS_FILTER_FEATURED
+    text: 特徴
+  - key: IDS_IAP_BUY_GEMS
+    text: '{0} ジェムを購入しますか?'
+  - key: IDS_IAP_BUY_COIN
+    text: '{0} コインを購入しますか?'
+  - key: IDS_IAP_FOR
+    text: 0
+  - key: IDS_MULTI_FAILED
+    text: ゲームオーバー!
+  - key: IDS_MULTI_CONNECTING
+    text: 接続しています...
+  - key: IDS_MULTI_CANNOT_CONNECT_TO_SERVER
+    text: サーバーへ接続できません。
+  - key: IDS_MULTI_RETRY
+    text: もう一度試す
+  - key: IDS_MULTI_DISCONNECTED_FROM_SERVER
+    text: サーバーから切断されました
+  - key: IDS_MULTI_FAILED_CREATE_GAME
+    text: ゲームを作成できません
+  - key: IDS_MULTI_FAILED_JOIN_GAME
+    text: ゲームへ参加できません
+  - key: IDS_MULTI_FAILED_QUICK_JOIN_GAME
+    text: .
+  - key: IDS_BUTTON_CLOSE
+    text: 閉じる
+  - key: IDS_MULTI_CHECK_NETWORK
+    text: ネットワークを確認しています
+  - key: IDS_MULTI_FAILED_CONNECT_NETWORK
+    text: ネットワークへ接続できませんでした
+  - key: IDS_MULTI_NEW_UPDATE
+    text: マルチプレイモードで遊ぶにはアップデートが必要です。アップデートしますか?
+  - key: IDS_INVENTORY_FULL
+    text: 'インベントリに新しいアイテムを入れるスペースがありません。重要度の低いアイテムを売却しました。獲得:'
+  - key: IDS_DIED_CAMERA
+    text: カメラ
+  - key: IDS_UPGRADE_SUCCESS
+    text: 成功!
+  - key: IDS_UPGRADE_FAIL
+    text: 失敗!
+  - key: IDS_PAUSE_TITLE
+    text: ポーズ
+  - key: IDS_PAUSE_BUTTON_RESUME
+    text: 再開
+  - key: IDS_PAUSE_BUTTON_MAIN_MENU
+    text: メインメニュー
+  - key: IDS_EQUIPPED
+    text: 装備中
+  - key: IDS_YOU_OWN
+    text: 所有数：
+  - key: IDS_COST
+    text: コスト
+  - key: IDS_LV
+    text: レベル
+  - key: IDS_WAITING
+    text: 待機中
+  - key: IDS_ROOM
+    text: '{0}の部屋'
+  - key: IDS_FREE
+    text: フリー
+  - key: IDS_FEATURED
+    text: 特徴
+  - key: IDS_REQUIRE_LV
+    text: 必要なレベル：
+  - key: IDS_OWN
+    text: 所有数：
+  - key: IDS_BUTTON_NEXT_FLOOR
+    text: 次のフロア
+  - key: IDS_MODE
+    text: モード
+  - key: IDS_QUICK
+    text: クイック
+  - key: IDS_JOIN
+    text: 参加
+  - key: IDS_START
+    text: スタート
+  - key: IDS_TAP_TO_EXIT
+    text: 画面をタップして終了
+  - key: IDS_COMPARE
+    text: 比較
+  - key: IDS_SCORE
+    text:
+  - key: IDS_RANK
+    text: ランク
+  - key: IDS_BONUS
+    text: 'ボーナス:'
+  - key: IDS_ONLY_BUY
+    text: 最大{0}個の回復ポーションを持つことができます。
+  - key: IDS_NAME_MONSTER_ZOMBIE_DEFAULT
+    text:
+  - key: IDS_NAME_MONSTER_ZOMBIE_POISON
+    text:
+  - key: IDS_NAME_MONSTER_ZOMBIE_GIANT
+    text: レアゾンビ
+  - key: IDS_NAME_MONSTER_SKELETON_DEFAULT
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_AXE1
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_AXE2
+    text:
+  - key: IDS_NAME_MONSTER_SPIDER_TINY
+    text:
+  - key: IDS_NAME_MONSTER_SPIDER_SMALL
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER_FIRE
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER_ICE
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER_THUNDER
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER_POISON
+    text:
+  - key: IDS_NAME_MONSTER_GOAT_AXE
+    text:
+  - key: IDS_NAME_MONSTER_GOAT_SPEAR
+    text:
+  - key: IDS_NAME_MONSTER_WIZARD_GOAT
+    text:
+  - key: IDS_NAME_MONSTER_WIZARD_GOAT_ICE
+    text:
+  - key: IDS_NAME_MONSTER_ZOMBIE_PLUS
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_PLUS
+    text:
+  - key: IDS_NAME_ELITE_SKELETON_GIANT
+    text: ジャイアントスケルトン
+  - key: IDS_NAME_ELITE_DEMON_WARRIOR_DEFAULT
+    text: "デーモン\nウォリアー"
+  - key: IDS_NAME_ELITE_GUARD_DEFAULT
+    text: ガード
+  - key: IDS_NAME_ELITE_GUARD
+    text: ストロングガード
+  - key: IDS_NAME_ELITE_DEMON_WARRIOR
+    text: "エリート\nデーモン\nウォリアー"
+  - key: IDS_NAME_ELITE_SPIDER_HUGE
+    text: "ラージ\nスパイダー"
+  - key: IDS_NAME_ELITE_DEMON_WARRIOR_HAMMER
+    text: "デーモン\nウォリアー\nキング"
+  - key: IDS_NAME_ELITE_MINOTAUR
+    text: エリートミノタウロス
+  - key: IDS_NAME_ELITE_SKELETON_ARCHER_ICE
+    text: エリートスケルトンアイスアーチャー
+  - key: IDS_NAME_ELITE_GOAT_SPEAR
+    text: エリートアンテロープスピアソルジャー
+  - key: IDS_NAME_ELITE_WIZARD_GOAT_ICE
+    text: エリートアンテロープアイスウィザード
+  - key: IDS_NAME_ELITE_GUARD_YETI
+    text: エリートガードイエティ
+  - key: IDS_NAME_ELITE_ANUBIS_WARRIOR
+    text: エリートアヌビスウォリアー
+  - key: IDS_NAME_ELITE_AMMIT_WIZARD
+    text: エリートアメミットウィザード
+  - key: IDS_NAME_ELITE_SKELETON_ARCHER_FIRE
+    text: エリートスケルトンアーチャー
+  - key: IDS_NAME_UNIQUE_ZOMBIE_GUARD
+    text: "ゾンビ\nガード"
+  - key: IDS_NAME_UNIQUE_GUARD
+    text: "スーパー\nガード"
+  - key: IDS_NAME_UNIQUE_MINOTAUR
+    text: ミノタウロスガード
+  - key: IDS_NAME_UNIQUE_SHADOW_WARRIOR
+    text: ダークネスウォリアー
+  - key: IDS_NAME_BOSS_D3_SKELETON_AXE_GAINT
+    text: テンプルガーディアン
+  - key: IDS_NAME_BOSS_D3_SPIDER_HUGE
+    text: ドゥームスピナー
+  - key: IDS_NAME_BOSS_D3_MINOTAUR_SKELETON
+    text: リゼンサクリファイス
+  - key: IDS_NAME_BOSS_D3_COBRA_WARRIOR
+    text: コブラロード
+  - key: IDS_NAME_RARE_GUARD
+    text: レアガード
+  - key: IDS_NAME_RARE_DEMON_WARRIOR_DEFAULT
+    text: レアデーモンウォリアー
+  - key: IDS_NAME_RARE_ZOMBIE_DEFAULT
+    text: レアゾンビ
+  - key: IDS_NAME_RARE_ZOMBIE_POISON
+    text: レアポイズンゾンビ
+  - key: IDS_NAME_RARE_SKELETON_AXE2
+    text: レアビッグアックススケルトン
+  - key: IDS_NAME_RARE_SPIDER
+    text: レアスパイダー
+  - key: IDS_NAME_RARE_ZOMBIE_GUARD
+    text: レアゾンビガード
+  - key: IDS_NAME_RARE_DEMON_WARRIOR_HAMMAR
+    text: レアデーモンウォリアーキング
+  - key: IDS_NAME_RARE_SKELETON_ARCHER
+    text: レアスケルトンアーチャー
+  - key: IDS_NAME_RARE_GOAT_SPEAR
+    text: レアアンテロープスピアソルジャー
+  - key: IDS_NAME_RARE_WIZARD_GOAT
+    text: レアアンテロープウィザード
+  - key: IDS_NAME_BARREL
+    text:
+  - key: IDS_NAME_POTTERY
+    text:
+  - key: IDS_NAME_CHEST
+    text:
+  - key: IDS_POPUP_BACK_TO_MAIN_MENU
+    text: 諦めてメインメニューに戻りますか?
+  - key: IDS_POPUP_SELL
+    text: '{0} を売却しますか?'
+  - key: IDS_ATTRIBUTE_COUNT
+    text: '{0} スキル'
+  - key: IDS_DUNGEON
+    text: ダンジョン
+  - key: IDS_POPUP_UNLOCK_DUNHEON
+    text: 新しいステージをアンロックしました!
+  - key: IDS_WAVE
+    text: ステージ
+  - key: IDS_CLEARED
+    text: クリア
+  - key: IDS_ATTRIBUTE_TITLE
+    text: 'スキル:'
+  - key: IDS_WARNING_LOSE_CONNECTION
+    text: '[#ff0000]注意! 接続が失われる可能性があります!'
+  - key: IDS_DUNGEON_INFO
+    text: 悪魔を倒して強力なアイテムを手に入れよう!
+  - key: IDS_INFO_LOSE_WARNING_MULTI
+    text: 'ヒント: カメラボタンをクリックして他のプレイヤーを見れます。'
+  - key: IDS_ENDLESS
+    text: 永遠
+  - key: IDS_MASSAGE_CREATING_ROOM
+    text: ルームを作成しています...
+  - key: IDS_POPUP_DISCONNECTED_WITH_HOST
+    text: ホストから切断されました
+  - key: IDS_POPUP_MAINMENU
+    text: 本当に諦めますか? 集めた戦利品は全て失います。
+  - key: IDS_MASSAGE_NO_ROOM_LIST
+    text: 参加できるルームがありません
+  - key: IDS_LOBBY
+    text: ロビー
+  - key: IDS_DAY
+    text: 日
+  - key: IDS_DAYS
+    text: 日
+  - key: IDS_HOUR
+    text: 時
+  - key: IDS_MINUTE
+    text: 分
+  - key: IDS_LIMIT
+    text: 限定
+  - key: IDS_SALE_OFF
+    text: オフ
+  - key: IDS_NEW
+    text: 新しい品物
+  - key: IDS_XP
+    text: '[#00ffff]+{0} 経験値'
+  - key: IDS_RAGE
+    text: '[#ffff00]+{0} 憤怒'
+  - key: IDS_SKILL_DASH
+    text: ダッシュ
+  - key: IDS_SKILL_DEFENSE
+    text: ブロック
+  - key: IDS_SKILL_CHARGE
+    text: チャージ
+  - key: IDS_SKILL_DAMAGE
+    text: ダメージ
+  - key: IDS_SKILL_RAGE
+    text: 憤怒
+  - key: IDS_SKILL_SPECIAL
+    text: スペシャル
+  - key: IDS_SKILL_DASH_DAMAGE_DES1
+    text: 合計ダメージを15%増やします。
+  - key: IDS_SKILL_DASH_DAMAGE_DES2
+    text: 合計ダメージを35%増やします。
+  - key: IDS_SKILL_DASH_DAMAGE_DES3
+    text: 合計ダメージを55%増やします。
+  - key: IDS_SKILL_DASH_DAMAGE_DES4
+    text: 合計ダメージを100%増やします。
+  - key: IDS_SKILL_DASH_RAGE_DES1
+    text: 消費憤怒が15%減ります。
+  - key: IDS_SKILL_DASH_RAGE_DES2
+    text: 消費憤怒が25%減ります。
+  - key: IDS_SKILL_DASH_RAGE_DES3
+    text: 消費憤怒が40%減ります。
+  - key: IDS_SKILL_DASH_RAGE_DES4
+    text: 消費憤怒が80%減ります。
+  - key: IDS_SKILL_DASH_SPECIAL_DES1
+    text: ダッシュ攻撃に強力なスピンを加えます。
+  - key: IDS_SKILL_DASH_SPECIAL_DES2
+    text: ダッシュ攻撃の移動距離と敵に与えるダメージが多くなります。
+  - key: IDS_SKILL_DASH_SPECIAL_DES3
+    text: ダッシュ攻撃に強力なグランドスマッシュ攻撃を加えます。
+  - key: IDS_SKILL_DASH_SPECIAL_DES4
+    text: "グランドスマッシュ攻撃は敵を燃やすことができ\n5秒以上、攻撃力が200％になります!"
+  - key: IDS_SKILL_DEFENSE_DAMAGE_DES1
+    text: パリィ攻撃では、武器のダメージが30%増えます。
+  - key: IDS_SKILL_DEFENSE_DAMAGE_DES2
+    text: パリィ攻撃では、武器のダメージが50%増えます。
+  - key: IDS_SKILL_DEFENSE_DAMAGE_DES3
+    text: パリィ攻撃では、武器のダメージが70%増えます。
+  - key: IDS_SKILL_DEFENSE_DAMAGE_DES4
+    text: パリィ攻撃では、武器のダメージが200%増えます。
+  - key: IDS_SKILL_DEFENSE_RAGE_DES1
+    text: 必要なブロック憤怒を20%減らします。
+  - key: IDS_SKILL_DEFENSE_RAGE_DES2
+    text: パリィ攻撃が成功すると憤怒が2追加されます。
+  - key: IDS_SKILL_DEFENSE_RAGE_DES3
+    text: 必要なブロック憤怒を45%減らします。
+  - key: IDS_SKILL_DEFENSE_RAGE_DES4
+    text: パリィ攻撃が成功すると 3 憤怒が追加されます。
+  - key: IDS_SKILL_DEFENSE_SPECIAL_DES1
+    text: 攻撃をパリィした後にブレードウェイブを放とう!
+  - key: IDS_SKILL_DEFENSE_SPECIAL_DES2
+    text: 飛行物体をパリィした後にブレードウェイブを放とう!
+  - key: IDS_SKILL_DEFENSE_SPECIAL_DES3
+    text: ブレードウェイブダメージを50%増やす!
+  - key: IDS_SKILL_DEFENSE_SPECIAL_DES4
+    text: 攻撃をパリィした後に2つのブレードウェイブを放とう!
+  - key: IDS_SKILL_CHARGE_DAMAGE_DES1
+    text: 破壊ウェイブのダメージを35%増やす。
+  - key: IDS_SKILL_CHARGE_DAMAGE_DES2
+    text: 破壊ウェイブのダメージを65%増やす。
+  - key: IDS_SKILL_CHARGE_DAMAGE_DES3
+    text: 破壊ウェイブのダメージを100%増やす。
+  - key: IDS_SKILL_CHARGE_DAMAGE_DES4
+    text: 破壊ウェイブのダメージを135%増やす。
+  - key: IDS_SKILL_CHARGE_RAGE_DES1
+    text: 必要憤怒を15%減らす。
+  - key: IDS_SKILL_CHARGE_RAGE_DES2
+    text: 必要憤怒を30%減らす。
+  - key: IDS_SKILL_CHARGE_RAGE_DES3
+    text: 必要憤怒を45%減らす。
+  - key: IDS_SKILL_CHARGE_RAGE_DES4
+    text: 必要憤怒を70%減らす。
+  - key: IDS_SKILL_CHARGE_SPECIAL_DES1
+    text: 破壊ウェイブは敵を5秒間、失神させます!
+  - key: IDS_SKILL_CHARGE_SPECIAL_DES2
+    text: 2つの破壊ウェイブで、多くの敵に大きなダメージを与えることができます!
+  - key: IDS_SKILL_CHARGE_SPECIAL_DES3
+    text: チャージ時間を50%、クールダウンを2秒減らします。
+  - key: IDS_SKILL_CHARGE_SPECIAL_DES4
+    text: 破壊ウェイブが2個増え、5秒間以上、攻撃力が150%になります
+  - key: IDS_PLAYERS_ONLINE
+    text: '{0}人のオンラインプレイヤー'
+  - key: IDS_SKILL
+    text: スキル
+  - key: IDS_LOST_PLAYER
+    text: '{0}が退室しました'
+  - key: IDS_QUEST_KILL_ENEMY
+    text: '{0}を{1}体倒す'
+  - key: IDS_QUEST_FINISH_FLOOR1
+    text: ゾンビの塔をクリアする
+  - key: IDS_QUEST_FINISH_FLOOR2
+    text: 凍える避難者をクリアする
+  - key: IDS_QUEST_FINISH_FLOOR3
+    text: スパイダーの巣をクリアする
+  - key: IDS_QUEST_FINISH_FLOOR4
+    text: 地獄の業火をクリアする
+  - key: IDS_QUEST_COLLECT_COINS
+    text: '{0}コインを戦いで貯める'
+  - key: IDS_QUEST_LEVEL_UP
+    text: レベル{0}まで到達する
+  - key: IDS_QUEST_UPGRADE
+    text: 武器を{0}種類アップグレードする
+  - key: IDS_QUEST_MULTI_PLAYER
+    text: マルチプレイを{0}回プレイする
+  - key: IDS_QUEST_SKILL_UPGRADE
+    text: スキルを{0}回アップグレードする
+  - key: IDS_QUEST_FLOOR_CLEAR
+    text: フロアを{0}回クリアする
+  - key: IDS_QUEST_COMBO
+    text: '{0}コンボを達成する'
+  - key: IDS_QUEST_LEAVE_TIME
+    text: '[#ff0000]{0} [#ffffff]秒後にここから出ます'
+  - key: IDS_TUTORIAL_SELECT_SKILL_POINT
+    text: .
+  - key: IDS_TUTORIAL_UNLOCK_ATTACK_SEQUENCE
+    text: ダッシュスキルをアップグレードして新しいをアクションをアンロックしよう。
+  - key: IDS_TUTORIAL_SKILL_UPGRADE
+    text: スキルがアップグレードした、早速使ってみよう!
+  - key: IDS_TUTORIAL_UPGRADE_WEAPON_HC
+    text: ジェムを使ってアップグレード成功率を 100% にしよう。
+  - key: IDS_TUTORIAL_FAILURE_UPGRADE_WEAPON
+    text: デーモンは強力だ。武器をアップグレードして戦いに挑もう。
+  - key: IDS_TUTORIAL_FAILURE_UPGRADE_SKILL
+    text: 真の力を発揮するにはスキルをアップグレードするんだ！
+  - key: IDS_TUTORIAL_FAILURE_SHOP
+    text: 苦戦する場合はショップで武器やポーションを購入しよう！
+  - key: IDS_TUTORIAL_SUCCESS_TOWER_UNLOCK
+    text: '{0} がアンロックされた。新しいチャレンジが発生するぞ。'
+  - key: IDS_TUTORIAL_SUCCESS_SKILL_UNLOCK
+    text: 新しい {0} スキルがアンロックされた！アップグレードしてパワーアップできるぞ！
+  - key: IDS_TUTORIAL_SUCCESS_SHOP
+    text: 次のフロアには凶暴な敵がいるぞ! 戦いの準備をしておいたほうがいい…
+  - key: IDS_BUTTON_LET_US_GO
+    text: エリア選択
+  - key: IDS_BUTTON_BACK
+    text: いざ戦闘へ
+  - key: IDS_TAPJOY_CLAIM_HC
+    text: おめでとうございます、取引を完了しました
+  - key: IDS_NAME_RARE_SKELETON_ARCHER_FIRE_LAVA
+    text: ラヴァスケルトンアーチャー
+  - key: IDS_NAME_RARE_SKELETON_ARCHER_ICE_LAVA
+    text: ラヴァスケルトンアーチャー
+  - key: IDS_NAME_RARE_WIZARD_GOAT_LAVA
+    text: ラヴァウィザードゴート
+  - key: IDS_NAME_RARE_SPIDER_HUGE_LAVA
+    text: ラヴァラージスパイダー
+  - key: IDS_NAME_DAS_WARRIOR_1AA
+    text: デュアルアックス
+  - key: IDS_NAME_DAS_WARRIOR_1AA_A
+    text: デュアルハッカー
+  - key: IDS_NAME_DAS_WARRIOR_1AA_B
+    text: デュアルリーパー
+  - key: IDS_NAME_DAS_WARRIOR_1AA_C
+    text: ツインクリーバー
+  - key: IDS_NAME_DAS_WARRIOR_1AA_D
+    text: ツインマングラー
+  - key: IDS_NAME_DAS_WARRIOR_2SS
+    text: デュアルソード
+  - key: IDS_NAME_DAS_WARRIOR_2SS_A
+    text: デュアルブランド
+  - key: IDS_NAME_DAS_WARRIOR_2SS_B
+    text: デュアルブレード
+  - key: IDS_NAME_DAS_WARRIOR_2SS_C
+    text: ツインスラッシャー
+  - key: IDS_NAME_DAS_WARRIOR_2SS_D
+    text: ツインレイザー
+  - key: IDS_NAME_DAS_WARRIOR_3MM
+    text: デュアルメイス
+  - key: IDS_NAME_DAS_WARRIOR_3MM_A
+    text: デュアルブラジェン
+  - key: IDS_NAME_DAS_WARRIOR_3MM_B
+    text: デュアルカジェル
+  - key: IDS_NAME_DAS_WARRIOR_3MM_C
+    text: ツイントランチャン
+  - key: IDS_NAME_DAS_WARRIOR_3MM_D
+    text: ツインネゴシエイター
+  - key: IDS_NAME_DAS_WARRIOR_4SA
+    text: デュアルアックス & ソード
+  - key: IDS_NAME_DAS_WARRIOR_4SA_A
+    text: ツインアックス & ソード
+  - key: IDS_NAME_DAS_WARRIOR_4SA_B
+    text: マイティーアックス & ソード
+  - key: IDS_NAME_DAS_WARRIOR_4SA_C
+    text: ウィケッドアックス & ソード
+  - key: IDS_NAME_DAS_WARRIOR_4SA_D
+    text: デッドリーアックス & ソード
+  - key: IDS_NAME_DAS_WARRIOR_5SM
+    text: デュアルメイス & エッジ
+  - key: IDS_NAME_DAS_WARRIOR_5SM_A
+    text: ツインメイス & エッジ
+  - key: IDS_NAME_DAS_WARRIOR_5SM_B
+    text: マイティーメイス & エッジ
+  - key: IDS_NAME_DAS_WARRIOR_5SM_C
+    text: ウィケッドメイス & エッジ
+  - key: IDS_NAME_DAS_WARRIOR_5SM_D
+    text: デッドリーメイス & エッジ
+  - key: IDS_NAME_DAS_WARRIOR_6SR
+    text: デュアルアックス & ブレード
+  - key: IDS_NAME_DAS_WARRIOR_6SR_A
+    text: ツインアックス & ブレード
+  - key: IDS_NAME_DAS_WARRIOR_6SR_B
+    text: マイティーアックス & ブレード
+  - key: IDS_NAME_DAS_WARRIOR_6SR_C
+    text: ウィケッドアックス & ブレード
+  - key: IDS_NAME_DAS_WARRIOR_6SR_D
+    text: デッドリーアックス & ブレード
+  - key: IDS_NAME_DAS_WARRIOR_7AM
+    text: デュアルアックス & メイス
+  - key: IDS_NAME_DAS_WARRIOR_7AM_A
+    text: ツインアックス & メイス
+  - key: IDS_NAME_DAS_WARRIOR_7AM_B
+    text: マイティーアックス & メイス
+  - key: IDS_NAME_DAS_WARRIOR_7AM_C
+    text: ウィケッドアックス & メイス
+  - key: IDS_NAME_DAS_WARRIOR_7AM_D
+    text: デッドリーアックス & メイス
+  - key: IDS_NAME_DAS_WARRIOR_8AR
+    text: ダークフェルアックス
+  - key: IDS_NAME_DAS_WARRIOR_8AR_A
+    text: バイルフェルアックス
+  - key: IDS_NAME_DAS_WARRIOR_8AR_B
+    text: ファウルフェルアックス
+  - key: IDS_NAME_DAS_WARRIOR_8AR_C
+    text: ダイアフェルアックス
+  - key: IDS_NAME_DAS_WARRIOR_8AR_D
+    text: グリムフェルアックス
+  - key: IDS_NAME_DAS_WARRIOR_9AM
+    text: ダークリーパー & メイス
+  - key: IDS_NAME_DAS_WARRIOR_9AM_A
+    text: バイルリーパー & メイス
+  - key: IDS_NAME_DAS_WARRIOR_9AM_B
+    text: ファウルリーパー & メイス
+  - key: IDS_NAME_DAS_WARRIOR_9AM_C
+    text: ダイアリーパー & メイス
+  - key: IDS_NAME_DAS_WARRIOR_9AM_D
+    text: グリムリーパー & メイス
+  - key: IDS_NAME_DAS_WARRIOR_10RR
+    text: ダークデスアックス
+  - key: IDS_NAME_DAS_WARRIOR_10RR_A
+    text: バイルデスアックス
+  - key: IDS_NAME_DAS_WARRIOR_10RR_B
+    text: ファウルデスアックス
+  - key: IDS_NAME_DAS_WARRIOR_10RR_C
+    text: ダイアデスアックス
+  - key: IDS_NAME_DAS_WARRIOR_10RR_D
+    text: グリムデスアックス
+  - key: IDS_NAME_DAS_WARRIOR_11SS
+    text: ダークシックル
+  - key: IDS_NAME_DAS_WARRIOR_11SS_A
+    text: バイルシックル
+  - key: IDS_NAME_DAS_WARRIOR_11SS_B
+    text: ファウルシックル
+  - key: IDS_NAME_DAS_WARRIOR_11SS_C
+    text: ダイアシックル
+  - key: IDS_NAME_DAS_WARRIOR_11SS_D
+    text: グリムシックル
+  - key: IDS_BUTTON_BUY
+    text: 買う
+  - key: IDS_RATE_ETERNITY_WARRIOR_2
+    text: 今後のアップデートと参考の為にも、エタニティーウォーリアー２を評価していただけると助かります！
+  - key: IDS_RECOMMEND_WEAPON
+    text: お勧めの武器
+  - key: IDS_BUTTON_BUY_EQUIP
+    text: 購入して装備
+  - key: IDS_SOUND
+    text: 効果音：
+  - key: IDS_MUSIC
+    text: BGM：
+  - key: IDS_ON
+    text: オン
+  - key: IDS_OFF
+    text: オフ
+  - key: IDS_WARRIOR_CALL_YOU
+    text: 戦士よ！Northern Udarが呼んでいる！今こそ立ち上がる時が来た！
+  - key: IDS_QUEST
+    text: クエスト
+  - key: IDS_REWARD
+    text: 報酬：
+  - key: IDS_SERVER_SELECT
+    text: サーバー選択
+  - key: IDS_SELECT_SERVER_JOIN_MULTIPLAYER_GAME
+    text: マルチ対戦に参加する為のサーバーを選択して下さい
+  - key: IDS_SERVER_SELECT_TIPS
+    text: オプションメニューより他のサーバーを選択することが可能です
+  - key: IDS_US
+    text: 北米
+  - key: IDS_ASIA
+    text: アジア
+  - key: IDS_EU
+    text: ヨーロッパ
+  - key: IDS_FREE_GEMS
+    text: "フリー\nジェム"
+  - key: IDS_MONSTER_CLASS_ZOMBIE
+    text: ゾンビ
+  - key: IDS_MONSTER_CLASS_SKELETON
+    text: スケルトン
+  - key: IDS_MONSTER_CLASS_DEMON_WARRIOR
+    text: デーモンウォリアー
+  - key: IDS_MONSTER_CLASS_SPIDER
+    text: スパイダー
+  - key: IDS_MONSTER_CLASS_GOAT
+    text: アンテロープ
+  - key: IDS_MONSTER_CLASS_GUARD
+    text: ガード
+  - key: IDS_MONSTER_CLASS_MINOTAUR
+    text: ミノタウロス
+  - key: IDS_MONSTER_CLASS_SHADOW_WARRIOR
+    text: ダークネスウォリアー
+  - key: IDS_ABOUT
+    text: 概要
+  - key: IDS_SERVER
+    text: サーバー
+  - key: IDS_CURRENT_SERVER
+    text: 'サーバー：{0} '
+  - key: IDS_DUNGEON2_FAIL_TIP
+    text: ブロックスキルをアップグレードすると、広範囲攻撃を防御できるぞ!
+  - key: IDS_IAP_PURCHASE_HUGE_SUCCESSFUL
+    text: 購入しました!
+  - key: IDS_ABOUT_CONTENT
+    text: "\n\n\n\n\nEternity Warriors 2\nv{0}\nGlu Mobile\n\n(C)2012 Glu Mobile Inc. All Rights Reserved.\nEternity Warriors 2, Glu and the \"Gman\" Logo are trademarks or registered trademarks of Glu Mobile Inc. in the U.S. and/or other countries.\nAll trademarks are the property of their respective owners.\nFor questions or support: we are here to help, please visit our support site http://www.glu.com/support to contact us.\n\nCredits:\\nBaixue Cheng\\nBaoyu Mou\\nBin Ye \\nBinbin Wei\\nBoyuan Sun\\nChun Xu\\nDaowei Huang\\nDave Jimenez\\nFubang Zhang\\nGregory Chapman\\nHaideng Zhang\\nHaijiao Ren\\nJian Jin\\nJiangyue Zhao\\nJingsen Fang\\nJuqiang Li\\nKejie Wang\\nKevin DuPuy\\nLiqun He\\nMiaomiao Li\\nMicah Russo\\nMing Tong\\nNan Li\\nNan Song\\nNan Yang\\nPeng Sun\\nPeng Zhang\\nQiang Wang\\nShengxin Liu\\nShuijing Zhao\\nTony Suen\\nWei Peng\\nWei Wu\\nWeifeng Song\\nWenjian Wang \\nWenkui Yang\\nXin Gao\\nXun Wu \\nYan Wang\\nYuhong Wang\\nYue Zhang\\nZhipeng Sun\\nZitao Na\\n\\nSpecial Thanks:\\nAlex Jones \\nBill Willis\\nBradly Bifulco\\nBrandon Stewart \\nCharles Barnard\\nEric Gross\\nGreg Chang\\nIsaac Stevenson\\nJack Brummet \\nJesse Taylor\\nJoseph Eckert\\nKun Wang\\nLeon Yao\\nLiang Liu\\nMartin Edelman\\nWeiye Yin\\nXinxin Wu\\nYi Qi\\nZehong Yin\\n\\n"
+  - key: IDS_ICLOUD_SAVE_OR_LOAD
+    text: あなたのiCloudアカウントを使ってゲームをセーブまたはロードしますか？
+  - key: IDS_ICLOUD_LOAD
+    text: ロード
+  - key: IDS_ICLOUD_SAVE
+    text: セーブ
+  - key: IDS_ICLOUD_LOGIN
+    text: ヒント:この機能を使うには、iOS設定画面からiCloudアカウントへログインしてください。
+  - key: IDS_ICLOUD_SERVICE_NOT_REACHED
+    text: iCloud サービスに接続できませんでした。
+  - key: IDS_ICLOUD_CONNECT_TIME_OUT
+    text: データをロードする前にiCloudサービスとの接続が失われました。もう一度お試しください。
+  - key: IDS_ICLOUD_UNABLE_FIND_FILE
+    text: iCloudサービス上にセーブファイルを見つけられませんでした。
+  - key: IDS_ICLOUD_SAVE_FILE_QUEUE
+    text: あなたのセーブファイルは現在iCloudサービスへアップロードの順番待ちです。
+  - key: IDS_ICLOUD_SAVE_FILE_SUCCESSFULLY_LOADED
+    text: あなたのセーブデータはiCloudサービスから正常にロードされました。
+  - key: IDS_ICLOUD_REQUIRE_INTERNET
+    text: この機能はインターネット接続が必要です。
+  - key: IDS_MORE
+    text: 追加
+  - key: IDS_GAMES
+    text: ゲーム
+  - key: IDS_CONNECTING_TIME_OUT
+    text: タイムアウト
+  - key: IDS_FLOOR_START
+    text: スタート
+  - key: IDS_FLOOR_CLEAR
+    text: クリア
+  - key: IDS_SKILL_UNLOCK_CHARGE
+    text: '[#ffff00]新スキルがアンロックされました: チャージ'
+  - key: IDS_TUTORIAL_USE_CHARGE
+    text: ボタンを押し続けてスキルチャージを使おう
+  - key: IDS_HP_TIP
+    text: 回復ポーションで体力を回復しよう
+  - key: IDS_RAGE_TIP
+    text: 憤怒ポーションで憤怒を回復しよう
+  - key: IDS_LEVEL_UP_BIG
+    text: レベルアップ
+  - key: IDS_TODAY
+    text: 今日
+  - key: IDS_DAILY_BONUS
+    text: 今日のボーナス
+  - key: IDS_SUMMARY_TITLE
+    text: クリア!
+  - key: IDS_SOUND_MUSIC
+    text: 音声
+  - key: IDS_ICLOUD
+    text: iCloud
+  - key: IDS_LEVEL
+    text: レベル{0}
+  - key: IDS_TUTORIAL_USE_BLOCK
+    text: ブロックのタイミングを取って敵の攻撃をかわそう
+  - key: IDS_DUNGEON_FLOOR1
+    text: ステージ1
+  - key: IDS_DUNGEON_FLOOR2
+    text: ステージ2
+  - key: IDS_DUNGEON_FLOOR3
+    text: ステージ3
+  - key: IDS_DUNGEON_FLOOR4
+    text: ステージ4
+  - key: IDS_DUNGEON_FLOOR5
+    text: ステージ5
+  - key: IDS_DUNGEON_FLOOR6
+    text: ステージ6
+  - key: IDS_DUNGEON_FLOOR7
+    text: ステージ7
+  - key: IDS_DUNGEON_FLOOR8
+    text: ステージ8
+  - key: IDS_DUNGEON_FLOOR9
+    text: ステージ9
+  - key: IDS_DUNGEON_FLOOR10
+    text: ステージ10
+  - key: IDS_UPGRADE
+    text: アップグレード
+  - key: IDS_SUCCESS_RATE
+    text: 成功
+  - key: IDS_LOADING_REMIND_1
+    text: オレンジ色の武器が最強で、最もレアな戦利品!
+  - key: IDS_LOADING_REMIND_2
+    text: ゲーム中でも、ポーズ、またはポーションメニューでダメージバフやディフェンスバフを購入できます
+  - key: IDS_LOADING_REMIND_3
+    text: スパイダーの巣と地獄の業火でもっといい報酬と経験値をゲットしよう
+  - key: IDS_LOADING_REMIND_4
+    text: 矢を防ぐにはブロックスキルを使おう
+  - key: IDS_LOADING_REMIND_5
+    text: 武器をアップグレードして攻撃力を上げてスキルを付加しよう
+  - key: IDS_LOADING_REMIND_6
+    text: ジェムを使えば武器のアップグレードが必ず成功する
+  - key: IDS_LOADING_REMIND_7
+    text: 毒攻撃は武器をアップグレードすることで付加できる
+  - key: IDS_LOADING_REMIND_8
+    text: 難易度が増すごとに、戦利品の報酬も増えます
+  - key: IDS_LOADING_REMIND_9
+    text: マルチプレイモードをプレイして、より多くの報酬と経験値をゲットしよう!
+  - key: IDS_LOADING_REMIND_10
+    text: チャージスキルボタンを3秒間押して放すことで攻撃を繰り出します
+  - key: IDS_LOADING_REMIND_11
+    text: スキルをアップグレードして真の力を解き放とう！
+  - key: IDS_LOADING_REMIND_12
+    text: "フロアをクリアすれば獲得した\n全ての戦利品をゲットできる"
+  - key: IDS_DAILY_DAY
+    text: '{0}日目'
+  - key: IDS_MULTI_USERNAME_PREFIX
+    text: ゲスト{0}人
+  - key: IDS_MORE_GAME
+    text: 他ゲーム
+  - key: IDS_TUTORIAL_BEAT_DUNGEON
+    text: "このステージをクリアした事で\n次のステージがアンロックされた！"
+  - key: IDS_TUTORIAL_SPIDER_LAIR_UNLOCK
+    text: スパイダーの巣がアンロックされた！10ステージをクリアしてもっといい戦利品をゲットしよう！
+  - key: IDS_TUTORIAL_GEMS_UPGRADE_SKILL
+    text: レベルの高いスキルアップグレードは、ジェムを使えばアンロックできる。
+  - key: IDS_DUNGEON_UNLOCK
+    text: レベル{0}が必要
+  - key: IDS_TOWER_UNLOCK
+    text: '{0}をクリア'
+  - key: IDS_BUTTON_LATER
+    text: 後で
+  - key: IDS_NAME_IAP_GEM_1
+    text: ジェムパック1
+  - key: IDS_NAME_IAP_GEM_2
+    text: ジェムパック2
+  - key: IDS_NAME_IAP_GEM_3
+    text: ジェムパック3
+  - key: IDS_NAME_IAP_GEM_4
+    text: ジェムパック4
+  - key: IDS_NAME_IAP_GEM_5
+    text: ジェムパック5
+  - key: IDS_NAME_IAP_GEM_6
+    text: ジェムパック6
+  - key: IDS_NAME_IAP_COIN_1
+    text: コインパック1
+  - key: IDS_NAME_IAP_COIN_2
+    text: コインパック2
+  - key: IDS_NAME_IAP_COIN_3
+    text: コインパック3
+  - key: IDS_NAME_IAP_COIN_4
+    text: コインパック4
+  - key: IDS_NAME_IAP_COIN_5
+    text: コインパック5
+  - key: IDS_NAME_IAP_COIN_6
+    text: コインパック6
+  - key: IDS_IAP_SELL_BONUS
+    text: ボーナス！
+  - key: IDS_WAVE_CLEARED
+    text: ステージ{0}クリア
+  - key: IDS_DAILY_DAY_MORE
+    text: '{0}日目以降'
+  - key: IDS_MULTI_WAIT_HOST
+    text: ホストがゲームを開始するのを待っています…
+  - key: IDS_SHOP_PACK_REAPER2_ELEMENT2_RAGE
+    text: 溶岩のパック
+  - key: IDS_SHOP_PACK_WARRIOR_4SA_ELEMENT3_RAGE
+    text: マイティーのパック
+  - key: IDS_SELECT_LEVEL
+    text: フロアを選択してください
+  - key: IDS_SELECT_ONSLAUGHT
+    text: ステージ難易度を選択してください
+  - key: IDS_FILTER_PACK
+    text: パック
+  - key: IDS_SHOP_PACK_SWORD_ELEMENT3_RAGE
+    text: 古代のパック
+  - key: IDS_NOTIFICATION
+    text: 通知：
+  - key: IDS_QUICK_JOIN
+    text: クイックプレイ
+  - key: IDS_GAMECENTER
+    text: Game Center
+  - key: IDS_REVIVE_BY_OTHER
+    text: チームメイトに蘇生されました！
+  - key: IDS_REVIVE_OTHER_SUCCESS
+    text: チームメイトを蘇生しました！
+  - key: IDS_REVIVE_OTHER_FAIL
+    text: チームメイトの蘇生に失敗しました。
+  - key: IDS_WARNING_NOT_ENOUGH_INVENTORY
+    text: インベントリの空きが少なくなってきています。全ての戦利品を集めることができないかもしれません。
+  - key: IDS_MULTI_INVITE
+    text: 友達からゲームの招待が届きました。招待を承認すると現在のゲームから退出します。
+  - key: IDS_GAMECENTER_ME
+    text: 自分
+  - key: IDS_GAMECENTER_READY
+    text: 準備完了
+  - key: IDS_GAMECENTER_WAITING_IN_LOBBY
+    text: 部屋作成の準備中…
+  - key: IDS_GAMECENTER_SELECT_TOWER
+    text: タワーを選択中
+  - key: IDS_GAMECENTER_SELECT_FLOOR
+    text: フロアを選択中
+  - key: IDS_GAMECENTER_CREATE_ROOM
+    text: 部屋を作成中
+  - key: IDS_GAMECENTER_WAITING_ROOM
+    text: 部屋で待機中
+  - key: IDS_GAMECENTER_HOST_MASSAGE
+    text: 部屋を作成して Game Center の友達とプレイしよう！
+  - key: IDS_GAMECENTER_GUEST_MASSAGE
+    text: ホストがゲームを作成するのを待っています
+  - key: IDS_LOADING_REMIND_13
+    text: チャージボタンを押し続けて最大チャージをゲット！
+  - key: IDS_BUFF_TITLE
+    text: 強化ポーションを使用する。
+  - key: IDS_BUFF_TIP
+    text: （各強化は現在のフロアのみ有効になります）
+  - key: IDS_BUFF_ATTACK_TIP
+    text: 攻撃力を{0}%増やす
+  - key: IDS_BUFF_DEFEND_TIP
+    text: 防御力を{0}%増やす
+  - key: IDS_BUFF_BUY
+    text: 購入&使用
+  - key: IDS_BUFF_USED
+    text: 有効
+  - key: IDS_BUTTON_SWITCH_HOST
+    text: ホストを変更
+  - key: IDS_YOU
+    text: あなた
+  - key: IDS_YOUR_FRIEND
+    text: チームメイト
+  - key: IDS_FRIEND_DEAD
+    text: チームメイトが死亡しました！蘇生しましょう！
+  - key: IDS_JOINING_ROOM
+    text: 部屋に参加中…
+  - key: IDS_FREE_IAP
+    text: '{0} 個分お得！'
+  - key: IDS_ELEMENT_UPGRADE_BEFORE
+    text: '[#ffaf00]合成 [#00ff00]{0} [#ffaf00]エレメントを使用して次のレベルの[#00ff00]{1} [#ffaf00]エレメントにする'
+  - key: IDS_ELEMENT_UPGRADE_SUCCESS
+    text: アップグレード成功です。エレメントのレベルが上がりました。
+  - key: IDS_ELEMENT_UPGRADE_FAIL
+    text: アップグレード失敗です。エレメントが粉々になりました。
+  - key: IDS_BUTTON_CONTINUE
+    text: 続ける
+  - key: IDS_GAMECENTER_CONNECTION_DISCONNECTED
+    text: GameCenterに繋がりません
+  - key: IDS_ANDROID_1
+    text: Glu クレジットが足りません。購入しますか？
+  - key: IDS_ANDROID_2
+    text: '{0} Glu クレジットを購入しますか？'
+  - key: IDS_ANDROID_3
+    text: Glu クレジットを使用すれば100%成功！
+  - key: IDS_ANDROID_4
+    text: エタニティーウォーリアー２ を評価していただければ無料で 5 Glu クレジットを贈呈！ありがとうございます！
+  - key: IDS_ANDROID_5
+    text: オプション
+  - key: IDS_ANDROID_6
+    text: Glu クレジットを使用すれば現在のレベルより高いレベルのスキルアップグレードをアンロックできる！
+  - key: IDS_ANDROID_7
+    text: Glu クレジットを使用すれば武器のアップグレードが100%の確率で成功！
+  - key: IDS_ANDROID_8
+    text: '{0} Glu クレジット'
+  - key: IDS_ANDROID_9
+    text: Glu クレジットパック 1
+  - key: IDS_ANDROID_10
+    text: Glu クレジットパック 2
+  - key: IDS_ANDROID_11
+    text: Glu クレジットパック 3
+  - key: IDS_ANDROID_12
+    text: 無料 Glu クレジット
+  - key: IDS_ANDROID_13
+    text: Gluクレジット贈呈!!!
+  - key: IDS_ANDROID_14
+    text: Glu クレジットバッグ
+  - key: IDS_ANDROID_15
+    text: '<GAME NAME>を\n評価して 5 Glu クレジット獲得！'
+  - key: IDS_ANDROID_16
+    text: Glu クレジットバッグを {0} 個集める
+  - key: IDS_ANDROID_17
+    text: Glu クレジットバッグを {0} 個集める
+  - key: IDS_ANDROID_18
+    text: Glu クレジット + {0}
+  - key: IDS_ANDROID_19
+    text: 新しいバージョンがあります！今すぐ Google Play からダウンロードしてください！
+  - key: IDS_ANDROID_20
+    text: 接続中。しばらくお待ちください…
+  - key: IDS_ANDROID_21
+    text: 購入は完了していません。
+  - key: IDS_ANDROID_22
+    text: 購入は完了していません。
+  - key: IDS_ANDROID_23
+    text: ≥≤$¥£€
+  - key: IDS_ANDROID_24
+    text: よろしければ私達を評価してください！
+  - key: IDS_ANDROID_25
+    text: 新しいバージョンがあります！今すぐ Amazon Market からダウンロードしてください！
+  - key: IDS_ANDROID_26
+    text: 通知
+  - key: IDS_ANDROID_27
+    text: '<GAME NAME>から重要なお知らせを受け取りますか？'
+  - key: IDS_ANDROID_28
+    text: いいえ
+  - key: IDS_ANDROID_29
+    text: ゲームを終了する
+  - key: IDS_ANDROID_30
+    text: 本当にゲームを終了しますか？
+  - key: IDS_ANDROID_31
+    text: 終了
+  - key: IDS_ANDROID_32
+    text: いいえ
+  - key: IDS_POPUP_FRIEND_QUIT_GAME
+    text: 友達がゲームを退出しました！
+  - key: IDS_ALL_LEVEL_CLEARED
+    text: クリア!
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_HALLOWEEN1
+    text: 灼熱の箒
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_HALLOWEEN2
+    text: 神秘のトライデント
+  - key: IDS_NAME_DAS_WARRIOR_12MM
+    text: パンプキンスマッシャー
+  - key: IDS_NAME_DAS_WARRIOR_13MM
+    text: 神秘のメイス
+  - key: IDS_NAME_ARMOR_DA_WARRIOR10
+    text: 神秘のアーム
+  - key: IDS_NAME_ARMOR_DB_WARRIOR10
+    text: 神秘の胸当
+  - key: IDS_NAME_ARMOR_DH_WARRIOR10
+    text: パンプキンヘルム
+  - key: IDS_NAME_ARMOR_DS_WARRIOR10
+    text: 神秘のショルダー
+  - key: IDS_NAME_ARMOR_DH_WARRIOR11
+    text: 戦士のサングラス
+  - key: IDS_JIANGNAN_STYLE_WEAPON_CONPARE
+    text: ダンススキルが発動
+  - key: IDS_JIANGNAN_STYLE_DESCRIPTION
+    text: 「戦士のサングラス」でダンス・ダンス・ダンス！
+  - key: IDS_BONUS_DOUBLE_COINS
+    text: コイン2倍
+  - key: IDS_BONUS_DOUBLE_COINS_CHOOSE_TOWER
+    text: どのステージでもコイン獲得量が二倍になる！
+  - key: IDS_NAME_ARMOR_DL_WARRIOR10
+    text: 神秘のレギンス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD_DRAGON_D
+    text: Dragon Slayer
+  - key: IDS_NAME_ELEMENT_DRAGON
+    text: Dragon Element
+  - key: IDS_DRAGON_TITTLE_0
+    text: 鱗を求める者
+  - key: IDS_DRAGON_TITTLE_1
+    text: 鱗を狩る者
+  - key: IDS_DRAGON_TITTLE_2
+    text: 鱗を滅す者
+  - key: IDS_DRAGON_TITTLE_3
+    text: 大蛇を求める者
+  - key: IDS_DRAGON_TITTLE_4
+    text: 大蛇を狩る者
+  - key: IDS_DRAGON_TITTLE_5
+    text: 大蛇を滅す者
+  - key: IDS_DRAGON_TITTLE_6
+    text: 竜を狩る者
+  - key: IDS_DRAGON_TITTLE_7
+    text: 竜を滅す者
+  - key: IDS_DRAGON_TITTLE_8
+    text: 竜を粉砕する者
+  - key: IDS_DRAGON_TITTLE_9
+    text: 竜を撃破する者
+  - key: IDS_DRAGON_POINT_TITLE
+    text: 名声値
+  - key: IDS_DRAGON_POINT_SUMMARY
+    text: '名声値:'
+  - key: IDS_DRAGON_LEVEL_INFO
+    text: ドラゴンの登場！Udar最強の敵を相手に戦え！竜の要素を集めて武器やアーマーセットをアップグレードしよう。ドラゴンを倒すと名声値を獲得。名声値が貯まるとタイトルと報酬を獲得できる。
+  - key: IDS_LOADING_REMIND_13
+    text: マルチプレイヤーモードでは名声値が増えます。
+  - key: IDS_LOADING_REMIND_14
+    text: ギアの最大値を確認できるようになりました。
+  - key: IDS_LOADING_REMIND_15
+    text: アップグレードをすると数値がどれほど上昇するか確認できるようになりました。
+  - key: IDS_MAP_TOWER5
+    text: ドラゴンのねぐら
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV1
+    text: グリーンドラゴン
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV2
+    text: ブルードラゴン
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV3
+    text: レッドドラゴン
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV4
+    text: ホワイトドラゴン
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV5
+    text: ブラックドラゴン
+  - key: IDS_DRAGON_FIGHT_WARNING_1
+    text: ドラゴンは守られている！すべてのクリスタルを破壊してエネルギー源を絶とう！
+  - key: IDS_DRAGON_FIGHT_WARNING_2
+    text: ドラゴンが弱っている！回復する前に攻撃しよう！
+  - key: IDS_DRAGON_FIGHT_WARNING_3
+    text: ドラゴンが戻ってくる前にすべてのモンスターを倒そう！
+  - key: IDS_DRAGON_FIGHT_WARNING_4
+    text: ドラゴンが戻ってきた！戦いの覚悟を決めろ！
+  - key: IDS_QUEST_KILL_DRAGON_1
+    text: グリーンドラゴンを倒す
+  - key: IDS_QUEST_KILL_DRAGON_2
+    text: ブルードラゴンを倒す
+  - key: IDS_QUEST_KILL_DRAGON_3
+    text: レッドドラゴンを倒す
+  - key: IDS_QUEST_KILL_DRAGON_4
+    text: ホワイトドラゴンを倒す
+  - key: IDS_QUEST_KILL_DRAGON_5
+    text: ブラックドラゴンを倒す
+  - key: IDS_NAME_ARMOR_DH_WARRIOR11_70
+    text: 大蛇殺しのヘルム
+  - key: IDS_NAME_ARMOR_DS_WARRIOR11
+    text: 大蛇殺しのショルダー
+  - key: IDS_NAME_ARMOR_DB_WARRIOR11
+    text: 大蛇殺しのベルト
+  - key: IDS_NAME_ARMOR_DA_WARRIOR11
+    text: 大蛇殺しのアーム
+  - key: IDS_NAME_ARMOR_DL_WARRIOR11
+    text: 大蛇殺しのレギンス
+  - key: IDS_NAME_DAS_WARRIOR_13SS
+    text: ドラゴンブレーカー
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_DRAGON_AXE1
+    text: ドラゴン殺し
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_12_XMAS
+    text: ウィンターハット
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_XMAS_AXE1
+    text: キャンディクラッシャー
+  - key: IDS_NAME_DAS_WARRIOR_14rr
+    text: ヘルズベル
+  - key: IDS_RENOWN_UNLOCK_TITLE
+    text: 新しいタイトルをアンロック！
+  - key: IDS_RENOWN_UNLOCK_DESCRIPTION
+    text: 名声値が貯まったため、新しいタイトルと報酬を受け取れます！
+  - key: IDS_RENOWN_CURRENT
+    text: '現在の名声値:'
+  - key: IDS_MAX
+    text: 最大
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE8
+    text: 忘却のアックス
+  - key: IDS_NAME_DAS_WARRIOR_12SS
+    text: 忘却のブレード
+  - key: IDS_SHOP_DRAGON_WEAPON_UNLOCK
+    text: '{0} \nを倒す'
+  - key: IDS_RECOMMEND_ARMOR
+    text: 推奨アーマー
+  - key: IDS_RECOMMEND_WEAPON_ENTER_STAGE
+    text: もっと強力な武器を手に入れて敵をなぎ倒せ！
+  - key: IDS_RECOMMEND_ARMOR_LEAVE_STAGE
+    text: 新アーマーを手に入れて防御を固めろ！
+  - key: IDS_RECOMMEND_HP_LEAVE_STAGE
+    text: 緊急時は回復ポーションが役に立つぞ！
+  - key: IDS_RECOMMEND_RP_LEAVE_STAGE
+    text: 憤怒ポーションをたくさん持つとバトルが有利に！
+  - key: IDS_UPGRADE_ELEMENT_FREE
+    text: '& 要素はいらない'
+  - key: IDS_UPGRADE_ALL
+    text: 全てアップグレード
+  - key: IDS_RECOMMEND_USE_HC_UPGRADE
+    text: ジェムを使えばエレメントなしでもアップグレードが100%の確率で成功！
+  - key: IDS_THANK_FOR_PAYING
+    text: ご購入ありがとうございます！
+  - key: IDS_THANK_INTRODUCTION_FANCY_HAT
+    text: スペシャルヘルメットを試してみよう！バトル中に無料で1回蘇生できるぞ！
+  - key: IDS_INTRODUCTION_FANCY_HAT
+    text: 1バトルにつき1回、致命的な攻撃を受けても体力を自動的に10%回復します
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_13_FANCY_HAT
+    text: 忍耐のヘルム
+  - key: IDS_CHEST_KEY
+    text: 宝箱のカギ
+  - key: IDS_CHEST_TUTORIAL
+    text: カギがかかった宝箱を開けよう！
+  - key: IDS_NAME_IAP_SPECIAL1
+    text: 特別ジェムパック 1
+  - key: IDS_NAME_IAP_SPECIAL2
+    text: 特別ジェムパック 2
+  - key: IDS_NAME_IAP_SPECIAL3
+    text: 特別ジェムパック 3
+  - key: IDS_NAME_IAP_SPECIAL4
+    text: 特別ジェムパック 4
+  - key: IDS_NAME_IAP_SPECIAL5
+    text: 特別ジェムパック 5
+  - key: IDS_PRIVACY_BUTTON
+    text: プライバシー/利用規約
+  - key: IDS_GIFT_POPUP_TEXT
+    text: ギフトを受け取りました：
+  - key: IDS_IAP_CARD_GIFT
+    text: "フリー\nギフト"
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_FANCY_HAT_GENERAL
+    text: ジェネラルヘルム
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_FANCY_HAT_JINGU
+    text: ゴールドサークレット
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_FANCY_HAT_WHITEHAIR
+    text: 銀髪
+  - key: IDS_INFO_FANCYHAT_WHITEHAIR
+    text: 回復の祭壇を使うと憤怒を50%回復
+  - key: IDS_INFO_FANCYHAT_JINGU
+    text: 憤怒全体が30%増加
+  - key: IDS_INFO_FANCYHAT_GENERAL
+    text: クリティカルダメージのたびに憤怒+1
+  - key: IDS_RECOMMEND_IAP_POPUP_TIME_LIMIT
+    text: 1回限定！今ジェムを購入すると無料で20%増量！
+  - key: IDS_QUEST_FINISH_FLOOR5
+    text: 忘れ去られた墓場をクリアする
+  - key: IDS_QUEST_FINISH_HINT
+    text: '{0}個のクエストをクリアしています'
+  - key: IDS_UPGRADE_RATE_LOW
+    text: .
+  - key: IDS_UPGRADE_RATE_FULL
+    text: .
+  - key: IDS_UPGRADE_RATE_ALL
+    text: .
+  - key: IDS_UPGRADE_ELEMENT_PROMPT
+    text: あと{0}エレメント必要です
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_DRAGON_SPEAR
+    text: ドラゴンスピア
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SNAKE_SPEAR
+    text: スネークスピア
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SNAKE_SWORD
+    text: パイソンソード
+  - key: IDS_NAME_IAP_SPECIAL6
+    text: 特別ジェムパック 6
+  - key: IDS_NAME_IAP_SPECIAL7
+    text: 特別ジェムパック 7
+  - key: IDS_NAME_IAP_SPECIAL8
+    text: 特別ジェムパック 8
+  - key: IDS_NAME_BOSS_RUSH_WAVE_START
+    text: ステージ {0} スタート
+  - key: IDS_NAME_BOSS_RUSH_REWARD
+    text: 報酬：
+  - key: IDS_NAME_BOSS_RUSH_REMAIN
+    text: '挑戦回数:'
+  - key: IDS_NAME_BOSS_RUSH_DESCRIPTION
+    text: 真の戦士を試す究極の試練！各フロアのチャレンジをクリアして、豪華報酬を手にしよう！各フロアは 1 日に2回まで挑戦することができます。
+  - key: IDS_NAME_BOSS_RUSH_TIMER
+    text: 'ステージの残り時間:'
+  - key: IDS_NAME_BOSS_RUSH_TIME_OVER
+    text: 時間切れ！
+  - key: IDS_NAME_BOSS_RUSH_LOOT
+    text: '失ってしまうアイテム:'
+  - key: IDS_NAME_BOSS_RUSH_ADD_TIME
+    text: 時間追加
+  - key: IDS_NAME_SETTING_EQUIPMENT_DISPLAY
+    text: 性能が低い装備を表示/非表示：
+  - key: IDS_NAME_ARMOR_DS_WARRIOR12
+    text: 将軍のショルダー
+  - key: IDS_NAME_ARMOR_DB_WARRIOR12
+    text: 将軍のベルト
+  - key: IDS_NAME_ARMOR_DA_WARRIOR12
+    text: 将軍のアーム
+  - key: IDS_NAME_ARMOR_DL_WARRIOR12
+    text: 将軍のレギンス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_12
+    text: 将軍のスピア
+  - key: IDS_LOADING_REMIND_16
+    text: ボスラッシュモードに挑戦して、毎日ボーナスをゲット！
+  - key: IDS_ARENA_FLOOR1
+    text: ボスラッシュ 1
+  - key: IDS_ARENA_FLOOR2
+    text: ボスラッシュ 2
+  - key: IDS_ARENA_FLOOR3
+    text: ボスラッシュ 3
+  - key: IDS_ARENA_FLOOR4
+    text: ボスラッシュ 4
+  - key: IDS_MBOX_NAME
+    text: ミステリーボックス
+  - key: IDS_MBOX_DESCRIPTION
+    text: '当たるアイテム:'
+  - key: IDS_SHOP_AD_WARRIOR_AXE_MBOX_P_80
+    text: ミステリーアックス
+  - key: IDS_SHOP_DA_WARRIOR_MBOX_P_80
+    text: ミステリーアーム
+  - key: IDS_SHOP_DB_WARRIOR_MBOX_P_80
+    text: ミステリーベルト
+  - key: IDS_SHOP_DH_WARRIOR_MBOX_P_80
+    text: ミステリーヘルム
+  - key: IDS_SHOP_DL_WARRIOR_MBOX_P_80
+    text: ミステリーレギンス
+  - key: IDS_SHOP_DS_WARRIOR_MBOX_P_80
+    text: ミステリーショルダー
+  - key: IDS_MBOX_IAP_HC
+    text: .
+  - key: IDS_MBOX_IAP_SC
+    text: .
+  - key: IDS_MBOX_OPEN1
+    text: 開封 x1
+  - key: IDS_MBOX_OPEN5
+    text: 開封 x3
+  - key: IDS_DAILY_QUEST
+    text: デリー
+  - key: IDS_MBOX_WAITING
+    text: 開封中..
+  - key: IDS_REWARD_BOSS_RUSH
+    text: 報酬
+  - key: IDS_EXP
+    text: 経験値
+  - key: IDS_MBOX_NAME_2
+    text: .
+  - key: IDS_QUEST_FLOOR_CLEAR_BOSS_RUSH
+    text: フロアを{0}回クリアする (ボスラッシュ)
+  - key: IDS_NAME_COINS_PROMOTION
+    text: コイン
+  - key: IDS_BUTTON_STORY
+    text: シングルプレイ
+  - key: IDS_BUTTON_BATTLE
+    text: マルチプレイ
+  - key: IDS_MBOX_GIVE_UP_INFO
+    text: ' 報酬を返還し、ジェム{0}個でもう一度報酬を獲得しますか？それとも、このままにしますか？'
+  - key: IDS_MBOX_GIVE_UP
+    text: "報酬をもう一度獲得: \n- ジェム{0}個"
+  - key: IDS_MBOX_GET_REWARD
+    text: アイテム確定
+  - key: IDS_MBOX_OFF
+    text: "50%\nオフ"
+  - key: IDS_MBOX_GET_REWARD_INFO
+    text: 今回のアイテム
+  - key: IDS_RECOMMENDED_LEVEL
+    text: '推奨レベル: {0}以上'
+  - key: IDS_LEVEL_SELECT_NORMAL_MODE_NAME
+    text: ノーマルモード
+  - key: IDS_LEVEL_SELECT_HARD_MODE_NAME
+    text: ハードモード
+  - key: IDS_LEVEL_SELECT_SWITCH_MODE
+    text: ハード
+  - key: IDS_LEVEL_SELECT_SWITCH_MODE_NORMAL
+    text: ノーマル
+  - key: IDS_LEVEL_SELECT_MULTIPLE_COINS
+    text: '{0}%コイン'
+  - key: IDS_LEVEL_SELECT_MULTIPLE_EXP
+    text: '{0}%経験値'
+  - key: IDS_LEVEL_SELECT_MULTIPLE_RENOWN
+    text: '{0}%名声'
+  - key: IDS_LEVEL_SELECT_MULTIPLE_GEMS
+    text: '{0}%ジェム'
+  - key: IDS_NAME_ARMOR_DA_WARRIOR18
+    text: 魔王のアーム
+  - key: IDS_NAME_ARMOR_DB_WARRIOR18
+    text: 魔王のベルト
+  - key: IDS_NAME_ARMOR_DH_WARRIOR18
+    text: 魔王のヘルム
+  - key: IDS_NAME_ARMOR_DL_WARRIOR18
+    text: 魔王のレギンズ
+  - key: IDS_NAME_ARMOR_DS_WARRIOR18
+    text: 魔王のショルダー
+  - key: IDS_QUEST_FINISH_FLOOR_HARD1
+    text: ゾンビの塔（ハード）をクリアする
+  - key: IDS_QUEST_FINISH_FLOOR_HARD2
+    text: 凍える避難者（ハード）をクリアする
+  - key: IDS_QUEST_FINISH_FLOOR_HARD3
+    text: スパイダーの巣（ハード）をクリアする
+  - key: IDS_QUEST_FINISH_FLOOR_HARD4
+    text: 地獄の業火（ハード）をクリアする
+  - key: IDS_QUEST_FINISH_FLOOR_HARD5
+    text: 忘れ去られた墓場（ハード）をクリアする
+  - key: IDS_QUEST_FLOOR_CLEAR_HARD
+    text: '{0}回フロアをクリアする（ハードモード）'
+  - key: IDS_HARD_MODE_UNLOCK
+    text: ハードモードがアンロックされました！
+  - key: IDS_RECOMMENDED_LEVEL_IN_DUNGEON
+    text: "推奨\nレベル{0}以上"
+  - key: IDS_AIRPLAY_DIRECTION_KEY
+    text: メニューをスクロール
+  - key: IDS_AIRPLAY_CONFIRM_KEY
+    text: 決定
+  - key: IDS_IAP_CARD_AMOUNT_HC
+    text: 合計：{0} ジェム
+  - key: IDS_IAP_CARD_AMOUNT_SC
+    text: 合計：{0} コイン
+  - key: IDS_CH
+    text: 中国
+  - key: IDS_SERVER_IN_MAINTENANCE
+    text: "Server in\nMaintenance"
+  - key: IDS_PVP_PERSONAL_RANK
+    text: ランキング表
+  - key: IDS_PVP_PERSONAL_RANK_POINTS
+    text: バトルポイント
+  - key: IDS_PERSONAL_POWER_POINTS
+    text: パワー評価
+  - key: IDS_PVP_REWARD_10_TIMES
+    text: 今日の報酬
+  - key: IDS_PVP_BATTLE_TIMES
+    text: 合計マルチプレイ数
+  - key: IDS_PVP_WINNING_RATE
+    text: 勝率
+  - key: IDS_PVP_BATTLE_START
+    text: バトル
+  - key: IDS_PVP_LOBBY
+    text: トーナメント
+  - key: IDS_PVP_PERSONAL_RANK_CHECK
+    text: 見る
+  - key: IDS_PVP_GET_DAILY_REWARD
+    text: 今日の報酬を獲得
+  - key: IDS_PVP_CANCEL
+    text: キャンセル
+  - key: IDS_PVP_CONNECTING
+    text: 接続中..
+  - key: IDS_PVP_SEARCHING
+    text: 検出中..
+  - key: IDS_PVP_ROTTEN_POPUP
+    text: ようこそ！今日のバトルポイントをどうぞ！
+  - key: IDS_POPUP_FREEGEMS
+    text: フリージェムをゲット！
+  - key: IDS_BUTTON_OFFERS
+    text: 特別オファー
+  - key: IDS_BUTTON_VIDEOS
+    text: ビデオを見る
+  - key: IDS_PVP_ADD_ENERGY
+    text: +
+  - key: IDS_PVP_BATTLE_ENERGY
+    text: バトルエネルギー
+  - key: IDS_PVP_ONE_ON_ONE
+    text: 1対1
+  - key: IDS_PVP_LAST_WEEK
+    text: 先週
+  - key: IDS_PVP_THIS_WEEK
+    text: 今週
+  - key: IDS_PVP_TOP_REWARD
+    text: トップ賞
+  - key: IDS_PVP_RESET_TIME
+    text: 'トーナメント終了まで:'
+  - key: IDS_PVP_RANKING
+    text: ランク
+  - key: IDS_PVP_RANK_REWARD
+    text: 報酬
+  - key: IDS_PVP_MELEE4
+    text: 戦闘
+  - key: IDS_PVP_SERVER_DOWN
+    text: サーバーメンテナンス中です。
+  - key: IDS_PVP_NAME
+    text: 名前
+  - key: IDS_PVP_COUNT_DOWN_H_M
+    text: '{0:D2}時間 :{1:D2}分'
+  - key: IDS_PVP_COUNT_DOWN_M_S
+    text: '{0:D2}分 :{1:D2}秒'
+  - key: IDS_PVP_RANK_PERSENT
+    text: '#(トップ{0}%)'
+  - key: IDS_PVP_REWARD_VALUE100
+    text: トップ{0}位は{1}-{2}ジェム獲得
+  - key: IDS_PVP_REWARD_VALUE30
+    text: トップ{0}%は{1}ジェム獲得
+  - key: IDS_PLAYER_NAME_GC_LOGIN
+    text: マルチプレイランキング表を使用するにはGame Centerアカウントにログインしてください
+  - key: IDS_PLAYER_NAME_GC_USED
+    text: 登録したGame Centerアカウントと異なります。アカウントを変更して、もう一度お試しください。
+  - key: IDS_PLAYER_NAME_GC_CONFIRM
+    text: 現在使用中のGame Centerアカウントは、マルチプレイランキング用として継続的に使われます。よろしいですか？
+  - key: IDS_PVP_DAILY_REWARD_POPUP
+    text: おかえりなさい！今日の報酬として50バトルポイントをプレゼント！
+  - key: IDS_PVP_RANK_REWARD_POPUP
+    text: '前回トーナメントの報酬をどうぞ:'
+  - key: IDS_PVP_ADD_ENERGY_POPUP
+    text: バトルエネルギーを{0}ジェムで補充しますか？
+  - key: IDS_PVP_LOBBY_CONNECTING
+    text: ロビーに接続中
+  - key: IDS_PVP_GET_RANK
+    text: ランキング情報を取得中
+  - key: IDS_PVP_GET_PLAYER_INFO
+    text: プレイヤー情報を取得中
+  - key: IDS_PVP_GET_REWARD
+    text: 獲得
+  - key: IDS_PVP_NEXT_LEVEL
+    text: 次のレベル
+  - key: IDS_PVP_BATTLE_TIMES_REWARD
+    text: バトル回数報酬
+  - key: IDS_PVP_TOURNAMENT_END
+    text: トーナメントは終了しました
+  - key: IDS_PVP_TIMES
+    text: '{0}バトル'
+  - key: IDS_PVP_COME_AG
+    text: 明日公開
+  - key: IDS_PVP_SUMMARY_ROUND
+    text: ラウンド{0}
+  - key: IDS_PVP_SUMMARY_ROUND_FINISH
+    text: ラウンド{0}終了！
+  - key: IDS_PVPSUMMWIN
+    text: 勝利
+  - key: IDS_PVPSUMMLOSE
+    text: 敗北
+  - key: IDS_PVPSUMMDRAW
+    text: 引き分け
+  - key: IDS_PVPSUMMTITLE
+    text: 結果
+  - key: IDS_PVPSUMMRETURN
+    text: 続ける
+  - key: IDS_PVPSUMMNOTAVAILABLE
+    text: 利用できません
+  - key: IDS_PVPSUMMBATTLEFINISHED
+    text: バトル終了！
+  - key: IDS_PVPSUMMLBLRANKSCORE
+    text: バトルポイント
+  - key: IDS_PVPSUMMLBLRANKSCORECHANGE
+    text: ポイント
+  - key: IDS_PVPSUMMLBLPOWERSCORE
+    text: パワー評価
+  - key: IDS_PVPSUMMBANNERSTART
+    text: バトル開始！
+  - key: IDS_PVPSUMMBANNEREND
+    text: バトル終了！
+  - key: IDS_PVP_TOP_REWARD_30
+    text: トップ{0}%
+  - key: IDS_PVP_PRACTICE_LOBBY
+    text: 練習
+  - key: IDS_PVP_PRACTICE_HINT_NOGC
+    text: Game Centerにログインしてトーナメントに参加！豪華な報酬を獲得しよう！
+  - key: IDS_PVP_PRACTICE_HINT_JB
+    text: ジェイルブレイクデバイスは練習ゲームのみ参加できます
+  - key: IDS_PVP_PRACTICE_HINT_GC
+    text: 週間トーナメントに参加して豪華な報酬やジェムを獲得しよう！
+  - key: IDS_PVP_GC_INVITE
+    text: 友達に挑戦
+  - key: IDS_PVP_NO_ENERGY
+    text: バトルエネルギーが足りません
+  - key: IDS_YOUR_OPPONENT
+    text: 対戦相手
+  - key: IDS_BUFF_ADD_HP
+    text: 体力が即座に回復する
+  - key: IDS_BUFF_ADD_RP
+    text: 憤怒が即座に回復する
+  - key: IDS_BUFF_ADD_ATT
+    text: 攻撃力が一時的に増す
+  - key: IDS_BUFF_ADD_DEF
+    text: 防御力が一時的に増す
+  - key: IDS_BUFF_DE_ATT
+    text: 攻撃力が一時的に減る
+  - key: IDS_BUFF_DE_DEF
+    text: 防御力が一時的に減る
+  - key: IDS_BUFF_DE_SPEED
+    text: 移動速度が一時的に遅くなる
+  - key: IDS_BUFF_FAST
+    text: 移動速度が一時的に速くなる
+  - key: IDS_BUFF_FIRE
+    text: 時間とともにファイアダメージを起こす
+  - key: IDS_BUFF_ADD_HP_DUR
+    text: 時間とともに体力が回復する
+  - key: IDS_BUFF_ADD_RP_DUR
+    text: 時間とともに憤怒が回復する
+  - key: IDS_BUFF_DE_RP_DUR
+    text: 時間とともに憤怒が減る
+  - key: IDS_BUFF_ICE
+    text: 一時的に自分の位置で凍結する
+  - key: IDS_BUFF_AVATAR
+    text: 一時的に強くなります
+  - key: IDS_POPUP_MAINMENUPVP
+    text: ゲームをやめるとバトルが終了し、バトルポイントも失います。本当にゲームをやめますか？
+  - key: IDS_POPUP_MAINMENUPVE
+    text: 本当に諦めますか? 集めた全ての戦利品を失います。
+  - key: IDS_NAME_ARMOR_DH_WARRIOR1_FANCYHAT
+    text: チャンピオンのヘルム1
+  - key: IDS_NAME_ARMOR_DH_WARRIOR2_FANCYHAT
+    text: チャンピオンのヘルム2
+  - key: IDS_NAME_ARMOR_DH_WARRIOR3_FANCYHAT
+    text: チャンピオンのヘルム3
+  - key: IDS_NAME_ARMOR_DH_WARRIOR4_FANCYHAT
+    text: チャンピオンのヘルム4
+  - key: IDS_NAME_ARMOR_DH_WARRIOR6_FANCYHAT
+    text: チャンピオンのヘルム5
+  - key: IDS_NAME_ARMOR_DH_WARRIOR7_FANCYHAT
+    text: チャンピオンのヘルム6
+  - key: IDS_NAME_ARMOR_DH_WARRIOR8_FANCYHAT
+    text: チャンピオンのヘルム7
+  - key: IDS_NAME_ARMOR_DH_WARRIOR18_FANCYHAT
+    text: チャンピオンのヘルム8
+  - key: IDS_PVP_UNLOCK_GC
+    text: オンラインレコードからGame Centerアカウントを解除しますか？
+  - key: IDS_PVP_UNLOCK_GC_BUTTON
+    text: Game Center IDを解除
+  - key: IDS_PVP_DAILY_REWARD10_TIMES
+    text: バトル
+  - key: IDS_PVP_GC_LOBBY
+    text: ' (PVP)'
+  - key: IDS_PVP_TOURNAMENT_START
+    text: トーナメントまで：
+  - key: IDS_PVP_RANK_REWARD_POPUP_TITTLE
+    text: おめでとうございます！
+  - key: IDS_PVP_RANK_REWARD_POPUP_CONTENT
+    text: ランキング表で#{0}位になりました！
+  - key: IDS_PVP_GC_UNBIND_SUCCESS
+    text: 解除が完了しました！
+  - key: IDS_PVP_PRACTICE_QUIT_POPUP
+    text: ゲームをやめるとバトルが終了します。本当にゲームをやめますか？
+  - key: IDS_BUFF_ADD_HP_IG
+    text: '[#7fff00]体力回復[#ffffff]効果を得た！'
+  - key: IDS_BUFF_ADD_RP_IG
+    text: '[#7fff00]憤怒回復[#ffffff]効果を得た！'
+  - key: IDS_BUFF_ADD_ATT_IG
+    text: '[#7fff00]攻撃力増加[#ffffff]効果を得た！'
+  - key: IDS_BUFF_ADD_DEF_IG
+    text: '[#7fff00]防御力増加[#ffffff]効果を得た！'
+  - key: IDS_BUFF_DE_ATT_IG
+    text: '[#ff0000]攻撃力減少[#ffffff]効果を得た！'
+  - key: IDS_BUFF_DE_DEF_IG
+    text: '[#ff0000]防御力減少[#ffffff]効果を得た！'
+  - key: IDS_BUFF_DE_SPEED_IG
+    text: '[#ff0000]スローダウン[#ffffff]効果を得た！'
+  - key: IDS_BUFF_FAST_IG
+    text: '[#7fff00]スピードアップ[#ffffff]効果を得た！'
+  - key: IDS_BUFF_FIRE_IG
+    text: '[#ff0000]オンファイア[#ffffff]効果を得た！'
+  - key: IDS_BUFF_ADD_HP_DUR_IG
+    text: '[#7fff00]HPの泉[#ffffff]効果を得た！'
+  - key: IDS_BUFF_ADD_RP_DUR_IG
+    text: '[#7fff00]憤怒の泉[#ffffff]効果を得た！'
+  - key: IDS_BUFF_ICE_IG
+    text: '[#ff0000]フローズン[#ffffff]効果を得た！'
+  - key: IDS_BUFF_AVATAR_IG
+    text: '[#7fff00]ジャイアント[#ffffff]効果を得た！'
+  - key: IDS_PVP_SERVER_UNABLE
+    text: トーナメントサーバーに接続できませんでした。後でもう一度お試しください。
+  - key: IDS_RANK_BATTLE_TIMES
+    text: 今日のバトル数：
+  - key: IDS_RANK_BATTLE_TOTAL
+    text: 総バトル数：
+  - key: IDS_RANK_BATTLES_DES
+    text: もっとバトルに参加してバトル報酬を獲得しよう！
+  - key: IDS_PVP_DAILY_REWARD_NEXT_LEVEL
+    text: 次の報酬までのバトル数：
+  - key: IDS_PVP_DAILY_REWARD_NEXT_REWARD
+    text: 次のレベルでの報酬：
+  - key: IDS_PVP_RANK_REWARD_BTN
+    text: 賞を受け取る
+  - key: IDS_PVP_GC_NAME_ERROR
+    text: 名前を取得できません
+  - key: IDS_PVPLOADTUTORIAL
+    text: "ドッジスキルはどんな攻撃も回避できる。\n体力がすぐに減ってしまわないよう、上手に使おう。"
+  - key: IDS_USER_ID
+    text: 'ID:'
+  - key: IDS_PVPSUMMWIN_INGAME
+    text: 勝利
+  - key: IDS_PVPSUMMLOSE_INGAME
+    text: 敗北
+  - key: IDS_PVP_SUMMARY_ROUND_INGAME
+    text: ラウンド{0}
+  - key: IDS_PVP_RANK_TOTAL
+    text: トータルランク
+  - key: IDS_PVP_RANK_MBOX_FREE
+    text: フリースピン{0}回
+  - key: IDS_PVP_RANK_MBOX_FREE_POPUP
+    text: フリースピン{0}回
+  - key: IDS_MBOX_FREE_BUTTON_LEFT
+    text: 残り{0}回
+  - key: IDS_MBOX_FREE_BUTTON_FREE
+    text: フリースピン
+  - key: IDS_PVP_VERSION_UPDATE
+    text: PVPをプレイするには、最新バージョンへのアップデートが必要です。
+  - key: IDS_ICLOUD_LOAD_CD
+    text: 一度データをロードすると、次にロードするまで{0}時間お待ちいただく必要があります。
+  - key: IDS_BUTTON_MATCH
+    text: マッチ
+  - key: IDS_PVP_TOTAL_REQUIRE
+    text: '必要:'
+  - key: IDS_PVE_LOBBY_MATCH_INTRO
+    text: レベルが離れているプレイヤーとマッチすることはできません
+  - key: IDS_PVP_GET_ALLTIMEREWARD
+    text: 報酬を取得中…
+  - key: IDS_PVP_RECEIVED_ALLTIMEREWARD
+    text: 報酬を受け取りました
+  - key: IDS_PVP_GETFAILED_ALLTIMEREWARD
+    text: 報酬の取得に失敗しました
+  - key: IDS_PVPSUMMLBLSTREAKBONUS
+    text: 連勝ボーナス
+  - key: IDS_PVPSTREAKCOUNT
+    text: '連勝記録: {0}'
+  - key: IDS_DATA_INVALID_POPUP
+    text: キャラクターデータに問題が発生しました。
+  - key: IDS_LOADING_POWER_RATING
+    text: 「パワー評価」は、経験値、スキルレベル、総装備力を元に決定されます。
+  - key: IDS_PVP_PERSONAL_RANK_LOBBY
+    text: ランキング表
+  - key: IDS_PVP_GETSERVERDATA
+    text: 接続中。しばらくお待ちください…
+  - key: IDS_GET_SERVER_TIME_ERROR
+    text: この機能はインターネット接続が必要です。
+  - key: IDS_HC_FULL
+    text: ジェムの所持量が上限に達しています！ショップで新たな武器を購入したり、ギアをアップグレードしてみましょう。
+  - key: IDS_NAME_ARMOR_DA_WARRIOR16
+    text: 肉屋のアーム
+  - key: IDS_NAME_ARMOR_DB_WARRIOR16
+    text: 肉屋のベルト
+  - key: IDS_NAME_ARMOR_DH_WARRIOR16
+    text: 肉屋のヘルム
+  - key: IDS_NAME_ARMOR_DL_WARRIOR16
+    text: 肉屋のレギンス
+  - key: IDS_NAME_ARMOR_DS_WARRIOR16
+    text: 肉屋のショルダー
+  - key: IDS_NAME_WEAPON_DAS_WARRIOR16
+    text: 絶縁のソード
+  - key: IDS_NAME_WEAPON_AD_WARRIOR16
+    text: 首斬のアックス
+  - key: IDS_SHOP_PVPITEM_UNLOCK
+    text: "マルチプレイに参加して\nアンロック: {0}"
+  - key: IDS_INTRODUCTION_PVP_DAMAGE
+    text: マルチプレイ戦での合計ダメージを15%増やします。
+  - key: IDS_INTRODUCTION_PVP_DEFENSE
+    text: マルチプレイ対戦相手の合計ダメージを3%減らします。
+  - key: IDS_SHOP_PVP_INFO
+    text:
+  - key: IDS_NAME_ARMOR_DA_WARRIOR17
+    text: 新・神秘のアーム
+  - key: IDS_NAME_ARMOR_DB_WARRIOR17
+    text: 新・神秘の胸当
+  - key: IDS_NAME_ARMOR_DH_WARRIOR17
+    text: 新･パンプキンヘルム
+  - key: IDS_NAME_ARMOR_DS_WARRIOR17
+    text: 新･神秘のショルダー
+  - key: IDS_NAME_ARMOR_DL_WARRIOR17
+    text: 新･神秘のレギンス
+  - key: IDS_NAME_DAS_WARRIOR_12MM_76
+    text: 新･パンプキンスマッシャー
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_HALLOWEEN1_76
+    text: 新･灼熱の箒
+  - key: IDS_NAME_DAS_WARRIOR_13MM_76
+    text: 新･神秘のメイス
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_HALLOWEEN2_76
+    text: 新･神秘のトライデント
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT1
+    text: チャンピオンのショルダー1
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT2
+    text: チャンピオンのショルダー2
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT3
+    text: チャンピオンのショルダー3
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT4
+    text: チャンピオンのショルダー4
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT5
+    text: チャンピオンのショルダー5
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT6
+    text: チャンピオンのショルダー6
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT7
+    text: チャンピオンのショルダー7
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT8
+    text: チャンピオンのショルダー8
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT9
+    text: チャンピオンのショルダー9
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT10
+    text: チャンピオンのショルダー10
+  - key: IDS_SALES_PACK_HC_FREE_SPINS1
+    text: 1
+  - key: IDS_SALES_PACK_HC_FREE_SPINS2
+    text: 2
+  - key: IDS_SALES_PACK_HC_FREE_SPINS3
+    text: 3
+  - key: IDS_SALES_PACK_HC_FREE_SPINS4
+    text: 4
+  - key: IDS_SALES_PACK_HC_FREE_SPINS5
+    text: 5
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE1
+    text: モーラーのアックス
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE2
+    text: ブラッドウィングのアックス
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE3
+    text: オーシャングレイブ
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE4
+    text: スパイクトライデント
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE5
+    text: スクリームサイ
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS1
+    text: スカイスプリットブレード
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS2
+    text: アーススプリットブレード
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS3
+    text: ライテスブレード
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS4
+    text: アビスブレード
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS5
+    text: エンジェルブレード
+  - key: IDS_PROMOTION_IAP_SPECIAL_EVENT
+    text: "あなたにだけの特別セール！ジェムパックを購入して追加\n無料ミステリーボックス・スピンで好スタートを切ろう！期間限定。"
+  - key: IDS_PROMOTION_IAP
+    text: "期間限定特別セール！ジェムパックを購入して\n無料ミステリーボックス･スピンをゲット！"
+  - key: IDS_PROMOTION_IAP_FREE_SPIN_RECEIVE
+    text: '{0}無料スピンを獲得！'
+  - key: IDS_PROMOTION_IAP_FREE_SPIN_ACTIVE
+    text: "メインメニューに行って、\n特別セールをチェックしよう！"
+  - key: IDS_TUTORIAL_MOVE_FORWARD_CONTROLER
+    text: 方向キーを使い進む
+  - key: IDS_TUTORIAL_USE_SKILL_CONTROLER
+    text: (B)ボタンを長押しでダッシュスキルを使う
+  - key: IDS_TUTORIAL_CLEAR_YOUR_WAY_CONTROLER
+    text: (X)ボタンを長押しで振りかざす
+  - key: IDS_TUTORIAL_OPEN_INVENTORY_CONTROLER
+    text: (A):インベントリを開いて装備を見る
+  - key: IDS_TUTORIAL_UPGRADE_YOUR_WEAPON_CONTROLER
+    text: (A):武器をアップグレードして強化する
+  - key: IDS_BUTTON_BUY_HEALTH_POTION_CONTROLER
+    text: (A):ポーションを購入
+  - key: IDS_RAGE_TIP_CONTROLER
+    text: (L):憤怒ポーションを使い憤怒を回復
+  - key: IDS_HP_TIP_CONTROLER
+    text: (R):HPポーションを使い体力を回復
+  - key: IDS_TUTORIAL_USE_BLOCK_CONTROLER
+    text: (A):タイミングよく敵の攻撃を避ける
+  - key: IDS_TUTORIAL_USE_CHARGE_CONTROLER
+    text: (Y)ボタンを長押しでチャージスキルを使う
+  - key: IDS_CONTROLLER_BUTTON_DIRECTION_KEY
+    text: 移動
+  - key: IDS_CONTROLLER_BUTTON_LEFT_KEY
+    text: 憤慨ポーション
+  - key: IDS_CONTROLLER_BUTTON_RIGHT_KEY_PVE
+    text: HPポーション
+  - key: IDS_CONTROLLER_BUTTON_RIGHT_KEY_PVP
+    text: ドッジ
+  - key: IDS_CONTROLLER_BUTTON_PAUSE_KEY
+    text: ポーズ
+  - key: IDS_CONTROLLER_BUTTON_A_KEY
+    text: 防御
+  - key: IDS_CONTROLLER_BUTTON_B_KEY
+    text: ダッシュ
+  - key: IDS_CONTROLLER_BUTTON_X_KEY
+    text: 攻撃
+  - key: IDS_CONTROLLER_BUTTON_Y_KEY
+    text: チャージ
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_12_XMAS_76
+    text: 新･ウィンターハット
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_XMAS_AXE1_76
+    text: 新･キャンディクラッシャー
+  - key: IDS_NAME_DAS_WARRIOR_14rr_76
+    text: 新・ヘルズベル
+  - key: IDS_CONTROLLER_BUTTON_LEFT_KEY_MENU
+    text: 左のタブに切り替える
+  - key: IDS_CONTROLLER_BUTTON_RIGHT_KEY_MENU
+    text: 右のタブに切り替える
+  - key: IDS_CONTROLLER_BUTTON_A_KEY_MENU
+    text: 決定
+  - key: IDS_CONTROLLER_BUTTON_B_KEY_MENU
+    text: 戻る
+  - key: IDS_CONTROLLER_BUTTON_X_KEY_MENU
+    text: N/A
+  - key: IDS_CONTROLLER_BUTTON_Y_KEY_MENU
+    text: アイテムの詳細
+  - key: IDS_CONTROLLER_BUTTON_PAUSE_KEY_MENU
+    text: オプション
+  - key: IDS_BUTTON_BUY_SOMETHING_CONTROLLER
+    text: (A):ポーションを購入しよう。
+  - key: IDS_BUTTON_START_YOU_TRIP_CONTROLLER
+    text: (B):さあ、戦いに戻るぞ!
+  - key: IDS_TUTORIAL_UNLOCK_ATTACK_SEQUENCE_CONTROLLER
+    text: (Y):ダッシュスキルをアップグレードして新しいをアクションをアンロックしよう。
+  - key: IDS_TUTORIAL_SKILL_UPGRADE_CONTROLLER
+    text: (A):スキルがアップグレードした、早速使ってみよう!
+  - key: IDS_VIP_BRONZE
+    text: VIP BRONZE
+  - key: IDS_VIP_SILVER
+    text: VIP SILVER
+  - key: IDS_VIP_GOLD
+    text: VIP GOLD
+  - key: IDS_VIP_PLATINUM
+    text: VIP PLATINUM
+  - key: IDS_POPUP_BU_HC_ANDROID
+    text: Glu クレジットが足りません。購入しますか？
+  - key: IDS_NAME_IAP_CREDITS_1
+    text: Glu クレジットパック 1
+  - key: IDS_NAME_IAP_CREDITS_2
+    text: Glu クレジットパック 2
+  - key: IDS_NAME_IAP_CREDITS_3
+    text: Glu クレジットパック 3
+  - key: IDS_NAME_IAP_CREDITS_4
+    text: Glu クレジットパック 4
+  - key: IDS_NAME_IAP_CREDITS_5
+    text: Glu クレジットパック 5
+  - key: IDS_NAME_IAP_CREDITS_6
+    text: Glu クレジットパック 6
+  - key: IDS_NAME_CREDITS
+    text: '{0} Glu クレジット'
+  - key: IDS_IAP_BUY_GEMS_ANDROID
+    text: '{0} Glu クレジットを購入しますか？'
+  - key: IDS_TUTORIAL_UPGRADE_WEAPON_HC_ANDROID
+    text: Glu クレジットを使用すれば100%成功！
+  - key: IDS_FREE_GEMS_ANDROID
+    text: "無料\nクレジット"
+  - key: IDS_RATE_ETERNITY_WARRIOR_2_ANDROID
+    text: エターニティーウォーリアー２ を評価していただければ無料で 5 Glu クレジットを贈呈！ありがとうございます！
+  - key: IDS_ABOUT_CONTENT_ANDROID
+    text: "\n\n\n\n\nEternity Warriors 2\nv{0}\nGlu Mobile\n\n(C)2012 Glu Mobile Inc. All Rights Reserved.\nEternity Warriors 2, Glu and the \"Gman\" Logo are trademarks or registered trademarks of Glu Mobile Inc. in the U.S. and/or other countries.\nAll trademarks are the property of their respective owners.\nUse of this software is subject to Glu’s terms of use and privacy policy located at www.glu.com.\nFor questions or support: we are here to help, please visit our support site http://www.glu.com/support to contact us.\n\nCredits:\\nBaixue Cheng\\nBin Ye \\nBinbin Wei\\nBoyuan Sun\\nChun Xu\\nFubang Zhang\\nGregory Chapman\\nHaideng Zhang\\nJian Jin\\nJingsen Fang\\nKejie Wang\\nKevin DuPuy\\nLiqun He\\nMicah Russo\\nMing Tong\\nNan Li\\nNan Song\\nNan Yang\\nPeng Sun\\nPeng Zhang\\nQiang Wang\\nShengxin Liu\\nShuijing Zhao\\nWei Peng\\nWei Wu\\nWeifeng Song\\nWenjian Wang \\nWenkui Yang\\nXin Gao\\nXun Wu \\nYan Wang\\nYue Zhang\\n\\n\\nAndroid Team:\\nSourabh Ahuja\\nSrikanth Basappa\\nSkyler Bauermeister\\nJonathan Lalas\\nSumit Lonkar\\nNicholas Miyake\\nMichael Mok\\nAnthony Quezada\\nJitendra Rane\\nJoshua Ray\\nSwaroop Rayudu\\n\\nSpecial Thanks:\\nAlex Jones \\nBill Willis\\nBradly Bifulco\\nBrandon Stewart \\nCharles Barnard\\nEric Gross\\nGreg Chang\\nIsaac Stevenson\\nJack Brummet \\nJesse Taylor\\nJoseph Eckert\\nKun Wang\\nLeon Yao\\nLiang Liu\\nMartin Edelman\\nWeiye Yin\\nXinxin Wu\\nYi Qi\\nZehong Yin\\n\\n\\n"
+  - key: IDS_TAPJOY_AWARDED
+    text: Gluクレジット贈呈!!!
+  - key: IDS_EXIT_PROMPT
+    text: 本当にゲームを終了しますか？
+  - key: IDS_EXIT_TITLE
+    text: ゲームを終了する
+  - key: IDS_SOUND_OPTIONS
+    text: オプション
+  - key: IDS_TUTORIAL_GEMS_UPGRADE_SKILL_ANDROID
+    text: Glu クレジットを使用すれば現在のレベルより高いレベルのスキルアップグレードをアンロックできる！
+  - key: IDS_LOADING_REMIND_6_ANDROID
+    text: Glu クレジットを使用すれば武器のアップグレードが100%の確率で成功！
+  - key: IDS_NOTIFICATIONS
+    text: 通知
+  - key: IDS_NOTIFICATION_TEXT
+    text: Eternity Warriors 2 から重要なお知らせを受け取りますか？
+  - key: IDS_BEST_VALUE
+    text: お買い得！
+  - key: IDS_VIEW_INVITES
+    text: 招待を見る
+  - key: IDS_INVITES_FRIEND
+    text: フレンドを招待
+  - key: IDS_LEADERBOARDS
+    text: リーダーボード
+  - key: IDS_ACHIEVEMENTS
+    text: Achievements
+  - key: IDS_SIGN_OUT
+    text: サインアウト
+  - key: IDS_SIGN_IN
+    text: サインイン
+  - key: IDS_DISPLAY_NAME
+    text: Google+の表示名が設定されていません
+  - key: IDS_ROOM_INFO
+    text: 部屋情報を交換中
+  - key: IDS_PLAYER_INFO
+    text: プレイヤー情報を交換中
+  - key: IDS_MULTIPLAYER_NOT_SUPPORTED
+    text: デバイスで使用している現バージョンのGoogle Playはマルチプレイヤーに対応していません。
+  - key: IDS_LOCAL_DATA_SIZE
+    text: ローカルデータサイズ
+  - key: IDS_BYTES
+    text: バイト
+  - key: IDS_DATA_SIZE
+    text: サーバーデータサイズ
+  - key: IDS_RESOLVE_USING
+    text: 次を使用して解決：
+  - key: IDS_ERROR_ROOM
+    text: 部屋の作成中にエラーが発生しました
+  - key: IDS_GAME_NO_COMPATIBLE
+    text: 相手との互換性がありません
+  - key: IDS_OP_LEVEL_NOT_UNLOCKED
+    text: 相手がレベルをアンロックしていません
+  - key: IDS_LEVEL_NOT_UNLOCKED
+    text: レベルをアンロックしていません
+  - key: IDS_RESTART
+    text: 再起動
+  - key: IDS_ATTENSION
+    text: 注意
+  - key: IDS_GAME_RESTARTED
+    text: ゲームが再起動されます
+  - key: IDS_G_SI_REQUIRED
+    text: Google+へのサインインが必要です
+  - key: IDS_SI_GOOGLE_CLOUD
+    text: Google+にサインインして、クラウドへのセーブを有効にしますか？
+  - key: IDS_ICLOUD_LOGIN_ANDROID
+    text: ヒント:この機能を使うには、設定画面からCloudアカウントへログインしてください。
+  - key: IDS_ICLOUD_SERVICE_NOT_REACHED_ANDROID
+    text: Cloud サービスに接続できませんでした。
+  - key: IDS_ICLOUD_SAVE_OR_LOAD_ANDROID
+    text: あなたのCloudアカウントを使ってゲームをセーブまたはロードしますか？
+  - key: IDS_ICLOUD_CONNECT_TIME_OUT_ANDROID
+    text: データをロードする前にCloudサービスとの接続が失われました。もう一度お試しください。
+  - key: IDS_ICLOUD_UNABLE_FIND_FILE_ANDROID
+    text: Cloudサービス上にセーブファイルを見つけられませんでした。
+  - key: IDS_ICLOUD_SAVE_FILE_QUEUE_ANDROID
+    text: あなたのセーブファイルは現在Cloudサービスへアップロードの順番待ちです。
+  - key: IDS_ICLOUD_SAVE_FILE_SUCCESSFULLY_LOADED_ANDROID
+    text: あなたのセーブデータはCloudサービスから正常にロードされました。
+  - key: IDS_ICLOUD_REQUIRE_INTERNET_ANDROID
+    text: この機能はインターネット接続が必要です。
+  - key: IDS_ICLOUD_ANDROID
+    text: Cloud
+  - key: IDS_MBOX_GIVE_UP_INFO_ANDROID
+    text: ' 報酬を返還し、ジェム{0}個でもう一度報酬を獲得しますか？それとも、このままにしますか？'
+  - key: IDS_MBOX_GIVE_UP_ANDROID
+    text: "報酬をもう一度獲得\n- ジェム{0}個"
+  - key: IDS_MASSAGE_CREATING_ROOM_ANDROID
+    text: ルームを作成しています
+  - key: IDS_IAP_CARD_AMOUNT_HC_ANDROID
+    text: 合計：{0} クレジット
+  - key: IDS_LEVEL_SELECT_MULTIPLE_GEMS_ANDROID
+    text: '{0}% Glu クレジット'
+  - key: IDS_PVP_PRACTICE_HINT_GC_ANDROID
+    text: 週間トーナメントに参加して豪華な報酬やジェムを獲得しよう！
+  - key: IDS_PVP_PRACTICE_HINT_NOGC_ANDROID
+    text: Game Centerにログインしてトーナメントに参加！豪華な報酬を獲得しよう！
+  - key: IDS_PVP_UNLOCK_GC_BUTTON_ANDROID
+    text: Google+ IDを解除
+  - key: IDS_PVP_ADD_ENERGY_POPUP_ANDROID
+    text: バトルエネルギーを{0}ジェムで補充しますか？
+  - key: IDS_PVP_UNLOCK_GC_ANDROID
+    text: オンラインレコードからGoogle+アカウントを解除しますか？
+  - key: IDS_PLAYER_NAME_GC_CONFIRM_ANDROID
+    text: 現在使用中のGoogle+アカウントは、マルチプレイランキング用として継続的に使われます。よろしいですか？
+  - key: IDS_PLAYER_NAME_GC_USED_ANDROID
+    text: 登録したGoogle+アカウントと異なります。アカウントを変更して、もう一度お試しください。
+  - key: IDS_PLAYER_NAME_GC_LOGIN_ANDROID
+    text: マルチプレイランキング表を使用するにはGoogle+アカウントにログインしてください
+  - key: IDS_PLAYER_NAME_GC_CONFIRM_ANDROID
+    text: 現在使用中のGoogle+アカウントは、マルチプレイランキング用として継続的に使われます。よろしいですか？
+  - key: IDS_GAMECENTER_HOST_MASSAGE_ANDROID
+    text: 部屋を作成して Google+ の友達とプレイしよう！
+  - key: IDS_GAMECENTER_ANDROID
+    text: Google+
+  - key: IDS_PLAYER_ANDROID
+    text: プレイヤー
+  - key: IDS_NO_CONNECTION_WARNING_ANDROID
+    text: WARNING! Poor Connection.
+  - key: IDS_PVP_PRACTICE_HINT_JB_ANDROID
+    text: ジェイルブレイクデバイスは練習ゲームのみ参加できます
+  - key: IDS_TSTORE_PURCHASE_HC
+    text: Do you want to purchase {0} Glu Credits for {1}?
+  - key: IDS_TSTORE_PURCHASE_SC
+    text: Do you want to purchase {0} Coins for {1}?
+  - key: IDS_SKIP
+    text: スキップ
+  - key: IDS_RECOMMEND_IAP_POPUP_TIME_LIMIT_ANDROID
+    text: 1回限定！今ジェムを購入すると無料で20%増量！
+  - key: IDS_PROMOTION_IAP_SPECIAL_EVENT_ANDROID
+    text: "あなたにだけの特別セール！ジェムパックを購入して追加\n無料ミステリーボックス・スピンで好スタートを切ろう！期間限定。"
+  - key: IDS_PROMOTION_IAP_ANDROID
+    text: "期間限定特別セール！ジェムパックを購入して\n無料ミステリーボックス･スピンをゲット！"

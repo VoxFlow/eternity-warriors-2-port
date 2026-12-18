@@ -1,0 +1,154 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b81492da652cb0ad00ea2bd807a58899, type: 3}
+  m_Name: DragonWeaponForgeAttributeDataBase
+  m_EditorClassIdentifier:
+  dataTable:
+  - _attributeId: attack
+    _weight: 20
+    _dataType: 0
+    _displayNameId: IDS_ATTACK
+    _contentList:
+    - _worth: 1
+      _min: 1
+      _max: 10
+    - _worth: 1
+      _min: 9
+      _max: 27
+    - _worth: 1
+      _min: 24
+      _max: 50
+    - _worth: 1
+      _min: 45
+      _max: 76
+    - _worth: 1
+      _min: 110
+      _max: 150
+  - _attributeId: fire_att
+    _weight: 20
+    _dataType: 0
+    _displayNameId: IDS_FIRE_ATT
+    _contentList:
+    - _worth: 1
+      _min: 1
+      _max: 10
+    - _worth: 1
+      _min: 9
+      _max: 27
+    - _worth: 1
+      _min: 24
+      _max: 50
+    - _worth: 1
+      _min: 45
+      _max: 76
+    - _worth: 1
+      _min: 110
+      _max: 150
+  - _attributeId: posion_att
+    _weight: 20
+    _dataType: 0
+    _displayNameId: IDS_POSION_ATT
+    _contentList:
+    - _worth: 1
+      _min: 1
+      _max: 10
+    - _worth: 1
+      _min: 9
+      _max: 27
+    - _worth: 1
+      _min: 24
+      _max: 50
+    - _worth: 1
+      _min: 45
+      _max: 76
+    - _worth: 1
+      _min: 110
+      _max: 150
+  - _attributeId: thunder_att
+    _weight: 20
+    _dataType: 0
+    _displayNameId: IDS_THUNDER_ATT
+    _contentList:
+    - _worth: 1
+      _min: 1
+      _max: 10
+    - _worth: 1
+      _min: 9
+      _max: 27
+    - _worth: 1
+      _min: 24
+      _max: 50
+    - _worth: 1
+      _min: 45
+      _max: 76
+    - _worth: 1
+      _min: 110
+      _max: 150
+  - _attributeId: ice_att
+    _weight: 20
+    _dataType: 0
+    _displayNameId: IDS_ICE_ATT
+    _contentList:
+    - _worth: 1
+      _min: 1
+      _max: 10
+    - _worth: 1
+      _min: 9
+      _max: 27
+    - _worth: 1
+      _min: 24
+      _max: 50
+    - _worth: 1
+      _min: 45
+      _max: 76
+    - _worth: 1
+      _min: 110
+      _max: 150
+  - _attributeId: crit_rate
+    _weight: 5
+    _dataType: 1
+    _displayNameId: IDS_CRIT_RATE
+    _contentList:
+    - _worth: 5
+      _min: 1
+      _max: 2
+    - _worth: 5
+      _min: 2
+      _max: 4
+    - _worth: 5
+      _min: 3
+      _max: 5
+    - _worth: 5
+      _min: 5
+      _max: 7
+    - _worth: 5
+      _min: 11
+      _max: 15
+  - _attributeId: crit_damage
+    _weight: 5
+    _dataType: 1
+    _displayNameId: IDS_CRIT_DAMAGE
+    _contentList:
+    - _worth: 2
+      _min: 1
+      _max: 6
+    - _worth: 2
+      _min: 5
+      _max: 9
+    - _worth: 2
+      _min: 8
+      _max: 11
+    - _worth: 2
+      _min: 10
+      _max: 14
+    - _worth: 2
+      _min: 18
+      _max: 21

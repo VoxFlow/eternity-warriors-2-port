@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: shadow
+  m_Shader: {fileID: 4800000, guid: c1a9264de956d3b4abc65b203a6223c4, type: 3}
+  m_ShaderKeywords: []
+  m_SavedProperties:
+    serializedVersion: 2
+    m_TexEnvs: {}
+    m_Floats: {}
+    m_Colors:
+      data:
+        first:
+          name: _Color
+        second: {r: 1, g: 1, b: 1, a: 1}
+      data:
+        first:
+          name: _ProjectMatrix_l0
+        second: {r: 1, g: 0, b: 0, a: 0}
+      data:
+        first:
+          name: _ProjectMatrix_l1
+        second: {r: 0, g: 1, b: 0, a: 0}
+      data:
+        first:
+          name: _ProjectMatrix_l2
+        second: {r: 0, g: 0, b: 1, a: 0}
+      data:
+        first:
+          name: _ProjectMatrix_l3
+        second: {r: 0, g: 0, b: 0, a: 1}
+      data:
+        first:
+          name: _ShadowColor
+        second: {r: 0, g: 0, b: 0, a: 0.5019608}

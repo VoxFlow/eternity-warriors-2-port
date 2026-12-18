@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1451651024281108
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 4687594050877872}
+  - 114: {fileID: 114847685885971580}
+  m_Layer: 0
+  m_Name: MaterialManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4687594050877872
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1451651024281108}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.7549968, z: 0.466321}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+--- !u!114 &114847685885971580
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1451651024281108}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b02ed15037b92b297300354eec00e647, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  _shaderSets:
+  - {fileID: 11400000, guid: dcc57a086a55a774cabcfae1708d3f93, type: 2}
+  - {fileID: 11400000, guid: c7a541f5c880b404c98ba18a8be4797a, type: 2}
+  - {fileID: 11400000, guid: 99b6f4a6b8a2a904fa5f05c2c7835047, type: 2}
+  - {fileID: 11400000, guid: c1b761bbded7fb24694cc3bdb0851408, type: 2}
+  - {fileID: 11400000, guid: bb345ed44db840742bf6334e317d143e, type: 2}
+  - {fileID: 11400000, guid: a4fa3187060ad1d4da646c914f741c2e, type: 2}
+  - {fileID: 11400000, guid: c7a541f5c880b404c98ba18a8be4797a, type: 2}
+  - {fileID: 11400000, guid: 4f419e957b7ef01408241ed1c9aaca85, type: 2}
+  - {fileID: 11400000, guid: 28176516b5b0dbb42baba1771aa90e9c, type: 2}
+  - {fileID: 11400000, guid: bb345ed44db840742bf6334e317d143e, type: 2}
+  - {fileID: 11400000, guid: 74ad3c024d872f64cb234aabb5d2d2ac, type: 2}
+  - {fileID: 11400000, guid: c7a541f5c880b404c98ba18a8be4797a, type: 2}
+  - {fileID: 11400000, guid: 74ad3c024d872f64cb234aabb5d2d2ac, type: 2}
+  - {fileID: 11400000, guid: c1b761bbded7fb24694cc3bdb0851408, type: 2}
+  - {fileID: 11400000, guid: bb345ed44db840742bf6334e317d143e, type: 2}
+  _shadowMaterial: {fileID: 2100000, guid: baae64d71ba51c64d9b016290768ee74, type: 2}
+  _WeaponEffectLevels:
+  - materials:
+    - {fileID: 0}
+  - materials:
+    - {fileID: 0}
+    - {fileID: 2100000, guid: 9265069fab6aefe43afe1e046af3b909, type: 2}
+  - materials:
+    - {fileID: 0}
+    - {fileID: 2100000, guid: 9265069fab6aefe43afe1e046af3b909, type: 2}
+    - {fileID: 2100000, guid: 519d0122a56650845a1171ac049b316b, type: 2}
+    - {fileID: 2100000, guid: 9265069fab6aefe43afe1e046af3b909, type: 2}
+  - materials:
+    - {fileID: 0}
+    - {fileID: 2100000, guid: 9265069fab6aefe43afe1e046af3b909, type: 2}
+    - {fileID: 2100000, guid: 9265069fab6aefe43afe1e046af3b909, type: 2}
+    - {fileID: 2100000, guid: 9265069fab6aefe43afe1e046af3b909, type: 2}
+  - materials:
+    - {fileID: 0}
+    - {fileID: 2100000, guid: 9265069fab6aefe43afe1e046af3b909, type: 2}
+    - {fileID: 2100000, guid: 9265069fab6aefe43afe1e046af3b909, type: 2}
+    - {fileID: 2100000, guid: 9265069fab6aefe43afe1e046af3b909, type: 2}
+  - materials:
+    - {fileID: 0}
+    - {fileID: 2100000, guid: 9265069fab6aefe43afe1e046af3b909, type: 2}
+    - {fileID: 2100000, guid: 9265069fab6aefe43afe1e046af3b909, type: 2}
+    - {fileID: 2100000, guid: 9265069fab6aefe43afe1e046af3b909, type: 2}
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1451651024281108}
+  m_IsPrefabParent: 1
+  m_IsExploded: 0

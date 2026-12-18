@@ -1,0 +1,11 @@
+public enum EW_HIT_TYPE
+{
+	NORMAL = 0,
+	PARRYATT = 1,
+	FORCE_HURT = 2,
+	FORCE_KNOCK = 3,
+	FORCE_DOWN = 4,
+	FORCE_DIZZY = 5,
+	FORCE_BACK = 6,
+	FORCE_UP = 7
+}

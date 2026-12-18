@@ -1,0 +1,27 @@
+public enum LOG_TYPE
+{
+	CombatController = 0,
+	EnemyManager = 1,
+	EnemyDataManager = 2,
+	LevelManager = 3,
+	MapManager = 4,
+	AllInput = 5,
+	GameManager = 6,
+	NetworkDebug = 7,
+	ItemCardController = 8,
+	AttributeForge = 9,
+	Flurry = 10,
+	Tapjoy = 11,
+	MobileAppTracking = 12,
+	StoreData = 13,
+	GiftData = 14,
+	PushData = 15,
+	IAPPurchasedData = 16,
+	LevelProgress = 17,
+	Normal = 18,
+	AirPlay = 19,
+	AdColony = 20,
+	PvPBattle = 21,
+	PvPLobby = 22,
+	HandCtrl = 23
+}

@@ -1,0 +1,10 @@
+public enum EW_HIT_DOT_TYPE_SET_VALUE
+{
+	UNVALID = 38,
+	FREEZE = 21,
+	FIRE = 29,
+	BLOOD = 31,
+	STUN = 25,
+	POISON = 27,
+	PARALYSIS = 23
+}

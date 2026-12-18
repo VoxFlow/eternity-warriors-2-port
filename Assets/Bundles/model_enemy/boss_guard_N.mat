@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: boss_guard_N
+  m_Shader: {fileID: 4800000, guid: 5de2fe2b28cdccd4fa96fbe8dd835172, type: 3}
+  m_ShaderKeywords: []
+  m_SavedProperties:
+    serializedVersion: 2
+    m_TexEnvs:
+      data:
+        first:
+          name: _MainTex
+        second:
+          m_Texture: {fileID: 2800000, guid: d282bf02bbc244240ae045c191cf40b6, type: 2}
+          m_Scale: {x: 1, y: 1}
+          m_Offset: {x: 0, y: 0}
+      data:
+        first:
+          name: _BumpMap
+        second:
+          m_Texture: {fileID: 2800000, guid: 87a9cc03dfc95434fb021371c2342b6b, type: 2}
+          m_Scale: {x: 1, y: 1}
+          m_Offset: {x: 0, y: 0}
+      data:
+        first:
+          name: _RimLightTex
+        second:
+          m_Texture: {fileID: 2800000, guid: e5f81a9538c14c74ab93ca3810365e9f, type: 2}
+          m_Scale: {x: 1, y: 1}
+          m_Offset: {x: 0, y: 0}
+    m_Floats:
+      data:
+        first:
+          name: _Shininess
+        second: 0.078125
+      data:
+        first:
+          name: _RimPower
+        second: 0.5
+      data:
+        first:
+          name: _SpecularPower
+        second: 128
+      data:
+        first:
+          name: _Amount
+        second: 0.1923077
+    m_Colors:
+      data:
+        first:
+          name: _Color
+        second: {r: 0.5882353, g: 0.5882353, b: 0.5882353, a: 1}
+      data:
+        first:
+          name: _AttackColor
+        second: {r: 0, g: 0, b: 0, a: 0}
+      data:
+        first:
+          name: _RimLightColor
+        second: {r: 0.26, g: 0.19, b: 0.16, a: 0}
+      data:
+        first:
+          name: _Ambient
+        second: {r: 0.555944, g: 0.24063249, b: 0.24063249, a: 1}
+      data:
+        first:
+          name: _RimColor
+        second: {r: 0.880597, g: 0.87264675, b: 0.34792817, a: 1}
+      data:
+        first:
+          name: _HightLight
+        second: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+      data:
+        first:
+          name: _DirectlightPos
+        second: {r: 0.77, g: 2.13, b: 0.25, a: 1}

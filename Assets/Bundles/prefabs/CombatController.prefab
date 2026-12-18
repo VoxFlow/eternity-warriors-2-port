@@ -1,0 +1,177 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1980996745411851
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 4442620715554412}
+  - 114: {fileID: 114144149800643463}
+  - 114: {fileID: 114256945219985591}
+  - 114: {fileID: 148900848786772964}
+  m_Layer: 0
+  m_Name: CombatController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1163038589051774
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 4066469138061251}
+  - 114: {fileID: 114391901056886067}
+  m_Layer: 0
+  m_Name: pvptimer
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4442620715554412
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1980996745411851}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 4066469138061251}
+  m_Father: {fileID: 0}
+--- !u!114 &114144149800643463
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1980996745411851}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6f9118a91316fa297e8db264d991c9f, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  _reviveText: {fileID: 0}
+  _reviveValue: {fileID: 0}
+  _reviveButton: {fileID: 0}
+  _crystalWallGroupCollide: {fileID: 0}
+  _enemyList: {fileID: 11400000, guid: 4cf12c772cc41f9428d06531d47cb395, type: 2}
+  isMultiFailed: 0
+  _chargeUnlockTipText: {fileID: 1526810678985965, guid: 6e32fdf1a41a0254891921b54c653359, type: 2}
+  _hpTipText: {fileID: 1762162888517389, guid: bb57a4fd6c7e1c94c8dbe37ab016f49f, type: 2}
+  _rageTipText: {fileID: 1340711015249334, guid: 25f784e23a427dd42ba686f5373231e7, type: 2}
+  _hpTipArrow: {fileID: 1297422023951492, guid: 68f097621c7666544b77dd37679808d0, type: 2}
+  _rageTipArrow: {fileID: 1404661077777510, guid: 2646c96595abca543ba03aaee53991cf, type: 2}
+  _leaveMessage: {fileID: 0}
+  _scIconPrefab: {fileID: 1374042823481232, guid: 957e0e7d4c9a6d94990b260f59e7bf57, type: 2}
+  _elementPrefab: {fileID: 1721769696940631, guid: f73db13455934174fb325a699fb1fcf3, type: 2}
+  _misssionTextPrefab: {fileID: 1237462508973298, guid: 5f530e6511db48c4691bb0e769ecea9b, type: 2}
+  _levelUpPrefab: {fileID: 1481480973644067, guid: 2cf04a226f3805f478ec681c37f0edab, type: 2}
+  _resureWindow: {fileID: 0}
+  _combatBag: {fileID: 0}
+  _pauseWindow: {fileID: 0}
+  _joyStick: {fileID: 0}
+  _buttonInput: {fileID: 0}
+  _playerspawn: {fileID: 0}
+  _hud: {fileID: 0}
+  FORCE_START_NEW_WAVE_TIMER: 10
+  isShowingIAPPopUp: 0
+  isShowingRecommendedIAPPopUp: 0
+  isShowingGiveUpPopUp: 0
+  isShowingResurgeWindow: 0
+  _playerPrefabNames:
+  - Player_warrior_dual
+  - Player_warrior
+  _playerDualPrefab: {fileID: 0}
+  _playerDualPrefabId: ccd0b681
+  _playerPrefab: {fileID: 0}
+  _playerPrefabId: 60564f9b
+  _hpPotionAmount: 0
+  _ragePotionAmount: 0
+--- !u!114 &114256945219985591
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1980996745411851}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f19ea4a15c3ca43dcc180d756f7a82b3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  subId: 0
+  ownerId: 0
+  group: 0
+  prefixBackup: -1
+  observed: {fileID: 114144149800643463}
+  synchronization: 0
+  onSerializeTransformOption: 3
+  onSerializeRigidBodyOption: 2
+  instantiationId: 0
+--- !u!114 &148900848786772964
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1980996745411851}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b3345c771dc5dc7e38e746d1106a946, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_StateSynchronization: 0
+  m_Observed: {fileID: 114144149800643463}
+  m_ViewID:
+    m_ID: 0
+    m_Type: 0
+  m_Converted: 1
+--- !u!4 &4066469138061251
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1163038589051774}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -33.182518, y: -163.53592, z: 108}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 4442620715554412}
+--- !u!114 &114391901056886067
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1163038589051774}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee07b643585e88c3d3b3b3ea8d835366, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  _text: {fileID: 0}
+  _format: 1
+  _isShow: 1
+  _callBackScript: {fileID: 0}
+  _hideItems: []
+  _customFormat:
+  _useRealTime: 1
+  _delegateScript: {fileID: 0}
+  _id: 0
+  _networkFlag: 1
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1980996745411851}
+  m_IsPrefabParent: 1
+  m_IsExploded: 0

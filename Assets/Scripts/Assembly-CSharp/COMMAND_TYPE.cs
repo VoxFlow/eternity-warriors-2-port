@@ -1,0 +1,7 @@
+public enum COMMAND_TYPE
+{
+	STICK_PRESS = 0,
+	STICK_RELEASE = 1,
+	KEY_PRESS = 2,
+	KEY_RELEASE = 3
+}

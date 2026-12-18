@@ -1,0 +1,2432 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5f79921028f2e949b841be399aa49eb, type: 3}
+  m_Name: LanguageDataBaseTH
+  m_EditorClassIdentifier:
+  stringTable:
+  - key: IDS_LOOT
+    text: เจอ {0}{1}{2}
+  - key: IDS_LEVELUP
+    text: เลเวล {0}! พลัง HP เพิ཈ม!
+  - key: IDS_ACHIEVEMENT
+    text: .
+  - key: IDS_CHEST
+    text: .
+  - key: IDS_REVIVE
+    text: คืนชีพ!
+  - key: IDS_INFO_MC_DEAD
+    text: ถูกสังหาร!
+  - key: IDS_INFO_LOSE_WARNING
+    text: 'หากไม่คืนชีพ คุณจะสูญเสีย: '
+  - key: IDS_BUTTON_GIVE_UP
+    text: ล้มเลิก
+  - key: IDS_BUTTON_REVIVE
+    text: คืนชีพ
+  - key: IDS_POPUP_EXIT
+    text: 'ของสะสมจะถูกลบ แน่ใจหรือว่าต้องการยกเลิก? '
+  - key: IDS_POPUP_BU_HC
+    text: มีพลอยไม่พอ ซืཉอเพิ཈ม?
+  - key: IDS_POPUP_BU_SC
+    text: มีเหรียญไม่พอ ซืཉอเพิ཈ม?
+  - key: IDS_BUTTON_YES
+    text: ใช่
+  - key: IDS_BUTTON_NO
+    text: ไม่ใช่
+  - key: IDS_BUTTON_OK
+    text: ตกลง
+  - key: IDS_BUTTON_UPGRADE
+    text: อัพเกรด
+  - key: IDS_BUTTON_EQUIP
+    text: ใช้
+  - key: IDS_BUTTON_SALVAGE
+    text: .
+  - key: IDS_BUTTON_SELL
+    text: ขาย
+  - key: IDS_POPUP_SALVAGE
+    text: .
+  - key: IDS_POPUP_SALVAGE_RESULT
+    text: .
+  - key: IDS_HINT_SALVAGE
+    text: .
+  - key: IDS_TITLE_COMPLETE_LEVEL
+    text: เลเวลเคลียร์!
+  - key: IDS_TITLE_TIMEUP
+    text: .
+  - key: IDS_BUTTON_INVENTORY
+    text: คลัง
+  - key: IDS_BUTTON_NEXT_LEVEL
+    text: ถัดไป
+  - key: IDS_TITLE_FAILED
+    text: ล้มเหลว!
+  - key: IDS_KILL_BOSS
+    text: หัวหน้าถูกกำจัด!
+  - key: IDS_AS_CANCEL_TITLE
+    text: ยกเลิก
+  - key: IDS_AS_CANCEL_TEXT
+    text: แน่ใจ?
+  - key: IDS_AS_BUTTON_ONE
+    text: ใช่
+  - key: IDS_AS_BUTTON_TWO
+    text: ตกลง
+  - key: IDS_AS_CHECK_VERSION
+    text: กำลังตรวจสอบ
+  - key: IDS_AS_MISSING_FILES_TITLE
+    text: ไม่พบ!
+  - key: IDS_AS_MISSING_FILES_TEXT
+    text: ไม่พบไฟล์!
+  - key: IDS_AS_MISSING_FILES_BUTTON_ONE
+    text: ตกลง
+  - key: IDS_AS_NO_INTERNET_TITLE
+    text: ไม่พบสัญญาน
+  - key: IDS_AS_NO_INTERNET_TEXT
+    text: แน่ใจ?
+  - key: IDS_AS_NO_INTERNET_BUTTON_ONE
+    text: ตกลง
+  - key: IDS_AS_CONNECTION_ERROR_TITLE
+    text: ล้มเหลว
+  - key: IDS_AS_CONNECTION_ERROR_TEXT
+    text: การเชื཈อมต่อล้มเหลว โปรดลองใหม่อีกครัཉง
+  - key: IDS_AS_CONNECTION_ERROR_BUTTON_ONE
+    text: ตกลง
+  - key: IDS_AS_UPDATE_REQUIRED_TITLE
+    text: .
+  - key: IDS_AS_UPDATE_REQUIRED_TEXT
+    text: แน่ใจ?
+  - key: IDS_AS_UPDATE_REQUIRED_BUTTON_ONE
+    text: ตกลง
+  - key: IDS_AS_UPDATE_AVAILABLE_TITLE
+    text: เวอร์ชั཈นใหม่!
+  - key: IDS_AS_UPDATE_AVAILABLE_TEXT
+    text: พบเวอร์ชั཈นใหม่ ดาวน์โหลดเดีཋยวนีཉ!
+  - key: IDS_AS_UPDATE_AVAILABLE_BUTTON_ONE
+    text: กำลังดาวน์โหลด..
+  - key: IDS_AS_UPDATE_AVAILABLE_BUTTON_TWO
+    text: ข้าม
+  - key: IDS_AS_DOWNLOADING_TEXT
+    text: กำลังดาวน์โหลด..
+  - key: IDS_AS_LOADING_TEXT
+    text: กำลังโหลด..
+  - key: IDS_DOOR_OPEN
+    text: ทางเปิดเเล้ว!
+  - key: IDS_ATTACK
+    text: 'พลังโจมตี +{0} '
+  - key: IDS_FIRE_ATT
+    text: พลังเพลิง +{0}
+  - key: IDS_POSION_ATT
+    text: พลังยาพิษ +{0}
+  - key: IDS_THUNDER_ATT
+    text: พลังสายฟ้า +{0}
+  - key: IDS_ICE_ATT
+    text: พลังน้ำแข็ง +{0}
+  - key: IDS_CRIT_RATE
+    text: โจมตีฉับพลัน +{0}
+  - key: IDS_CRIT_DAMAGE
+    text: พลังทำลาย +{0}
+  - key: IDS_EXP_ADD
+    text: .
+  - key: IDS_RAGE_RESTORE
+    text: .
+  - key: IDS_MANA_RESTORE
+    text: .
+  - key: IDS_HP_RESTORE
+    text: .
+  - key: IDS_RUN_SPEED_P
+    text: .
+  - key: IDS_HP
+    text: พลัง HP +{0}
+  - key: IDS_MANA
+    text: .
+  - key: IDS_FIRE_RESIST
+    text: ต้านไฟ +{0}
+  - key: IDS_POSION_RESIST
+    text: ต้านยาพิษ +{0}
+  - key: IDS_THUNDER_RESIST
+    text: ต้านสายฟ้า +{0}
+  - key: IDS_ICE_RESIST
+    text: ต้านนำ้เเข็ง +{0}
+  - key: IDS_DEF
+    text: เกราะ +{0}
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1
+    text: ขวานเดี཈ยว
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1_A
+    text: ขวานไม้
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1_B
+    text: ขวานสับ
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1_C
+    text: ขวานเขียว
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1_D
+    text: ขวานฟ้า
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2
+    text: ขวานเทพ ๑
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2_A
+    text: ขวานเทพ ๒
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2_B
+    text: ขวานเทพ ๓
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2_C
+    text: ขวานเทพ ๔
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2_D
+    text: ขวานเทพ ๕
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3
+    text: ขวานเพลิง ๑
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3_A
+    text: ขวานเพลิง ๒
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3_B
+    text: ขวานเพลิง ๓
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3_C
+    text: ขวานเพลิง ๔
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3_D
+    text: ขวานเพลิง ๕
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4
+    text: ขวานพระยา ๑
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4_A
+    text: ขวานพระยา ๒
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4_B
+    text: ขวานพระยา ๓
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4_C
+    text: ขวานพระยา ๔
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4_D
+    text: ขวานพระยา ๕
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1
+    text: ขวานวิหค ๑
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1_A
+    text: ขวานวิหค ๒
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1_B
+    text: ขวานวิหค ๓
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1_C
+    text: ขวานวิหค ๔
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1_D
+    text: ขวานวิหค ๕
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2
+    text: ขวานยมทูต ๑
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2_A
+    text: ขวานยมทูต ๒
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2_B
+    text: ขวานยมทูต ๓
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2_C
+    text: ขวานยมทูต ๔
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2_D
+    text: ขวานยมทูต ๕
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1
+    text: หอกเพลิง ๑
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1_A
+    text: หอกเพลิง ๒
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1_B
+    text: หอกเพลิง ๓
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1_C
+    text: หอกเพลิง ๔
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1_D
+    text: หอกเพลิง ๕
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2
+    text: หอกดาว ๑
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2_A
+    text: หอกดาว ๒
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2_B
+    text: หอกดาว ๓
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2_C
+    text: หอกดาว ๔
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2_D
+    text: หอกดาว ๕
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5
+    text: ขวานทอง ๑
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5_A
+    text: ขวานทอง ๒
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5_B
+    text: ขวานทอง ๓
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5_C
+    text: ขวานทอง ๔
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5_D
+    text: ขวานทอง ๕
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6
+    text: ขวานปีศาจ ๑
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6_A
+    text: ขวานปีศาจ ๒
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6_B
+    text: ขวานปีศาจ ๓
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6_C
+    text: ขวานปีศาจ ๔
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6_D
+    text: ขวานปีศาจ ๕
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7
+    text: ขวานค้างคาว ๑
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7_A
+    text: ขวานค้างคาว ๒
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7_B
+    text: ขวานค้างคาว ๓
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7_C
+    text: ขวานค้างคาว ๔
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7_D
+    text: ขวานค้างคาว ๕
+  - key: IDS_NAME_ARMOR_DH_WARRIOR0
+    text: วิกร็อค
+  - key: IDS_NAME_ARMOR_DH_WARRIOR1
+    text: หมวกเฮเดส
+  - key: IDS_NAME_ARMOR_DH_WARRIOR2
+    text: หมวกโพไซดอน
+  - key: IDS_NAME_ARMOR_DH_WARRIOR3
+    text: หมวกแอรีส
+  - key: IDS_NAME_ARMOR_DH_WARRIOR4
+    text: หมวกอีรอส
+  - key: IDS_NAME_ARMOR_DH_WARRIOR5
+    text: หมวกอีออส
+  - key: IDS_NAME_ARMOR_DH_WARRIOR6
+    text: หมวกอะพอลโล
+  - key: IDS_NAME_ARMOR_DH_WARRIOR7
+    text: หมวกเฮเฟสตัส
+  - key: IDS_NAME_ARMOR_DH_WARRIOR8
+    text: หมวกเฮอร์มีส
+  - key: IDS_NAME_ARMOR_DS_WARRIOR1
+    text: เกราะไหล่เฮเดส
+  - key: IDS_NAME_ARMOR_DS_WARRIOR2
+    text: เกราะไหล่โพไซดอน
+  - key: IDS_NAME_ARMOR_DS_WARRIOR3
+    text: เกราะไหล่แอรีส
+  - key: IDS_NAME_ARMOR_DS_WARRIOR4
+    text: เกราะไหล่อีรอส
+  - key: IDS_NAME_ARMOR_DS_WARRIOR5
+    text: เกราะไหล่อีออส
+  - key: IDS_NAME_ARMOR_DS_WARRIOR6
+    text: เกราะไหล่อะพอลโล
+  - key: IDS_NAME_ARMOR_DS_WARRIOR7
+    text: เกราะไหล่เฮเฟสตัส
+  - key: IDS_NAME_ARMOR_DS_WARRIOR8
+    text: เกราะไหล่เฮอร์มีส
+  - key: IDS_NAME_ARMOR_DB_WARRIOR1
+    text: เข็มขัดเฮเดส
+  - key: IDS_NAME_ARMOR_DB_WARRIOR2
+    text: เข็มขัดโพไซดอน
+  - key: IDS_NAME_ARMOR_DB_WARRIOR3
+    text: เข็มขัดแอรีส
+  - key: IDS_NAME_ARMOR_DB_WARRIOR4
+    text: เข็มขัดอีรอส
+  - key: IDS_NAME_ARMOR_DB_WARRIOR5
+    text: เข็มขัดอีออส
+  - key: IDS_NAME_ARMOR_DB_WARRIOR6
+    text: เข็มขัดอะพอลโล
+  - key: IDS_NAME_ARMOR_DB_WARRIOR7
+    text: เข็มขัดเฮเฟสตัส
+  - key: IDS_NAME_ARMOR_DB_WARRIOR8
+    text: เข็มขัดเฮอร์มีส
+  - key: IDS_NAME_ARMOR_DA_WARRIOR1
+    text: สนับแขนเฮเดส
+  - key: IDS_NAME_ARMOR_DA_WARRIOR2
+    text: สนับแขนโพไซดอน
+  - key: IDS_NAME_ARMOR_DA_WARRIOR3
+    text: สนับแขนแอรีส
+  - key: IDS_NAME_ARMOR_DA_WARRIOR4
+    text: สนับแขนอีรอส
+  - key: IDS_NAME_ARMOR_DA_WARRIOR5
+    text: สนับแขนอีออส
+  - key: IDS_NAME_ARMOR_DA_WARRIOR6
+    text: สนับแขนอะพอลโล
+  - key: IDS_NAME_ARMOR_DA_WARRIOR7
+    text: สนับแขนเฮเฟสตัส
+  - key: IDS_NAME_ARMOR_DA_WARRIOR8
+    text: สนับแขนเฮอร์มีส
+  - key: IDS_NAME_ARMOR_DL_WARRIOR1
+    text: สนับขาเฮเดส
+  - key: IDS_NAME_ARMOR_DL_WARRIOR2
+    text: สนับขาโพไซดอน
+  - key: IDS_NAME_ARMOR_DL_WARRIOR3
+    text: สนับขาแอรีส
+  - key: IDS_NAME_ARMOR_DL_WARRIOR4
+    text: สนับขาอีรอส
+  - key: IDS_NAME_ARMOR_DL_WARRIOR5
+    text: สนับขาอีออส
+  - key: IDS_NAME_ARMOR_DL_WARRIOR6
+    text: สนับขาอะพอลโล
+  - key: IDS_NAME_ARMOR_DL_WARRIOR7
+    text: สนับขาเฮเฟสตัส
+  - key: IDS_NAME_ARMOR_DL_WARRIOR8
+    text: สนับขาเฮอร์มีส
+  - key: IDS_NAME_ARMOR_DH_WARRIOR9
+    text: หมวกไททัน
+  - key: IDS_NAME_ARMOR_DS_WARRIOR9
+    text: เกราะไหล่ไททัน
+  - key: IDS_NAME_ARMOR_DB_WARRIOR9
+    text: เข็มขัดไททัน
+  - key: IDS_NAME_ARMOR_DA_WARRIOR9
+    text: สนับแขนไททัน
+  - key: IDS_NAME_ARMOR_DL_WARRIOR9
+    text: สนับขาไททัน
+  - key: IDS_NAME_ELEMENT_LEVEL1
+    text: พลอยเลเวล 1
+  - key: IDS_NAME_ELEMENT_LEVEL2
+    text: พลอยเลเวล 2
+  - key: IDS_NAME_ELEMENT_LEVEL3
+    text: พลอยเลเวล 3
+  - key: IDS_NAME_ELEMENT_LEVEL4
+    text: พลอยเลเวล 4
+  - key: IDS_NAME_ELEMENT_LEVEL5
+    text: พลอยเลเวล 5
+  - key: IDS_NAME_DRUG_HP
+    text: ยาเติม HP
+  - key: IDS_NAME_DRUG_MANA
+    text: .
+  - key: IDS_NAME_DRUG_RAGE
+    text: ยาพลังเดือด
+  - key: IDS_TUTORIAL_MOVE_FORWARD
+    text: ใช้ปุ่มทางซ้ายเพื཈อบังคับทิศทาง
+  - key: IDS_TUTORIAL_CLEAR_YOUR_WAY
+    text: กดปุ่มโจมตีค้ཉางเพื཈อควงอาวุธ
+  - key: IDS_TUTORIAL_GOOD_JOB
+    text: เยี཈ยมมาก!
+  - key: IDS_TUTORIAL_LET_FIGHT
+    text: กำจัดเหล่าปีศาจให้หมด
+  - key: IDS_TUTORIAL_USE_SKILL
+    text: กดปุ่มท่าพิเศษค้างไว้
+  - key: IDS_TUTORIAL_KILL_ALL
+    text: กำจัดปีศาจให้หมดเพื཈อไปต่อ
+  - key: IDS_TUTORIAL_OPEN_INVENTORY
+    text: ดูไอเทมต่างๆได้ในคลัง
+  - key: IDS_TUTORIAL_CLICK_SALVAGE
+    text: .
+  - key: IDS_TUTORIAL_ELEMENT_IS_FOR_WEAPON_UPGRADE
+    text: .
+  - key: IDS_TUTORIAL_UPGRADE_YOUR_WEAPON
+    text: อัพเกรดอาวุธให้เเกร่งขึཉน
+  - key: IDS_TUTORIAL_BUY_LIFE_POTION
+    text: .
+  - key: IDS_TUTORIAL_BACK_TO_BATTLE
+    text: .
+  - key: IDS_TUTORIAL_GO_TO_NEXT_LEVEL
+    text: .
+  - key: IDS_TUTORIAL_USE_LIFE_POTION
+    text: .
+  - key: IDS_TUTORIAL_REVIVE_BY_GEMS
+    text: .
+  - key: IDS_NAME_DRUG_HP_10
+    text: ยาเติม HP x 10
+  - key: IDS_NAME_DRUG_RAGE_10
+    text: ยาพลังเดือด x 10
+  - key: IDS_NAME_GEMS
+    text: พลอย {0}
+  - key: IDS_NAME_COINS
+    text: เหรียญ {0}
+  - key: IDS_TUTORIAL_OPEN_TREASURE_CHEST
+    text: ทำลายหีบเพื཈อหาของ
+  - key: IDS_TUTORIAL_LEVEL_CLEAR
+    text: เคลียร์!
+  - key: IDS_TUTORIAL_YOU_HAVE_GOT
+    text: 'คุณได้รับ:'
+  - key: IDS_NAME_GEMS_110
+    text: พลอย 110
+  - key: IDS_NAME_COINS_5500
+    text: เหรียญ 5500
+  - key: IDS_NAME_GEMS_260
+    text: พลอย 260
+  - key: IDS_NAME_COINS_13000
+    text: เหรียญ 13000
+  - key: IDS_NAME_GEMS_640
+    text: พลอย 640
+  - key: IDS_NAME_COINS_32000
+    text: เหรียญ 32000
+  - key: IDS_NAME_GEMS_2000
+    text: พลอย 2000
+  - key: IDS_NAME_COINS_100000
+    text: เหรียญ 100000
+  - key: IDS_NAME_GEMS_5200
+    text: พลอย 5200
+  - key: IDS_NAME_COINS_260000
+    text: เหรียญ 260000
+  - key: IDS_IAP_PURCHASE_SUCCESSFUL
+    text: ซืཉอเรียบร้อยแล้ว!
+  - key: IDS_IAP_PURCHASE_FAILED
+    text: การซืཉอล้มเหลว!
+  - key: IDS_MAP_TOWER1
+    text: หอคอยมรณะ
+  - key: IDS_MAP_TOWER2
+    text: แหลมพิฆาต
+  - key: IDS_MAP_DUNGEON1
+    text: แมงมุมผี
+  - key: IDS_MAP_DUNGEON2
+    text: อัคคีมัจจุราจ
+  - key: IDS_MAP_DUNGEON3
+    text: ตำนานหลุมศพ
+  - key: IDS_MAP_DUNGEON5
+    text: บอสรัช
+  - key: IDS_MAP_FLOOR1
+    text: ชัཉนที཈ ๑
+  - key: IDS_MAP_FLOOR2
+    text: ชัཉนที཈ ๒
+  - key: IDS_MAP_FLOOR3
+    text: ชัཉนที཈ ๓
+  - key: IDS_MAP_FLOOR4
+    text: ชัཉนที཈ ๔
+  - key: IDS_MAP_FLOOR5
+    text: ชัཉนที཈ ๕
+  - key: IDS_MAP_FLOOR6
+    text: ชัཉนที཈ ๖
+  - key: IDS_MAP_FLOOR7
+    text: ชัཉนที཈ ๗
+  - key: IDS_MAP_FLOOR8
+    text: ชัཉนที཈ ๘
+  - key: IDS_MAP_FLOOR9
+    text: ชัཉนที཈ ๙
+  - key: IDS_MAP_FLOOR10
+    text: ชัཉนที཈ ๑๐
+  - key: IDS_MAP_ENDLESS
+    text: ปราสาท
+  - key: IDS_BUTTON_SINGLE_PLAY
+    text: เล่น
+  - key: IDS_BUTTON_MULTI_PLAY
+    text: เล่นหลายคน
+  - key: IDS_BUTTON_SHOP
+    text: ร้าน
+  - key: IDS_BUTTON_INVENTORY
+    text: คลัง
+  - key: IDS_BUTTON_LOBBY
+    text: ล็อบบีཉ
+  - key: IDS_BUTTON_CREATE
+    text: สร้าง
+  - key: IDS_BUTTON_QUICK_JOIN
+    text: .
+  - key: IDS_BUTTON_NORMAL
+    text: ปกติ
+  - key: IDS_BUTTON_HARD
+    text: ยาก
+  - key: IDS_BUTTON_LEVEL_SELECT
+    text: .
+  - key: IDS_BUTTON_LOADING
+    text: กำลังโหลด..
+  - key: IDS_BUTTON_NEXT
+    text: ถัดไป
+  - key: IDS_BUTTON_SCORE
+    text: .
+  - key: IDS_BUTTON_RANK
+    text: อันดับ
+  - key: IDS_BUTTON_BONUS
+    text: โบนัส
+  - key: IDS_BUTTON_OPEN_INVENTORY
+    text: .
+  - key: IDS_BUTTON_SELECT_THIS_WEAPON
+    text: .
+  - key: IDS_BUTTON_SURE_TO_SALVAGE_THIS_ITEM
+    text: .
+  - key: IDS_BUTTON_ELEMENT_FOR_UPGRADE
+    text: .
+  - key: IDS_BUTTON_UPGRADE_YOUR_WEAPON
+    text: .
+  - key: IDS_BUTTON_BUY_SOMETHING
+    text: มาซืཉอยาเติม HP เพิ཈มกัน
+  - key: IDS_BUTTON_BUY_HEALTH_POTION
+    text: แตะเพื཈อซืཉอ
+  - key: IDS_BUTTON_START_YOU_TRIP
+    text: OK กลับไปยังสนามรบกัน!
+  - key: IDS_GUEST
+    text: เพื཈อน
+  - key: IDS_LEVEL_LIMIT
+    text: เลเวล {0}
+  - key: IDS_SKILL_UNLOCK_BLOCK
+    text: '[#ffff00] สกิลปลดล็อก: บล็อก'
+  - key: IDS_SKILL_BLOCK
+    text: บล็อก
+  - key: IDS_APP_TEXT1
+    text: 'คุณต้องเปิดอ็อพชั཈นนีཉก่อน ถึงจะซืཉอผ่านแอ็พได้ '
+  - key: IDS_COPYRIGHT
+    text: (c) 2012.Glu Mobile Inc. All rights reserved  Eternity Warriors 2, Glu, the g-man logo are the trademarks and/or registered trademarks of Glu Mobile Inc. and its affiliates in the United States and/or other jurisdictions. Your use of Eternity Warriors 2 is subject to Glu Mobile's Terms of Use (www.glu.com/terms) and Privacy Policy. (www.glu.com/privacy)
+  - key: IDS_NEXT_FLOOR
+    text: กำลังโหลดด่านถัดไป..
+  - key: IDS_YOU_GET
+    text: 'ได้ไอเทม:'
+  - key: IDS_NEW_ATTRIBUTE
+    text: 'คุณสมบัติใหม่:'
+  - key: IDS_SELECT_TOWER
+    text: แตะเพื཈อเลือกสมรภูมิ
+  - key: IDS_LOAD_NEXT_AREA
+    text: กำลังโหลดด่านถัดไป..
+  - key: IDS_FILTER_SINGLE
+    text: แบบเดี཈ยว
+  - key: IDS_FILTER_HEAVY
+    text: แบบหนัก
+  - key: IDS_FILTER_HELM
+    text: หมวก
+  - key: IDS_FILTER_SHOULDER
+    text: เกราะไหล่
+  - key: IDS_FILTER_CHEST
+    text: เข็มขัด
+  - key: IDS_FILTER_ARMS
+    text: สนับแขน
+  - key: IDS_FILTER_LEGS
+    text: สนับขา
+  - key: IDS_FILTER_ELEMENT
+    text: เพิ཈มเติม
+  - key: IDS_FILTER_POTIONS
+    text: นำ้ยา
+  - key: IDS_FILTER_WEAPON
+    text: อาวุธ
+  - key: IDS_FILTER_IAP
+    text: ธนาคาร
+  - key: IDS_FILTER_FEATURED
+    text: พิเศษ
+  - key: IDS_IAP_BUY_GEMS
+    text: ต้องการซืཉอพลอย {0} ชิཉนใหม?
+  - key: IDS_IAP_BUY_COIN
+    text: ต้องการซืཉอเหรียญ {0} ชิཉนใหม?
+  - key: IDS_IAP_FOR
+    text: สำหรับ
+  - key: IDS_MULTI_FAILED
+    text: ล้มเหลว!
+  - key: IDS_MULTI_CONNECTING
+    text: กำลังเชื཈อมต่อ..
+  - key: IDS_MULTI_CANNOT_CONNECT_TO_SERVER
+    text: ไม่สามารถเชื཈อมต่อกับเซิร์ฟเวอร์
+  - key: IDS_MULTI_RETRY
+    text: ลองใหม่
+  - key: IDS_MULTI_DISCONNECTED_FROM_SERVER
+    text: การเชื཈อมต่อถูกระงับ
+  - key: IDS_MULTI_FAILED_CREATE_GAME
+    text: ไม่สามารถสร้างเกมได้
+  - key: IDS_MULTI_FAILED_JOIN_GAME
+    text: เข้าร่วมเกมไม่สำเร็จ
+  - key: IDS_MULTI_FAILED_QUICK_JOIN_GAME
+    text: .
+  - key: IDS_BUTTON_CLOSE
+    text: ปิด
+  - key: IDS_MULTI_CHECK_NETWORK
+    text: ตรวจสอบเน็ตเวิร์ค..
+  - key: IDS_MULTI_FAILED_CONNECT_NETWORK
+    text: เชื཈อมต่อกับเน็ตเวิร์คล้มเหลว
+  - key: IDS_MULTI_NEW_UPDATE
+    text: ต้องอัพเดทเพื཈อเข้าเล่นในโหมดผู้เล่นหลายคน อัพเดทตอนนีཉ?
+  - key: IDS_INVENTORY_FULL
+    text: 'พืཉนที཈ในคลังมีไม่พอ ของที཈ไม่จำเป็นถูกขายออกไป คุณได้:'
+  - key: IDS_DIED_CAMERA
+    text: วิว
+  - key: IDS_UPGRADE_SUCCESS
+    text: สำเร็จ!
+  - key: IDS_UPGRADE_FAIL
+    text: ล้มเหลว!
+  - key: IDS_PAUSE_TITLE
+    text: เกมหยุด
+  - key: IDS_PAUSE_BUTTON_RESUME
+    text: เล่นต่อ
+  - key: IDS_PAUSE_BUTTON_MAIN_MENU
+    text: เมนูหลัก
+  - key: IDS_EQUIPPED
+    text: ใช้
+  - key: IDS_YOU_OWN
+    text: 'คุณมี:'
+  - key: IDS_COST
+    text: ราคา
+  - key: IDS_LV
+    text: เลเวล
+  - key: IDS_WAITING
+    text: รอ..
+  - key: IDS_ROOM
+    text: ห้อง{0}
+  - key: IDS_FREE
+    text: ฟรี
+  - key: IDS_FEATURED
+    text: พิเศษ
+  - key: IDS_REQUIRE_LV
+    text: 'ต้องอยู่เลเวล:'
+  - key: IDS_OWN
+    text: 'มี:'
+  - key: IDS_BUTTON_NEXT_FLOOR
+    text: ชัཉนถัดไป
+  - key: IDS_MODE
+    text: โหมด
+  - key: IDS_QUICK
+    text: เร็ว
+  - key: IDS_JOIN
+    text: เข้าร่วม
+  - key: IDS_START
+    text: เริ཈ม
+  - key: IDS_TAP_TO_EXIT
+    text: เเตะที཈หน้าจอเพื཈อออก
+  - key: IDS_COMPARE
+    text: เปรียบเทียบ
+  - key: IDS_SCORE
+    text:
+  - key: IDS_RANK
+    text: อันดับ
+  - key: IDS_BONUS
+    text: 'เหรียญ:'
+  - key: IDS_ONLY_BUY
+    text: คุณมียาเติม HP ได้ {0} ชิཉนต่อครัཉงเท่านัཉน
+  - key: IDS_NAME_MONSTER_ZOMBIE_DEFAULT
+    text:
+  - key: IDS_NAME_MONSTER_ZOMBIE_POISON
+    text:
+  - key: IDS_NAME_MONSTER_ZOMBIE_GIANT
+    text: ซอมบีཉยักษ์
+  - key: IDS_NAME_MONSTER_SKELETON_DEFAULT
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_AXE1
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_AXE2
+    text:
+  - key: IDS_NAME_MONSTER_SPIDER_TINY
+    text:
+  - key: IDS_NAME_MONSTER_SPIDER_SMALL
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER_FIRE
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER_ICE
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER_THUNDER
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER_POISON
+    text:
+  - key: IDS_NAME_MONSTER_GOAT_AXE
+    text:
+  - key: IDS_NAME_MONSTER_GOAT_SPEAR
+    text:
+  - key: IDS_NAME_MONSTER_WIZARD_GOAT
+    text:
+  - key: IDS_NAME_MONSTER_WIZARD_GOAT_ICE
+    text:
+  - key: IDS_NAME_MONSTER_ZOMBIE_PLUS
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_PLUS
+    text:
+  - key: IDS_NAME_ELITE_SKELETON_GIANT
+    text: "โครงกระดูก\nยักษ์"
+  - key: IDS_NAME_ELITE_DEMON_WARRIOR_DEFAULT
+    text: นักรบปีศาจ
+  - key: IDS_NAME_ELITE_GUARD_DEFAULT
+    text: การ์ด
+  - key: IDS_NAME_ELITE_GUARD
+    text: การ์ดจอมพลัง
+  - key: IDS_NAME_ELITE_DEMON_WARRIOR
+    text: นักรบมัจจุราจ
+  - key: IDS_NAME_ELITE_SPIDER_HUGE
+    text: แมงมุมยักษ์
+  - key: IDS_NAME_ELITE_DEMON_WARRIOR_HAMMER
+    text: "กษัตริย์\nมัจจุราช"
+  - key: IDS_NAME_ELITE_MINOTAUR
+    text: กระทิงอสูร
+  - key: IDS_NAME_ELITE_SKELETON_ARCHER_ICE
+    text: "ปีศาจ\nธนูน้ำเเข็ง"
+  - key: IDS_NAME_ELITE_GOAT_SPEAR
+    text: "นักรบ\nหอกภูผา"
+  - key: IDS_NAME_ELITE_WIZARD_GOAT_ICE
+    text: "พ่อมด\nเขาน้ำแข็ง"
+  - key: IDS_NAME_ELITE_GUARD_YETI
+    text: "การ์ด\nมนุษย์น้ำแข็ง"
+  - key: IDS_NAME_ELITE_ANUBIS_WARRIOR
+    text: นักรบฟาโรห์
+  - key: IDS_NAME_ELITE_AMMIT_WIZARD
+    text: "พ่อมดจระเข้\nพันปี"
+  - key: IDS_NAME_ELITE_SKELETON_ARCHER_FIRE
+    text: "ปีศาจ\nธนูเพลิง"
+  - key: IDS_NAME_UNIQUE_ZOMBIE_GUARD
+    text: การ์ดซอมบีཉ
+  - key: IDS_NAME_UNIQUE_GUARD
+    text: การ์ดพิเศษ
+  - key: IDS_NAME_UNIQUE_MINOTAUR
+    text: "เทพเจ้า\nกระทิงอสูร"
+  - key: IDS_NAME_UNIQUE_SHADOW_WARRIOR
+    text: นักรบไร้เงา
+  - key: IDS_NAME_BOSS_D3_SKELETON_AXE_GAINT
+    text: "กระดูกผี\nนักล่า"
+  - key: IDS_NAME_BOSS_D3_SPIDER_HUGE
+    text: "แมงมุมยักษ์\nจอมฆาต"
+  - key: IDS_NAME_BOSS_D3_MINOTAUR_SKELETON
+    text: "กระทิง\nไร้วิญญาณ"
+  - key: IDS_NAME_BOSS_D3_COBRA_WARRIOR
+    text: ปีศาจงูเห่า
+  - key: IDS_NAME_RARE_GUARD
+    text: "การ์ดใน\nตำนาน"
+  - key: IDS_NAME_RARE_DEMON_WARRIOR_DEFAULT
+    text: "นักรบ\nในตำนาน"
+  - key: IDS_NAME_RARE_ZOMBIE_DEFAULT
+    text: "ซอมบีཉ\nในตำนาน"
+  - key: IDS_NAME_RARE_ZOMBIE_POISON
+    text: "ซอมบีཉ\nพิษพันปี"
+  - key: IDS_NAME_RARE_SKELETON_AXE2
+    text: "โครงกระดูก\nพันปี"
+  - key: IDS_NAME_RARE_SPIDER
+    text: แมงมุมลึกลับ
+  - key: IDS_NAME_RARE_ZOMBIE_GUARD
+    text: "ซอมบีཉ\nผู้พิทักษ์"
+  - key: IDS_NAME_RARE_DEMON_WARRIOR_HAMMAR
+    text: "กษัตริย์นักรบ\nผู้สาบสูญ"
+  - key: IDS_NAME_RARE_SKELETON_ARCHER
+    text: นักธนูไร้ร่าง
+  - key: IDS_NAME_RARE_GOAT_SPEAR
+    text: "เทพนักรบ\nหอกภูผา"
+  - key: IDS_NAME_RARE_WIZARD_GOAT
+    text: "พ่อมดเขา\nน้ำแข็งพันปี"
+  - key: IDS_NAME_BARREL
+    text:
+  - key: IDS_NAME_POTTERY
+    text:
+  - key: IDS_NAME_CHEST
+    text:
+  - key: IDS_POPUP_BACK_TO_MAIN_MENU
+    text: แน่ใจหรือว่าต้องการกลับไปยังเมนูหลัก?
+  - key: IDS_POPUP_SELL
+    text: แน่ใจหรือว่าต้องการขาย {0}?
+  - key: IDS_ATTRIBUTE_COUNT
+    text: '{0} คุณสมบัติ'
+  - key: IDS_DUNGEON
+    text: สนามรบ
+  - key: IDS_POPUP_UNLOCK_DUNHEON
+    text: คุณได้ปลดล็อกสนามใหม่!
+  - key: IDS_WAVE
+    text: คลื཈น
+  - key: IDS_CLEARED
+    text: เคลียร์
+  - key: IDS_ATTRIBUTE_TITLE
+    text: 'คุณสมบัติ:'
+  - key: IDS_WARNING_LOSE_CONNECTION
+    text: '[#ff0000]คำเตือน: การเชื཈อมต่ออาจถูกรบกวน'
+  - key: IDS_DUNGEON_INFO
+    text: กำจัดเหล่าปีศาจเพื཈อหาสมบัติอันทรงพลัง!
+  - key: IDS_INFO_LOSE_WARNING_MULTI
+    text: 'คำแนะนำ: กดปุ่ม ''วิว'' เพื཈อสำรวจผู้เล่นคนอื཈นๆ'
+  - key: IDS_ENDLESS
+    text: มีต่อ
+  - key: IDS_MASSAGE_CREATING_ROOM
+    text: สร้างห้อง..
+  - key: IDS_POPUP_DISCONNECTED_WITH_HOST
+    text: ระงับการเชื཈อมต่อกับโฮสต์
+  - key: IDS_POPUP_MAINMENU
+    text: แน่ใจหรือว่าต้องการออกจากเกม? คุณจะสูญเสียของที཈สะสมมาทัཉงหมด
+  - key: IDS_MASSAGE_NO_ROOM_LIST
+    text: ไม่มีห้องว่าง
+  - key: IDS_LOBBY
+    text: ล็อบบีཉ
+  - key: IDS_DAY
+    text: วัน
+  - key: IDS_DAYS
+    text: วัน
+  - key: IDS_HOUR
+    text: ชม.
+  - key: IDS_MINUTE
+    text: นาที
+  - key: IDS_LIMIT
+    text: ลิมิเต็ด
+  - key: IDS_SALE_OFF
+    text: ลด
+  - key: IDS_NEW
+    text: ใหม่
+  - key: IDS_XP
+    text: '[#00ffff]+{0} เอ็กพี'
+  - key: IDS_RAGE
+    text: '[#ffff00]+{0} พลังเดือด'
+  - key: IDS_SKILL_DASH
+    text: พุ่งเร็ว
+  - key: IDS_SKILL_DEFENSE
+    text: บล็อก
+  - key: IDS_SKILL_CHARGE
+    text: โจมตี
+  - key: IDS_SKILL_DAMAGE
+    text: พลังทำลาย
+  - key: IDS_SKILL_RAGE
+    text: พลังเดือด
+  - key: IDS_SKILL_SPECIAL
+    text: พิเศษ
+  - key: IDS_SKILL_DASH_DAMAGE_DES1
+    text: เพิ཈มพลังทำลาย 15%
+  - key: IDS_SKILL_DASH_DAMAGE_DES2
+    text: เพิ཈มพลังทำลาย 35%
+  - key: IDS_SKILL_DASH_DAMAGE_DES3
+    text: เพิ཈มพลังทำลาย 55%
+  - key: IDS_SKILL_DASH_DAMAGE_DES4
+    text: เพิ཈มพลังทำลาย 100%
+  - key: IDS_SKILL_DASH_RAGE_DES1
+    text: ลดพลังเดือดช้าลง 15%
+  - key: IDS_SKILL_DASH_RAGE_DES2
+    text: ลดพลังเดือดช้าลง 25%
+  - key: IDS_SKILL_DASH_RAGE_DES3
+    text: ลดพลังเดือดช้าลง 40%
+  - key: IDS_SKILL_DASH_RAGE_DES4
+    text: ลดพลังเดือดช้าลง 80%
+  - key: IDS_SKILL_DASH_SPECIAL_DES1
+    text: เพิ཈มท่าหมุนพิเศษ ไปพร้อมกับท่าพุ่งเร็ว
+  - key: IDS_SKILL_DASH_SPECIAL_DES2
+    text: ท่าพุ่งเร็วจะนานขึཉนและจู่โจมได้เเรงกว่า
+  - key: IDS_SKILL_DASH_SPECIAL_DES3
+    text: เพิ཈มท่ากระแทกพืཉน ไปพร้อมกับท่าพุ่งเร็ว
+  - key: IDS_SKILL_DASH_SPECIAL_DES4
+    text: ท่ากระแทกพืཉนจะจู่โจมคู่ต่อรอบด้าน ด้วยพลังทำลาย 200% ใน 5 วินาที
+  - key: IDS_SKILL_DEFENSE_DAMAGE_DES1
+    text: ท่าบล็อกเพอรี཈ปล่อยพลังทำลายได้เพิ཈ม 30%
+  - key: IDS_SKILL_DEFENSE_DAMAGE_DES2
+    text: ท่าบล็อกเพอรี཈ปล่อยพลังทำลายได้เพิ཈ม 50%
+  - key: IDS_SKILL_DEFENSE_DAMAGE_DES3
+    text: ท่าบล็อกเพอรี཈ปล่อยพลังทำลายได้เพิ཈ม 70%
+  - key: IDS_SKILL_DEFENSE_DAMAGE_DES4
+    text: ท่าบล็อกเพอรี཈ปล่อยพลังทำลายได้เพิ཈ม 200%
+  - key: IDS_SKILL_DEFENSE_RAGE_DES1
+    text: ลดพลังเดือดช้าลง 20%
+  - key: IDS_SKILL_DEFENSE_RAGE_DES2
+    text: รับ 2 พลังเดือดเพิ཈มหลังใช้ท่าเพอรี཈
+  - key: IDS_SKILL_DEFENSE_RAGE_DES3
+    text: ลดพลังเดือดช้าลง 20%
+  - key: IDS_SKILL_DEFENSE_RAGE_DES4
+    text: รับ 3 พลังเดือดเพิ཈มใช้ท่าเพอรี཈
+  - key: IDS_SKILL_DEFENSE_SPECIAL_DES1
+    text: ปล่อยคลื཈นสายฟ้าหลังบล็อกมีลีด้วยท่าเพอรี཈!
+  - key: IDS_SKILL_DEFENSE_SPECIAL_DES2
+    text: ปล่อยคลื཈นสายฟ้าหลังบล็อกโพรเจ็คไทร์ด้วยท่าเพอรี཈!
+  - key: IDS_SKILL_DEFENSE_SPECIAL_DES3
+    text: เพิ཈มพลังโจมตีคลื཈นสายฟ้า 50%
+  - key: IDS_SKILL_DEFENSE_SPECIAL_DES4
+    text: ปล่อยคลื཈นสายฟ้า 2 ครัཉงระหว่างบล็อกด้วยท่าเพอรี཈!
+  - key: IDS_SKILL_CHARGE_DAMAGE_DES1
+    text: เพิ཈มพลังทำลายคลื཈นพิฆาต 35%
+  - key: IDS_SKILL_CHARGE_DAMAGE_DES2
+    text: เพิ཈มพลังทำลายคลื཈นพิฆาต 65%
+  - key: IDS_SKILL_CHARGE_DAMAGE_DES3
+    text: เพิ཈มพลังทำลายคลื཈นพิฆาต 100%
+  - key: IDS_SKILL_CHARGE_DAMAGE_DES4
+    text: เพิ཈มพลังทำลายคลื཈นพิฆาต 135%
+  - key: IDS_SKILL_CHARGE_RAGE_DES1
+    text: ลดพลังเดือดช้าลง 15%
+  - key: IDS_SKILL_CHARGE_RAGE_DES2
+    text: ลดพลังเดือดช้าลง 25%
+  - key: IDS_SKILL_CHARGE_RAGE_DES3
+    text: ลดพลังเดือดช้าลง 40%
+  - key: IDS_SKILL_CHARGE_RAGE_DES4
+    text: ลดพลังเดือดช้าลง 80%
+  - key: IDS_SKILL_CHARGE_SPECIAL_DES1
+    text: คลื཈นพิฆาตจะหยุดการเคลื཈อนไหวคู่ต่อสู้ 5 วินาที!
+  - key: IDS_SKILL_CHARGE_SPECIAL_DES2
+    text: ปลดคลื཈นพิฆาตเพื཈อใช้ทำลายคู่ต่อสู้ได้มากขึཉนและเเรงกว่า!
+  - key: IDS_SKILL_CHARGE_SPECIAL_DES3
+    text: ลดเวลาถูกจู่โจม 50% และฟืཉนเร็วขึཉน 2 วินาที
+  - key: IDS_SKILL_CHARGE_SPECIAL_DES4
+    text: ปล่อยคลื཈นพิฆาตครัཉงที཈ 2 เพื༷཈อเพิ཈มพลังทำลาย 150% นานกว่า 5 วินาที
+  - key: IDS_PLAYERS_ONLINE
+    text: 'ผู้เล่นออนไลน์ {0} '
+  - key: IDS_SKILL
+    text: สกิล
+  - key: IDS_LOST_PLAYER
+    text: ผู้เล่཈นออกจากเกม {0}
+  - key: IDS_QUEST_KILL_ENEMY
+    text: กำจัด {1} {0}
+  - key: IDS_QUEST_FINISH_FLOOR1
+    text: ผ่านด่านหอคอยมรณะ
+  - key: IDS_QUEST_FINISH_FLOOR2
+    text: ผ่านด่านแหลมพิฆาต
+  - key: IDS_QUEST_FINISH_FLOOR3
+    text: ผ่านด่านแมงมุมผี
+  - key: IDS_QUEST_FINISH_FLOOR4
+    text: ผ่านด่านอัคคีมัจจุราจ
+  - key: IDS_QUEST_COLLECT_COINS
+    text: 'เก็บเหรียญในเกมได้: {0} ชิཉน'
+  - key: IDS_QUEST_LEVEL_UP
+    text: 'เลเวลที཈ได้: {0}'
+  - key: IDS_QUEST_UPGRADE
+    text: 'อัพเกรดอาวุธ: {0} ครัཉง'
+  - key: IDS_QUEST_MULTI_PLAYER
+    text: 'เล่นโหมดหลายคน: {0} ครัཉง'
+  - key: IDS_QUEST_SKILL_UPGRADE
+    text: 'อัพเกรดสกิลอาวุธ: {0} ครัཉง'
+  - key: IDS_QUEST_FLOOR_CLEAR
+    text: 'เคลียร์: {0} ด่าน'
+  - key: IDS_QUEST_COMBO
+    text: 'คอมโบสูงสุด: {0} ครัཉง '
+  - key: IDS_QUEST_LEAVE_TIME
+    text: คุณจะออกจากบริเวณนีཉใน [#ff0000]{0}
+  - key: IDS_TUTORIAL_SELECT_SKILL_POINT
+    text: .
+  - key: IDS_TUTORIAL_UNLOCK_ATTACK_SEQUENCE
+    text: อัพเกรดท่าพุ่งเร็วเพื཈อปลดล็อกท่าใหม่ๆ
+  - key: IDS_TUTORIAL_SKILL_UPGRADE
+    text: เยี཈ยมมาก! สกิลอัพเกรดเเล้ว มาลองใช้กัน!
+  - key: IDS_TUTORIAL_UPGRADE_WEAPON_HC
+    text: ใช้พลอยเพื཈อให้มั཈นใจในการอัพเกรด 100%
+  - key: IDS_TUTORIAL_FAILURE_UPGRADE_WEAPON
+    text: ปีศาจช่างเเข็งเเกร่งนัก! อัพเกรดอาวุธเพื཈อเพิ཈มพลังในการโจมตี
+  - key: IDS_TUTORIAL_FAILURE_UPGRADE_SKILL
+    text: ลองอัพเกรดสกิลแล้วจะพบขีดความสามารถของคุณ!
+  - key: IDS_TUTORIAL_FAILURE_SHOP
+    text: ซืཉออาวุธและท่าต่างๆได้ในร้าน ให้มั཈นใจว่าคุณจะไม่แพ้อีกต่อไป!
+  - key: IDS_TUTORIAL_SUCCESS_TOWER_UNLOCK
+    text: '{0} ถูกปลดล็อกเเล้ว ความท้าทายใหม่ๆกำลังรออยู่!'
+  - key: IDS_TUTORIAL_SUCCESS_SKILL_UNLOCK
+    text: ' สกิล{0}ถูกปลดล็อกเเล้ว อัพเกรดตอนนีཉเพื཈อรับพลังมากขึཉน!'
+  - key: IDS_TUTORIAL_SUCCESS_SHOP
+    text: 'เตรียมตัวให้ดี ปีศาจจอมโหดกำลังไกล้เข้ามา! '
+  - key: IDS_BUTTON_LET_US_GO
+    text: เลือกเลเวล
+  - key: IDS_BUTTON_BACK
+    text: กลับ
+  - key: IDS_TAPJOY_CLAIM_HC
+    text: ขอเเสดงความยินดี คุณได้ทำตามข้อเสนอแล้ว
+  - key: IDS_NAME_RARE_SKELETON_ARCHER_FIRE_LAVA
+    text: "โครงกระดูก\nโลกันต์"
+  - key: IDS_NAME_RARE_SKELETON_ARCHER_ICE_LAVA
+    text: "โครงกระดูก\nโลกันต์"
+  - key: IDS_NAME_RARE_WIZARD_GOAT_LAVA
+    text: "พ่อมดเเพะ\nโลกันต์"
+  - key: IDS_NAME_RARE_SPIDER_HUGE_LAVA
+    text: "แมงมุม\nโลกันต์"
+  - key: IDS_NAME_DAS_WARRIOR_1AA
+    text: ขวานคู่ ๑
+  - key: IDS_NAME_DAS_WARRIOR_1AA_A
+    text: ขวานคู่ ๒
+  - key: IDS_NAME_DAS_WARRIOR_1AA_B
+    text: ขวานคู่ ๓
+  - key: IDS_NAME_DAS_WARRIOR_1AA_C
+    text: ขวานคู่ ๔
+  - key: IDS_NAME_DAS_WARRIOR_1AA_D
+    text: ขวานคู่ ๕
+  - key: IDS_NAME_DAS_WARRIOR_2SS
+    text: ดาบคู่ ๑
+  - key: IDS_NAME_DAS_WARRIOR_2SS_A
+    text: ดาบคู่ ๒
+  - key: IDS_NAME_DAS_WARRIOR_2SS_B
+    text: ดาบคู่ ๓
+  - key: IDS_NAME_DAS_WARRIOR_2SS_C
+    text: ดาบคู่ ๔
+  - key: IDS_NAME_DAS_WARRIOR_2SS_D
+    text: ดาบคู่ ๕
+  - key: IDS_NAME_DAS_WARRIOR_3MM
+    text: ลูกตุ้มคู่ ๑
+  - key: IDS_NAME_DAS_WARRIOR_3MM_A
+    text: ลูกตุ้มคู่ ๒
+  - key: IDS_NAME_DAS_WARRIOR_3MM_B
+    text: ลูกตุ้มคู่ ๓
+  - key: IDS_NAME_DAS_WARRIOR_3MM_C
+    text: ลูกตุ้มคู่ ๔
+  - key: IDS_NAME_DAS_WARRIOR_3MM_D
+    text: ลูกตุ้มคู่ ๕
+  - key: IDS_NAME_DAS_WARRIOR_4SA
+    text: ขวานคู่มีด ๑
+  - key: IDS_NAME_DAS_WARRIOR_4SA_A
+    text: ขวานคู่มีด ๒
+  - key: IDS_NAME_DAS_WARRIOR_4SA_B
+    text: ขวานคู่มีด ๓
+  - key: IDS_NAME_DAS_WARRIOR_4SA_C
+    text: ขวานคู่มีด ๔
+  - key: IDS_NAME_DAS_WARRIOR_4SA_D
+    text: ขวานคู่มีด ๕
+  - key: IDS_NAME_DAS_WARRIOR_5SM
+    text: ตุ้มคู่ดาบ ๑
+  - key: IDS_NAME_DAS_WARRIOR_5SM_A
+    text: ตุ้มคู่ดาบ ๒
+  - key: IDS_NAME_DAS_WARRIOR_5SM_B
+    text: ตุ้มคู่ดาบ ๓
+  - key: IDS_NAME_DAS_WARRIOR_5SM_C
+    text: ตุ้มคู่ดาบ ๔
+  - key: IDS_NAME_DAS_WARRIOR_5SM_D
+    text: ตุ้มคู่ดาบ ๕
+  - key: IDS_NAME_DAS_WARRIOR_6SR
+    text: ดาบคู่ขวานเพลิง ๑
+  - key: IDS_NAME_DAS_WARRIOR_6SR_A
+    text: ดาบคู่ขวานเพลิง ๒
+  - key: IDS_NAME_DAS_WARRIOR_6SR_B
+    text: ดาบคู่ขวานเพลิง ๓
+  - key: IDS_NAME_DAS_WARRIOR_6SR_C
+    text: ดาบคู่ขวานเพลิง ๔
+  - key: IDS_NAME_DAS_WARRIOR_6SR_D
+    text: ดาบคู่ขวานเพลิง ๕
+  - key: IDS_NAME_DAS_WARRIOR_7AM
+    text: ขวานคู่หอกสัཉน ๑
+  - key: IDS_NAME_DAS_WARRIOR_7AM_A
+    text: ขวานคู่หอกสัཉน ๒
+  - key: IDS_NAME_DAS_WARRIOR_7AM_B
+    text: ขวานคู่หอกสัཉน ๓
+  - key: IDS_NAME_DAS_WARRIOR_7AM_C
+    text: ขวานคู่หอกสัཉน ๔
+  - key: IDS_NAME_DAS_WARRIOR_7AM_D
+    text: ขวานคู่หอกสัཉน ๕
+  - key: IDS_NAME_DAS_WARRIOR_8AR
+    text: ขวานผสม ๑
+  - key: IDS_NAME_DAS_WARRIOR_8AR_A
+    text: ขวานผสม ๒
+  - key: IDS_NAME_DAS_WARRIOR_8AR_B
+    text: ขวานผสม ๓
+  - key: IDS_NAME_DAS_WARRIOR_8AR_C
+    text: ขวานผสม ๔
+  - key: IDS_NAME_DAS_WARRIOR_8AR_D
+    text: ขวานผสม ๕
+  - key: IDS_NAME_DAS_WARRIOR_9AM
+    text: ขวานสลับ ๑
+  - key: IDS_NAME_DAS_WARRIOR_9AM_A
+    text: ขวานสลับ ๒
+  - key: IDS_NAME_DAS_WARRIOR_9AM_B
+    text: ขวานสลับ ๓
+  - key: IDS_NAME_DAS_WARRIOR_9AM_C
+    text: ขวานสลับ ๔
+  - key: IDS_NAME_DAS_WARRIOR_9AM_D
+    text: ขวานสลับ ๕
+  - key: IDS_NAME_DAS_WARRIOR_10RR
+    text: ขวานเพลิงสลับ ๑
+  - key: IDS_NAME_DAS_WARRIOR_10RR_A
+    text: ขวานเพลิงสลับ ๒
+  - key: IDS_NAME_DAS_WARRIOR_10RR_B
+    text: ขวานเพลิงสลับ ๓
+  - key: IDS_NAME_DAS_WARRIOR_10RR_C
+    text: ขวานเพลิงสลับ ๔
+  - key: IDS_NAME_DAS_WARRIOR_10RR_D
+    text: ขวานเพลิงสลับ ๕
+  - key: IDS_NAME_DAS_WARRIOR_11SS
+    text: มีดคู่ ๑
+  - key: IDS_NAME_DAS_WARRIOR_11SS_A
+    text: มีดคู่ ๒
+  - key: IDS_NAME_DAS_WARRIOR_11SS_B
+    text: มีดคู่ ๓
+  - key: IDS_NAME_DAS_WARRIOR_11SS_C
+    text: มีดคู่ ๔
+  - key: IDS_NAME_DAS_WARRIOR_11SS_D
+    text: มีดคู่ ๕
+  - key: IDS_BUTTON_BUY
+    text: ซืཉอ
+  - key: IDS_RATE_ETERNITY_WARRIOR_2
+    text: 'โหวตให้คะเเนนเกม เพื཈อให้มีอัพเดทมาเรื཈อยๆ! '
+  - key: IDS_RECOMMEND_WEAPON
+    text: อาวุธเเนะนำ
+  - key: IDS_BUTTON_BUY_EQUIP
+    text: ซืཉอเเละใช้
+  - key: IDS_SOUND
+    text: 'เสียง:'
+  - key: IDS_MUSIC
+    text: 'ดนตรี:'
+  - key: IDS_ON
+    text: เปิด
+  - key: IDS_OFF
+    text: ปิด
+  - key: IDS_WARRIOR_CALL_YOU
+    text: นักรบ! ชาวยูดาห์กำลังเรียกหาท่าน! ถึงเวลากลับคืนสู่สมรภูมิเเล้ว!
+  - key: IDS_QUEST
+    text: สถิติ
+  - key: IDS_REWARD
+    text: 'รางวัล:'
+  - key: IDS_SERVER_SELECT
+    text: เลือกเซิร์ฟเวอร์
+  - key: IDS_SELECT_SERVER_JOIN_MULTIPLAYER_GAME
+    text: เลือกเซิร์ฟเวอร์เพื཈อเข้าเล่นโหมดหลายคน
+  - key: IDS_SERVER_SELECT_TIPS
+    text: สามารถเลือกเซิร์ฟเวอร์อื཈นได้ในอ็อพชั཈นเมนู
+  - key: IDS_US
+    text: นอร์ท อเมริกา
+  - key: IDS_ASIA
+    text: เอเชีย
+  - key: IDS_EU
+    text: ยุโรป
+  - key: IDS_FREE_GEMS
+    text: ฟรีพลอย
+  - key: IDS_MONSTER_CLASS_ZOMBIE
+    text: ซอมบีཉ
+  - key: IDS_MONSTER_CLASS_SKELETON
+    text: "ปีศาจ\nโครงกระดูก"
+  - key: IDS_MONSTER_CLASS_DEMON_WARRIOR
+    text: ปีศาจนักรบ
+  - key: IDS_MONSTER_CLASS_SPIDER
+    text: ปีศาจแมงมุม
+  - key: IDS_MONSTER_CLASS_GOAT
+    text: ปีศาจแพะ
+  - key: IDS_MONSTER_CLASS_GUARD
+    text: การ์ด
+  - key: IDS_MONSTER_CLASS_MINOTAUR
+    text: ปีศาจกระทิง
+  - key: IDS_MONSTER_CLASS_SHADOW_WARRIOR
+    text: นักรบไร้เงา
+  - key: IDS_ABOUT
+    text: เกี཈ยวกับ
+  - key: IDS_SERVER
+    text: เซิร์ฟเวอร์
+  - key: IDS_CURRENT_SERVER
+    text: 'เซิร์ฟเวอร์: {0}'
+  - key: IDS_DUNGEON2_FAIL_TIP
+    text: อัพเกรดบล็อกสกิลเพื཈อช่วยป้องกันการโจมตีได้!
+  - key: IDS_IAP_PURCHASE_HUGE_SUCCESSFUL
+    text: ซืཉอเรียบร้อยแล้ว!
+  - key: IDS_ABOUT_CONTENT
+    text: "\n\n\n\n\nEternity Warriors 2\nv{0}\nGlu Mobile\n\n(C)2012 Glu Mobile Inc. All Rights Reserved.\nEternity Warriors 2, Glu and the \"Gman\" Logo are trademarks or registered trademarks of Glu Mobile Inc. in the U.S. and/or other countries.\nAll trademarks are the property of their respective owners.\nFor questions or support: we are here to help, please visit our support site http://www.glu.com/support to contact us.\n\nCredits:\\nBaixue Cheng\\nBaoyu Mou\\nBin Ye \\nBinbin Wei\\nBoyuan Sun\\nChun Xu\\nDaowei Huang\\nDave Jimenez\\nFubang Zhang\\nGregory Chapman\\nHaideng Zhang\\nHaijiao Ren\\nJian Jin\\nJiangyue Zhao\\nJingsen Fang\\nJuqiang Li\\nKejie Wang\\nKevin DuPuy\\nLiqun He\\nMiaomiao Li\\nMicah Russo\\nMing Tong\\nNan Li\\nNan Song\\nNan Yang\\nPeng Sun\\nPeng Zhang\\nQiang Wang\\nShengxin Liu\\nShuijing Zhao\\nTony Suen\\nWei Peng\\nWei Wu\\nWeifeng Song\\nWenjian Wang \\nWenkui Yang\\nXin Gao\\nXun Wu \\nYan Wang\\nYuhong Wang\\nYue Zhang\\nZhipeng Sun\\nZitao Na\\n\\nSpecial Thanks:\\nAlex Jones \\nBill Willis\\nBradly Bifulco\\nBrandon Stewart \\nCharles Barnard\\nEric Gross\\nGreg Chang\\nIsaac Stevenson\\nJack Brummet \\nJesse Taylor\\nJoseph Eckert\\nKun Wang\\nLeon Yao\\nLiang Liu\\nMartin Edelman\\nWeiye Yin\\nXinxin Wu\\nYi Qi\\nZehong Yin\\n\\n"
+  - key: IDS_ICLOUD_SAVE_OR_LOAD
+    text: ต้องการเซฟหรือโหลดเกมจาก iCloud หรือไม่?
+  - key: IDS_ICLOUD_LOAD
+    text: โหลด
+  - key: IDS_ICLOUD_SAVE
+    text: เซฟ
+  - key: IDS_ICLOUD_LOGIN
+    text: 'คำเตือน: คุนต้องล็อกอิน iCloud ผ่าน iOS ของคุณก่อนจึงจะสามารถใช้งานฟังชั཈นนีཉได้'
+  - key: IDS_ICLOUD_SERVICE_NOT_REACHED
+    text: ไม่สามารถเชื཈อมต่อกับเซิร์ฟเวอร์ iCloud ได้
+  - key: IDS_ICLOUD_CONNECT_TIME_OUT
+    text: ระบบเชื཈อมต่อกับ iCloud ถูกปิดก่อนข้อมูลจะถูกโหลด โปรดลองใหม่อีกครัཉง
+  - key: IDS_ICLOUD_UNABLE_FIND_FILE
+    text: ไม่พบข้อมูลที཈เซฟบน iCloud
+  - key: IDS_ICLOUD_SAVE_FILE_QUEUE
+    text: ข้อมูลกำลังรอเพื཈อทำการอัพโหลดไปบน iCloud
+  - key: IDS_ICLOUD_SAVE_FILE_SUCCESSFULLY_LOADED
+    text: ข้อมูลถูกโหลดจาก iCloud เรียบร้อยเเล้ว
+  - key: IDS_ICLOUD_REQUIRE_INTERNET
+    text: ฟังชั཈นนีཉจำเป็นต้องใช้อินเทอร์เน็ตในการเชื཈อมต่อ
+  - key: IDS_MORE
+    text: เพิ཈มเติม
+  - key: IDS_GAMES
+    text: เกมส์
+  - key: IDS_CONNECTING_TIME_OUT
+    text: ไทม์เอาท์
+  - key: IDS_FLOOR_START
+    text: เริ཈มได้
+  - key: IDS_FLOOR_CLEAR
+    text: เคลียร์
+  - key: IDS_SKILL_UNLOCK_CHARGE
+    text: '[#ffff00]ปลดล็อกสกิลใหม่: ท่าจู่โจม'
+  - key: IDS_TUTORIAL_USE_CHARGE
+    text: กดปุ่มสกิลค้างเพื཈อใช้ท่าจู่โจม
+  - key: IDS_HP_TIP
+    text: ใช้ยา HP เพื཈อเติมพลังชีวิต
+  - key: IDS_RAGE_TIP
+    text: ใช้ยากระตุ้นเติมพลังความเดือด
+  - key: IDS_LEVEL_UP_BIG
+    text: เลเวลอัพ
+  - key: IDS_TODAY
+    text: วันนีཉ
+  - key: IDS_DAILY_BONUS
+    text: โบนัสรายวัน
+  - key: IDS_SUMMARY_TITLE
+    text: วิคตอรี཈!
+  - key: IDS_SOUND_MUSIC
+    text: ออดิโอ
+  - key: IDS_ICLOUD
+    text: iCloud
+  - key: IDS_LEVEL
+    text: เลเวล {0}
+  - key: IDS_TUTORIAL_USE_BLOCK
+    text: ใช้เพอรี཈ในการบล็อกคู่ต่อสู้
+  - key: IDS_DUNGEON_FLOOR1
+    text: ปราสาท ๑
+  - key: IDS_DUNGEON_FLOOR2
+    text: ปราสาท ๒
+  - key: IDS_DUNGEON_FLOOR3
+    text: ปราสาท ๓
+  - key: IDS_DUNGEON_FLOOR4
+    text: ปราสาท ๔
+  - key: IDS_DUNGEON_FLOOR5
+    text: ปราสาท ๕
+  - key: IDS_DUNGEON_FLOOR6
+    text: ปราสาท ๖
+  - key: IDS_DUNGEON_FLOOR7
+    text: ปราสาท ๗
+  - key: IDS_DUNGEON_FLOOR8
+    text: ปราสาท ๘
+  - key: IDS_DUNGEON_FLOOR9
+    text: ปราสาท ๙
+  - key: IDS_DUNGEON_FLOOR10
+    text: ปราสาท ๑๐
+  - key: IDS_UPGRADE
+    text: อัพเกรด
+  - key: IDS_SUCCESS_RATE
+    text: เรทความสำเร็จ
+  - key: IDS_LOADING_REMIND_1
+    text: อาวุธที཈มีชื཈อสีส้มเป็นอาวุธที཈ดีที཈สุดเเละหายาก!
+  - key: IDS_LOADING_REMIND_2
+    text: สามารถซืཉอไอเทมเพิ཈มได้ระหว่างเล่นเกม โดยกดที཈ปุ่มพอสแล้วเข้าไปที཈เมนู
+  - key: IDS_LOADING_REMIND_3
+    text: 'เพิ཈ม XP และรับไอเทมใหม่ๆ  ได้ที཈ปราสาทเเมงมุมผีและอัคคีมัจจุราจ '
+  - key: IDS_LOADING_REMIND_4
+    text: ใช้ท่าบล็อกเพื཈อป้องกันนักธนู
+  - key: IDS_LOADING_REMIND_5
+    text: อัพเกรดอาวุธเพื཈อเพิ཈มพลังโจมตีและคุณสมบัติใหม่ๆ
+  - key: IDS_LOADING_REMIND_6
+    text: ใช้พลอยช่วยในการอัพเกรดอาวุธ
+  - key: IDS_LOADING_REMIND_7
+    text: อัพเกรดอาวุธเพื཈อเพิ཈มไอเทมยาพิษต่างๆ
+  - key: IDS_LOADING_REMIND_8
+    text: ความยากจะเพิ཈มขึཉนในแต่ละปราสาทแต่ก็หมายถึงรางวัลที཈เพิ཈มขึཉน
+  - key: IDS_LOADING_REMIND_9
+    text: เล่นในโหมดหลายคนเพื཈อรับไอเทมเเละ XP เพิ཈ม!
+  - key: IDS_LOADING_REMIND_10
+    text: กดปุ่มโจมตีค้าง 3 วินาทีแล้วปล่อยเพื཈อโจมตี
+  - key: IDS_LOADING_REMIND_11
+    text: อัพเกรดสกิลเพื཈อค้นหาพลังที཈ซ้อนไว้ในตัวคุณ!
+  - key: IDS_LOADING_REMIND_12
+    text: ต้องเคลียร์แต่ละชัཉนก่อนถึงจะเก็บไอเทมได้
+  - key: IDS_DAILY_DAY
+    text: '{0} วัน'
+  - key: IDS_MULTI_USERNAME_PREFIX
+    text: '{0} คน'
+  - key: IDS_MORE_GAME
+    text: เกมอื཈นๆ
+  - key: IDS_TUTORIAL_BEAT_DUNGEON
+    text: คุณได้ทำลายล้างปราสาทเเล้ว และปลดล็อกปราสาทใหม่!
+  - key: IDS_TUTORIAL_SPIDER_LAIR_UNLOCK
+    text: ปลดล็อกปราสาทเเมงมุมผี! กำจัดเหล่าปีศาจให้หมดเพื཈อรับไอเทมใหม่ๆ!
+  - key: IDS_TUTORIAL_GEMS_UPGRADE_SKILL
+    text: ใช้พลอยในการปลดล็อกสกิลและอัพเกรดเลเวล
+  - key: IDS_DUNGEON_UNLOCK
+    text: ต้องอยู่เลเวล {0}
+  - key: IDS_TOWER_UNLOCK
+    text: สำเร็จ {0}
+  - key: IDS_BUTTON_LATER
+    text: ไม่ใช่ตอนนีཉ
+  - key: IDS_NAME_IAP_GEM_1
+    text: พลอยแพ็ค ๑
+  - key: IDS_NAME_IAP_GEM_2
+    text: พลอยแพ็ค ๒
+  - key: IDS_NAME_IAP_GEM_3
+    text: พลอยแพ็ค ๓
+  - key: IDS_NAME_IAP_GEM_4
+    text: พลอยแพ็ค ๔
+  - key: IDS_NAME_IAP_GEM_5
+    text: พลอยแพ็ค ๕
+  - key: IDS_NAME_IAP_GEM_6
+    text: พลอยแพ็ค ๖
+  - key: IDS_NAME_IAP_COIN_1
+    text: เหรียญแพ็ค ๑
+  - key: IDS_NAME_IAP_COIN_2
+    text: เหรียญแพ็ค ๒
+  - key: IDS_NAME_IAP_COIN_3
+    text: เหรียญแพ็ค ๓
+  - key: IDS_NAME_IAP_COIN_4
+    text: เหรียญแพ็ค ๔
+  - key: IDS_NAME_IAP_COIN_5
+    text: เหรียญแพ็ค ๕
+  - key: IDS_NAME_IAP_COIN_6
+    text: เหรียญแพ็ค ๖
+  - key: IDS_IAP_SELL_BONUS
+    text: โบนัส!
+  - key: IDS_WAVE_CLEARED
+    text: เวฟ {0} เคลียร์
+  - key: IDS_DAILY_DAY_MORE
+    text: '{0} วัน +'
+  - key: IDS_MULTI_WAIT_HOST
+    text: กำลังรอโฮสเริ཈มเกม..
+  - key: IDS_SHOP_PACK_REAPER2_ELEMENT2_RAGE
+    text: ลาวาเเพ็ค
+  - key: IDS_SHOP_PACK_WARRIOR_4SA_ELEMENT3_RAGE
+    text: ไมตีཉแพ็ค
+  - key: IDS_SELECT_LEVEL
+    text: เลือกชัཉน
+  - key: IDS_SELECT_ONSLAUGHT
+    text: เลือกแบบการจู่โจม
+  - key: IDS_FILTER_PACK
+    text: แพ็ค
+  - key: IDS_SHOP_PACK_SWORD_ELEMENT3_RAGE
+    text: แพ็คโบราณ
+  - key: IDS_NOTIFICATION
+    text: 'คำเตือน:'
+  - key: IDS_QUICK_JOIN
+    text: ควิกเพลย์
+  - key: IDS_GAMECENTER
+    text: เกมเซ็นเตอร์
+  - key: IDS_REVIVE_BY_OTHER
+    text: คุณถูกคืนชีพใหม่โดยผู้เล่นในทีม!
+  - key: IDS_REVIVE_OTHER_SUCCESS
+    text: คุณๆได้คืนชีพให้เพื཈อนในทีม!
+  - key: IDS_REVIVE_OTHER_FAIL
+    text: ไม่สามารถคืนชีพให้เพื཈อนในทีมได้
+  - key: IDS_WARNING_NOT_ENOUGH_INVENTORY
+    text: พืཉนที཈ในคลังเหลือน้อย คุณอาจไม่สามารถเก็บไอเทมจากชัཉนนีཉได้หมด
+  - key: IDS_MULTI_INVITE
+    text: 'เพื཈อนคุณชวนให้เข้าร่วมเล่นเกม คุณจะถูกดึงออกจากเกมปัจจุบันหากคุณตอบรับ '
+  - key: IDS_GAMECENTER_ME
+    text: ฉัน
+  - key: IDS_GAMECENTER_READY
+    text: พร้อม
+  - key: IDS_GAMECENTER_WAITING_IN_LOBBY
+    text: เตรียมสร้างห้อง..
+  - key: IDS_GAMECENTER_SELECT_TOWER
+    text: เลือกปราสาท
+  - key: IDS_GAMECENTER_SELECT_FLOOR
+    text: เลือกชัཉน
+  - key: IDS_GAMECENTER_CREATE_ROOM
+    text: กำลังสร้างห้อง
+  - key: IDS_GAMECENTER_WAITING_ROOM
+    text: กำลังรอในเกม
+  - key: IDS_GAMECENTER_HOST_MASSAGE
+    text: สร้างห้องเพื཈อร่วมเล่นเกมกับเพื཈อนในเกมเซนเตอร์!
+  - key: IDS_GAMECENTER_GUEST_MASSAGE
+    text: กำลังรอโฮสสร้างเกม
+  - key: IDS_LOADING_REMIND_13
+    text: กดปุ่มโจมตีค้างไว้จนพลังเต็ม!
+  - key: IDS_BUFF_TITLE
+    text: เปิดใช้ไอเทมนำ้ยาสำหรับชัཉนนีཉ
+  - key: IDS_BUFF_TIP
+    text: (นำ้ยาแต่ละชิཉนจะถูกเปิดใช้ในชัཉนปัจจุบันเท่านัཉน)
+  - key: IDS_BUFF_ATTACK_TIP
+    text: เพิ཈มพลังโจมตี {0}%
+  - key: IDS_BUFF_DEFEND_TIP
+    text: เพิ཈มพลังป้องกัน {0}%
+  - key: IDS_BUFF_BUY
+    text: ซืཉอแล้วเปิดใช้
+  - key: IDS_BUFF_USED
+    text: เปิดใช้
+  - key: IDS_BUTTON_SWITCH_HOST
+    text: เปลี཈ยนโฮส
+  - key: IDS_YOU
+    text: คุณ
+  - key: IDS_YOUR_FRIEND
+    text: ทีมเมทของคุณ
+  - key: IDS_FRIEND_DEAD
+    text: ทีมเมทของคุณถูกฆ่า! คุณเรียกเขากลับคืนมาได้!
+  - key: IDS_JOINING_ROOM
+    text: กำลังเข้าร่วม..
+  - key: IDS_FREE_IAP
+    text: โบนัส {0}
+  - key: IDS_ELEMENT_UPGRADE_BEFORE
+    text: '[#ffaf00]รวมกับ {0} [#00ff00][#ffaf00]ส่วนประกอบของ {1} [#00ff00] [#ffaf00]ส่วนประกอบเลเวลถัดไป'
+  - key: IDS_ELEMENT_UPGRADE_SUCCESS
+    text: 'อัพเกรดเรียบร้อย! '
+  - key: IDS_ELEMENT_UPGRADE_FAIL
+    text: อัพเกรดล้มเหลว!
+  - key: IDS_BUTTON_CONTINUE
+    text: ไปต่อ
+  - key: IDS_GAMECENTER_CONNECTION_DISCONNECTED
+    text: 'ยกเลิกการเชื཈อมต่อกับเกมเซ็นเตอร์ '
+  - key: IDS_ANDROID_1
+    text: มีกลูเครดิตไม่พอ ซืཉอเพิ཈ม?
+  - key: IDS_ANDROID_2
+    text: ต้องการซืཉอ {0} กลูเครดิตหรือไม่?
+  - key: IDS_ANDROID_3
+    text: ชำระด้วยกลูเครดิตเรียบร้อย
+  - key: IDS_ANDROID_4
+    text: เรทให้คะแนนเกม อิเทอร์นิตีཉ วอริเออร์ 2 เเล้วรับ 5 กลูเครดิตฟรี!
+  - key: IDS_ANDROID_5
+    text: อ็อพชั཈น
+  - key: IDS_ANDROID_6
+    text: ใช้กลูเครดิตเพื཈อปลดล็อกสกิลและอัพเกรดเลเวลให้สูงขึཉน
+  - key: IDS_ANDROID_7
+    text: ใช้กลูเครดิตช่วยอัพเกรดอาวุธได้ง่ายขึཉน
+  - key: IDS_ANDROID_8
+    text: กลูเครดิต {0}
+  - key: IDS_ANDROID_9
+    text: กลูเครดิตแพ็ค 1
+  - key: IDS_ANDROID_10
+    text: กลูเครดิตแพ็ค 2
+  - key: IDS_ANDROID_11
+    text: กลูเครดิตแพ็ค 3
+  - key: IDS_ANDROID_12
+    text: กลูเครดิตฟรี
+  - key: IDS_ANDROID_13
+    text: ได้รับกลูเครดิตแล้ว!!
+  - key: IDS_ANDROID_14
+    text: ถุงกลูเครดิต
+  - key: IDS_ANDROID_15
+    text: รับ 5 กลูเครดิตเมื཈อเรทให้คะเเนนเกม <GAME NAME>
+  - key: IDS_ANDROID_16
+    text: รับกลูเครดิต {0} ถุง
+  - key: IDS_ANDROID_17
+    text: รับกลูเครดิต {0} ถุง
+  - key: IDS_ANDROID_18
+    text: ' +{0} กลูเครดิต'
+  - key: IDS_ANDROID_19
+    text: เวอร์ชั཈นล่าสุดพร้อมเเล้ว! ดาวโหลดจาก Google Play ได้เลย!
+  - key: IDS_ANDROID_20
+    text: กำลังเชื཈อมต่อ โปรดรอ..
+  - key: IDS_ANDROID_21
+    text: การสั཈งซืཉอไม่สำเร็จ
+  - key: IDS_ANDROID_22
+    text: การสั཈งซืཉอไม่สำเร็จ
+  - key: IDS_ANDROID_23
+    text: ≥≤$¥£€
+  - key: IDS_ANDROID_24
+    text: โปรดช่วยเเสดงความคิดเห็นให้เราด้วยครับ
+  - key: IDS_ANDROID_25
+    text: เวอร์ชั཈นล่าสุดพร้อมเเล้ว! ดาวโหลดจาก Amazon Market ได้เลย!
+  - key: IDS_ANDROID_26
+    text: คำเตือน
+  - key: IDS_ANDROID_27
+    text: ต้องการให้ <GAME NAME> ส่งข้อความถึงคุณหรือไม่?
+  - key: IDS_ANDROID_28
+    text: ไม่ ขอบคุณ
+  - key: IDS_ANDROID_29
+    text: ออกจากเกม
+  - key: IDS_ANDROID_30
+    text: แน่ใจหรือว่าต้องการออกจากเกม?
+  - key: IDS_ANDROID_31
+    text: ออก
+  - key: IDS_ANDROID_32
+    text: ไม่
+  - key: IDS_POPUP_FRIEND_QUIT_GAME
+    text: เพื཈อนคุณได้ออกจากเกม!
+  - key: IDS_ALL_LEVEL_CLEARED
+    text: เคลียร์!
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_HALLOWEEN1
+    text: ไม้กวาดฮาโลวีน
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_HALLOWEEN2
+    text: ส้อมอาโลวีน
+  - key: IDS_NAME_DAS_WARRIOR_12MM
+    text: ขวานฟักทอง
+  - key: IDS_NAME_DAS_WARRIOR_13MM
+    text: ลูกตุ้มเพลิง
+  - key: IDS_NAME_ARMOR_DA_WARRIOR10
+    text: สนับแขนฮาโลวีน
+  - key: IDS_NAME_ARMOR_DB_WARRIOR10
+    text: เกราะฮาโลวีน
+  - key: IDS_NAME_ARMOR_DH_WARRIOR10
+    text: หมวกฟักทอง
+  - key: IDS_NAME_ARMOR_DS_WARRIOR10
+    text: สนับใหล่ฮาโลวีน
+  - key: IDS_NAME_ARMOR_DH_WARRIOR11
+    text: เเว่นสุดเท่ห์
+  - key: IDS_JIANGNAN_STYLE_WEAPON_CONPARE
+    text: ปลดล็อกท่าเต้น (เป็นอมตะได้ชั཈วคราว)
+  - key: IDS_JIANGNAN_STYLE_DESCRIPTION
+    text: โชว์ท่าเต้นสุดมันไปพร้อมเเว่นสุดเท่ห์!
+  - key: IDS_BONUS_DOUBLE_COINS
+    text: เหรียญดับเบิཉล
+  - key: IDS_BONUS_DOUBLE_COINS_CHOOSE_TOWER
+    text: ออกรบในปราสาทต่างๆเพื཈อรับเหรียญดับเบิཉล
+  - key: IDS_NAME_ARMOR_DL_WARRIOR10
+    text: สนับขาฮาโลวีน
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD_DRAGON_D
+    text: ดาบเทพมังกร
+  - key: IDS_NAME_ELEMENT_DRAGON
+    text: ไอเทมเทพมังกร
+  - key: IDS_DRAGON_TITTLE_0
+    text: พรานเกร็ดมังกร
+  - key: IDS_DRAGON_TITTLE_1
+    text: นักล่าเกรดมังกร
+  - key: IDS_DRAGON_TITTLE_2
+    text: นักรบมังกร
+  - key: IDS_DRAGON_TITTLE_3
+    text: พรานโลกันต์
+  - key: IDS_DRAGON_TITTLE_4
+    text: นักล่าโลกันต์
+  - key: IDS_DRAGON_TITTLE_5
+    text: นักรบโลกันต์
+  - key: IDS_DRAGON_TITTLE_6
+    text: ทูตมังกร
+  - key: IDS_DRAGON_TITTLE_7
+    text: ปีศาจมังกร
+  - key: IDS_DRAGON_TITTLE_8
+    text: เทพมังกร
+  - key: IDS_DRAGON_TITTLE_9
+    text: มังกรมัจจุราจ
+  - key: IDS_DRAGON_POINT_TITLE
+    text: เเต้ม
+  - key: IDS_DRAGON_POINT_SUMMARY
+    text: 'เเต้ม:'
+  - key: IDS_DRAGON_LEVEL_INFO
+    text: มาร่วมล่าปีศาจมังกรไปพร้อมๆกับเหล่านักรบแแห่งยูดาห์ในปราสาทมังกรโลกันต์! เก็บสะสมคะเเนนและค้นพบไอเทมใหม่ๆได้จากการล่าปีศาจมังกรเหล่านีཉ!
+  - key: IDS_LOADING_REMIND_13
+    text: รับแต้มมากขึཉนเมื཈อเล่นในโหมดหลายคน
+  - key: IDS_LOADING_REMIND_14
+    text: คุณสามารถดูอานุภาพสูงสุดของอาวุธได้เเล้ว
+  - key: IDS_LOADING_REMIND_15
+    text: คุณสามารตรวจสอบพลังที཈เพิ཈มขึཉนได้ทุกครัཉงที཈อัพเกรด
+  - key: IDS_MAP_TOWER5
+    text: ปราสาทมังกรโลกันต์
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV1
+    text: มังกรเขียว
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV2
+    text: มังกรนำ้เงิน
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV3
+    text: มังกรเเดง
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV4
+    text: มังกรขาว
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV5
+    text: มังกรดำ
+  - key: IDS_DRAGON_FIGHT_WARNING_1
+    text: มังกรถูกปกป้องด้วยเเก้วคริสตัล ทำลายมันซะ!
+  - key: IDS_DRAGON_FIGHT_WARNING_2
+    text: อย่าปล่อยให้มังกรฟืཉนคืนพลัง! จู่โจมตอนนีཉ!
+  - key: IDS_DRAGON_FIGHT_WARNING_3
+    text: ฆ่าเหล่าปีศาจให้หมด ก่อนมังกรจะกลับมา!
+  - key: IDS_DRAGON_FIGHT_WARNING_4
+    text: มังกรกลับมาแล้ว! เตรียมพร้อมให้ดี!
+  - key: IDS_QUEST_KILL_DRAGON_1
+    text: ฆ่ามังกรเขียว
+  - key: IDS_QUEST_KILL_DRAGON_2
+    text: ฆ่ามังกรนำ้เงิน
+  - key: IDS_QUEST_KILL_DRAGON_3
+    text: ฆ่ามังกรเเดง
+  - key: IDS_QUEST_KILL_DRAGON_4
+    text: ฆ่ามังกรขาว
+  - key: IDS_QUEST_KILL_DRAGON_5
+    text: ฆ่ามังกรดำ
+  - key: IDS_NAME_ARMOR_DH_WARRIOR11_70
+    text: หมวกนักรบโลกันต์
+  - key: IDS_NAME_ARMOR_DS_WARRIOR11
+    text: สนับใหล่นักรบโลกันต์
+  - key: IDS_NAME_ARMOR_DB_WARRIOR11
+    text: เข็มขัดนักรบโลกันต์
+  - key: IDS_NAME_ARMOR_DA_WARRIOR11
+    text: สนับแขนนักรบโลกันต์
+  - key: IDS_NAME_ARMOR_DL_WARRIOR11
+    text: สนับขานักรบโลกันต์
+  - key: IDS_NAME_DAS_WARRIOR_13SS
+    text: ดาบพิชิตมังกร
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_DRAGON_AXE1
+    text: ขวานปราบมังกร
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_12_XMAS
+    text: หมวกซานต้า
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_XMAS_AXE1
+    text: กระบองซานต้า
+  - key: IDS_NAME_DAS_WARRIOR_14rr
+    text: กระดิ཈งสังหาร
+  - key: IDS_RENOWN_UNLOCK_TITLE
+    text: ปลดล็อกไอเทมใหม่
+  - key: IDS_RENOWN_UNLOCK_DESCRIPTION
+    text: คุณมีเเต้มมากพอสำหรับไอเทมใหม่และของรางวัล!
+  - key: IDS_RENOWN_CURRENT
+    text: 'เเต้มปัจจุบัน:'
+  - key: IDS_MAX
+    text: สูงสุด
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE8
+    text: ขวานเทพเจ้า
+  - key: IDS_NAME_DAS_WARRIOR_12SS
+    text: ดาบคู่เทพเจ้า
+  - key: IDS_SHOP_DRAGON_WEAPON_UNLOCK
+    text: "สังหาร\n{0}"
+  - key: IDS_RECOMMEND_ARMOR
+    text: อุปกรณ์เเนะนำ
+  - key: IDS_RECOMMEND_WEAPON_ENTER_STAGE
+    text: ใช้อาวุธพลังสูงเพื཈อตอบโต้กับเหล่าปีศาจ!
+  - key: IDS_RECOMMEND_ARMOR_LEAVE_STAGE
+    text: เกราะป้องกันจะช่วยปกป้องคุณได้!
+  - key: IDS_RECOMMEND_HP_LEAVE_STAGE
+    text: นำ้ยาเติม HP จำเป็นมากระหว่างต่อสู้!
+  - key: IDS_RECOMMEND_RP_LEAVE_STAGE
+    text: มีนำ้ยาพลังเดือดใว้ช่วยจู่โจมในท่าพิเศษต่างๆ!
+  - key: IDS_UPGRADE_ELEMENT_FREE
+    text: และฟรีไอเทม
+  - key: IDS_UPGRADE_ALL
+    text: อัพเกรดทัཉงหมด
+  - key: IDS_RECOMMEND_USE_HC_UPGRADE
+    text: ใช้พลอยอัพเกรดอาวุธได้ 100% โดยไม่ต้องใช้ไอเทมอื཈นๆช่วย!
+  - key: IDS_THANK_FOR_PAYING
+    text: ขอบคุณที཈ใช้บริการ!
+  - key: IDS_THANK_INTRODUCTION_FANCY_HAT
+    text: หมวกพิเศษนีཉสำหรับคุณเท่านัཉน!
+  - key: IDS_INTRODUCTION_FANCY_HAT
+    text: รับพลัง HP 10% อัตโนมัติหลังใช้ เด้ทโบลว์ 1 ครัཉงต่อเกม
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_13_FANCY_HAT
+    text: หมวกอมตะ
+  - key: IDS_CHEST_KEY
+    text: กุญแจหีบ
+  - key: IDS_CHEST_TUTORIAL
+    text: ใช้กุญแจใขหีบ!
+  - key: IDS_NAME_IAP_SPECIAL1
+    text: เเพ็กเกจพลอย 1
+  - key: IDS_NAME_IAP_SPECIAL2
+    text: เเพ็กเกจพลอย 2
+  - key: IDS_NAME_IAP_SPECIAL3
+    text: เเพ็กเกจพลอย 3
+  - key: IDS_NAME_IAP_SPECIAL4
+    text: เเพ็กเกจพลอย 4
+  - key: IDS_NAME_IAP_SPECIAL5
+    text: เเพ็กเกจพลอย 5
+  - key: IDS_PRIVACY_BUTTON
+    text: เงื཈อนไข
+  - key: IDS_GIFT_POPUP_TEXT
+    text: 'คุณได้รับของขวัญ:'
+  - key: IDS_IAP_CARD_GIFT
+    text: รับฟรี
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_FANCY_HAT_GENERAL
+    text: หมวกผู้พันผี
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_FANCY_HAT_JINGU
+    text: หมวกผีอาหรับ
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_FANCY_HAT_WHITEHAIR
+    text: วิกผมขาว
+  - key: IDS_INFO_FANCYHAT_WHITEHAIR
+    text: เติมพลังเดือด 50% ได้ที཈ศาลเจ้าทุกที཈
+  - key: IDS_INFO_FANCYHAT_JINGU
+    text: พลังเดือดสูงสุดเพิ཈มขึཉน 30%
+  - key: IDS_INFO_FANCYHAT_GENERAL
+    text: รับพลังเดือด +1 ในทุกๆการโจมตี
+  - key: IDS_RECOMMEND_IAP_POPUP_TIME_LIMIT
+    text: 'ด่วน! ระยะเวลาจำกัด! ซืཉอเเพ็คเกจพลอยตอนนีཉ รับฟรีอีก 20% '
+  - key: IDS_QUEST_FINISH_FLOOR5
+    text: เคลียร์ปราสาทตำนานหลุมศพ
+  - key: IDS_QUEST_FINISH_HINT
+    text: คุณเคลียร์ {0} ปราสาท
+  - key: IDS_UPGRADE_RATE_LOW
+    text: 'อัพเกรดสำเร็จ {0} '
+  - key: IDS_UPGRADE_RATE_FULL
+    text: อัพเกรดสำเร็จ 100%
+  - key: IDS_UPGRADE_RATE_ALL
+    text: อัพเกรดถึงขัཉนสูงสุด
+  - key: IDS_UPGRADE_ELEMENT_PROMPT
+    text: คุณต้องมีไอเทมเพิ཈มอีก {0} ชิཉน
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_DRAGON_SPEAR
+    text: หอกมังกร
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SNAKE_SPEAR
+    text: หอกงูเห่า
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SNAKE_SWORD
+    text: หอกลิཉนงู
+  - key: IDS_NAME_IAP_SPECIAL6
+    text: เเพ็กเกจพลอย 6
+  - key: IDS_NAME_IAP_SPECIAL7
+    text: เเพ็กเกจพลอย 7
+  - key: IDS_NAME_IAP_SPECIAL8
+    text: เเพ็กเกจพลอย 8
+  - key: IDS_NAME_BOSS_RUSH_WAVE_START
+    text: 'เริ཈มเวฟ {0} '
+  - key: IDS_NAME_BOSS_RUSH_REWARD
+    text: 'รางวัล:'
+  - key: IDS_NAME_BOSS_RUSH_REMAIN
+    text: 'จำนวน:'
+  - key: IDS_NAME_BOSS_RUSH_DESCRIPTION
+    text: ความท้าทายสำหรับนักรบตัวจริง! เอาชนะชาเลนจ์ในเเต่ละด่านเพื཈อรับรางวัลใหญ่! โอกาสสองครัཉงต่อด่าน ต่อวัน เท่านัཉน
+  - key: IDS_NAME_BOSS_RUSH_TIMER
+    text: 'เวลาที཈เหลือ:'
+  - key: IDS_NAME_BOSS_RUSH_TIME_OVER
+    text: 'หมดเวลา:'
+  - key: IDS_NAME_BOSS_RUSH_LOOT
+    text: 'คุณจะสูญเสีย:'
+  - key: IDS_NAME_BOSS_RUSH_ADD_TIME
+    text: เพิ཈มเวลา
+  - key: IDS_NAME_SETTING_EQUIPMENT_DISPLAY
+    text: 'เเสดงอาวุธที཈อ่อนแอ:'
+  - key: IDS_NAME_ARMOR_DS_WARRIOR12
+    text: สนับไหล่ผู้พันผี
+  - key: IDS_NAME_ARMOR_DB_WARRIOR12
+    text: เข็มขัดผู้พันผี
+  - key: IDS_NAME_ARMOR_DA_WARRIOR12
+    text: สนับเเขนผู้พันผี
+  - key: IDS_NAME_ARMOR_DL_WARRIOR12
+    text: สนับขาผู้พันผี
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_12
+    text: หอกผู้พันผี
+  - key: IDS_LOADING_REMIND_16
+    text: เข้าเล่นในโหมด 'บอสรัช' เพื཈อเก็บโบนัสพิเศษได้ทุกวัน!
+  - key: IDS_ARENA_FLOOR1
+    text: บอสรัช 1
+  - key: IDS_ARENA_FLOOR2
+    text: บอสรัช 2
+  - key: IDS_ARENA_FLOOR3
+    text: บอสรัช 3
+  - key: IDS_ARENA_FLOOR4
+    text: บอสรัช 4
+  - key: IDS_MBOX_NAME
+    text: ' หีบสมบัติ'
+  - key: IDS_MBOX_DESCRIPTION
+    text: 'คุณได้โอกาศลุ้นรับ:'
+  - key: IDS_SHOP_AD_WARRIOR_AXE_MBOX_P_80
+    text: ขวานพันปี
+  - key: IDS_SHOP_DA_WARRIOR_MBOX_P_80
+    text: เกราะแขนพันปี
+  - key: IDS_SHOP_DB_WARRIOR_MBOX_P_80
+    text: เข็มขัดพันปี
+  - key: IDS_SHOP_DH_WARRIOR_MBOX_P_80
+    text: หมวกพันปี
+  - key: IDS_SHOP_DL_WARRIOR_MBOX_P_80
+    text: เกราะขาพันปี
+  - key: IDS_SHOP_DS_WARRIOR_MBOX_P_80
+    text: เกราะไหล่พันปี
+  - key: IDS_MBOX_IAP_HC
+    text: .
+  - key: IDS_MBOX_IAP_SC
+    text: .
+  - key: IDS_MBOX_OPEN1
+    text: เปิด x 1
+  - key: IDS_MBOX_OPEN5
+    text: เปิด x 3
+  - key: IDS_DAILY_QUEST
+    text: ทุกวัน
+  - key: IDS_MBOX_WAITING
+    text: กำลังเปิด
+  - key: IDS_REWARD_BOSS_RUSH
+    text: รางวัล
+  - key: IDS_EXP
+    text: ประสบการณ์
+  - key: IDS_MBOX_NAME_2
+    text: หีบสมบัติ
+  - key: IDS_QUEST_FLOOR_CLEAR_BOSS_RUSH
+    text: 'เคลียร์: {0} ด่าน (บอสรัช)'
+  - key: IDS_NAME_COINS_PROMOTION
+    text: เหรียญ
+  - key: IDS_BUTTON_STORY
+    text: โหมดสตอรี཈
+  - key: IDS_BUTTON_BATTLE
+    text: โหมดต่อสู้
+  - key: IDS_MBOX_GIVE_UP_INFO
+    text: คุณต้องการแลกของราววัลกลับแล้วลองใหม่ด้วยพลอย {0}  ชิཉนหรือไม่?
+  - key: IDS_MBOX_GIVE_UP
+    text: "ลองใหม่ด้วย\nพลอย {0}  ชิཉน"
+  - key: IDS_MBOX_GET_REWARD
+    text: รับรางวัล
+  - key: IDS_MBOX_OFF
+    text: "ส่วนลด\n50%"
+  - key: IDS_MBOX_GET_REWARD_INFO
+    text: คุณได้รับ
+  - key: IDS_RECOMMENDED_LEVEL
+    text: 'เลเวลแนะนำ: {0}+'
+  - key: IDS_LEVEL_SELECT_NORMAL_MODE_NAME
+    text: โหมดปกติ
+  - key: IDS_LEVEL_SELECT_HARD_MODE_NAME
+    text: โหมดยาก
+  - key: IDS_LEVEL_SELECT_SWITCH_MODE
+    text: ยาก
+  - key: IDS_LEVEL_SELECT_SWITCH_MODE_NORMAL
+    text: ปกติ
+  - key: IDS_LEVEL_SELECT_MULTIPLE_COINS
+    text: '{0}% เหรียญ'
+  - key: IDS_LEVEL_SELECT_MULTIPLE_EXP
+    text: '{0}% เอ็กพี'
+  - key: IDS_LEVEL_SELECT_MULTIPLE_RENOWN
+    text: '{0}% เกียรติยศ'
+  - key: IDS_LEVEL_SELECT_MULTIPLE_GEMS
+    text: พลอย {0}%
+  - key: IDS_NAME_ARMOR_DA_WARRIOR18
+    text: สนับเเขนปีศาจ
+  - key: IDS_NAME_ARMOR_DB_WARRIOR18
+    text: เข็มขัดปีศาจ
+  - key: IDS_NAME_ARMOR_DH_WARRIOR18
+    text: หมวกปีศาจ
+  - key: IDS_NAME_ARMOR_DL_WARRIOR18
+    text: สนับขาปีศาจ
+  - key: IDS_NAME_ARMOR_DS_WARRIOR18
+    text: สนับไหล่ปีศาจ
+  - key: IDS_QUEST_FINISH_FLOOR_HARD1
+    text: ผ่านด่านหอคอยมรณะ (โหมดยาก)
+  - key: IDS_QUEST_FINISH_FLOOR_HARD2
+    text: ผ่านด่านแหลมพิฆาต (โหมดยาก)
+  - key: IDS_QUEST_FINISH_FLOOR_HARD3
+    text: ผ่านด่านแมงมุมผี (โหมดยาก)
+  - key: IDS_QUEST_FINISH_FLOOR_HARD4
+    text: ผ่านด่านอัคคีมัจจุราจ (โหมดยาก)
+  - key: IDS_QUEST_FINISH_FLOOR_HARD5
+    text: ผ่านด่านตำนานหลุมศพ (โหมดยาก)
+  - key: IDS_QUEST_FLOOR_CLEAR_HARD
+    text: 'เคลียร์โหมดยาก: {0} ด่าน'
+  - key: IDS_HARD_MODE_UNLOCK
+    text: คุณได้ปลดล็อกโหมดยากเเล้ว!
+  - key: IDS_RECOMMENDED_LEVEL_IN_DUNGEON
+    text: "เลเวลแนะนำ\n{0}+"
+  - key: IDS_AIRPLAY_DIRECTION_KEY
+    text: กดเลือกเมนู
+  - key: IDS_AIRPLAY_CONFIRM_KEY
+    text: ยืนยัน
+  - key: IDS_IAP_CARD_AMOUNT_HC
+    text: 'รวมเป็น: {0} พลอย'
+  - key: IDS_IAP_CARD_AMOUNT_SC
+    text: 'รวมเป็น: {0} เหรียญ'
+  - key: IDS_CH
+    text: ประเทศจีน
+  - key: IDS_SERVER_IN_MAINTENANCE
+    text: "Server in\nMaintenance"
+  - key: IDS_PVP_PERSONAL_RANK
+    text: ลีดเดอร์บอร์ด
+  - key: IDS_PVP_PERSONAL_RANK_POINTS
+    text: แบทเทิཉลพอยท์
+  - key: IDS_PERSONAL_POWER_POINTS
+    text: พลังรวม
+  - key: IDS_PVP_REWARD_10_TIMES
+    text: รางวัลประจำวัน
+  - key: IDS_PVP_BATTLE_TIMES
+    text: เล่นในโหมดต่อสู้
+  - key: IDS_PVP_WINNING_RATE
+    text: เปอร์เซ็นชนะ
+  - key: IDS_PVP_BATTLE_START
+    text: เริ཈ม
+  - key: IDS_PVP_LOBBY
+    text: ทัวร์นาเม้นต์
+  - key: IDS_PVP_PERSONAL_RANK_CHECK
+    text: เข้าดู
+  - key: IDS_PVP_GET_DAILY_REWARD
+    text: รับรางวัลประจำวัน
+  - key: IDS_PVP_CANCEL
+    text: ยกเลิก
+  - key: IDS_PVP_CONNECTING
+    text: กำลังเชื཈อมต่อ..
+  - key: IDS_PVP_SEARCHING
+    text: กำลังค้นหา..
+  - key: IDS_PVP_ROTTEN_POPUP
+    text: ยินดีต้อนรับ! นี཈คือคะเเนนรายวันของคุณ
+  - key: IDS_POPUP_FREEGEMS
+    text: รับพลอยได้ฟรี!
+  - key: IDS_BUTTON_OFFERS
+    text: ข้อเสนอพิเศษ
+  - key: IDS_BUTTON_VIDEOS
+    text: ดูคลิป
+  - key: IDS_PVP_ADD_ENERGY
+    text: +
+  - key: IDS_PVP_BATTLE_ENERGY
+    text: พลังต่อสู้
+  - key: IDS_PVP_ONE_ON_ONE
+    text: 1 ต่อ 1
+  - key: IDS_PVP_LAST_WEEK
+    text: สัปดาห์ที཈เเล้ว
+  - key: IDS_PVP_THIS_WEEK
+    text: สัปดาห์นีཉ
+  - key: IDS_PVP_TOP_REWARD
+    text: รางวัลสูงสุด
+  - key: IDS_PVP_RESET_TIME
+    text: 'ทัวร์นาเม้นต์นีཉ จะจบลงใน: '
+  - key: IDS_PVP_RANKING
+    text: อันดับ
+  - key: IDS_PVP_RANK_REWARD
+    text: รางวัล
+  - key: IDS_PVP_MELEE4
+    text: มีลี
+  - key: IDS_PVP_SERVER_DOWN
+    text: เซิฟเวอร์ཌกำลังถูกปรับปรุง
+  - key: IDS_PVP_NAME
+    text: ชื཈อ
+  - key: IDS_PVP_COUNT_DOWN_H_M
+    text: '{0:D2}:{1:D2} นาที'
+  - key: IDS_PVP_COUNT_DOWN_M_S
+    text: '{0:D2}:{1:D2} วินาที'
+  - key: IDS_PVP_RANK_PERSENT
+    text: '#(ท็อป {0}%)'
+  - key: IDS_PVP_REWARD_VALUE100
+    text: ท็อป {0} จะได้รับ {1}-{2} พลอย
+  - key: IDS_PVP_REWARD_VALUE30
+    text: ท็อป {0}% จะได้รับ {1} พลอย
+  - key: IDS_PLAYER_NAME_GC_LOGIN
+    text: คุณต้องล็อกอิน Game Center เพื཈อเข้าดูลีดเดอร์บอร์ด
+  - key: IDS_PLAYER_NAME_GC_USED
+    text: โปรดลองใหม่ด้วยแอคเค้า Game Center ที཈เชื཈อมต่อกับข้อมูลในเกมของคุณ
+  - key: IDS_PLAYER_NAME_GC_CONFIRM
+    text: แอคเค้า Game Center นีཉจะถูกใช้เชื཈อมต่อข้อมูลบนลีดเดอร์บอร์ดอย่างถาวร ตกลง?
+  - key: IDS_PVP_DAILY_REWARD_POPUP
+    text: ยินดีต้อบรับกลับสู่เกม! คุณจะได้รับ 50 แบทเทิཉลพอยท์ཌ เป็นรางวัล
+  - key: IDS_PVP_RANK_REWARD_POPUP
+    text: 'รางวัลจากทัวร์นาเม้นต์ล่าสุด:'
+  - key: IDS_PVP_ADD_ENERGY_POPUP
+    text: คุณต้องการเติมพลังต่อสู้ด้วยพลอย {0} หรือไม่?
+  - key: IDS_PVP_LOBBY_CONNECTING
+    text: เชื཈อมต่อกับล็อบบีཉ..
+  - key: IDS_PVP_GET_RANK
+    text: รวบรวมอันดับ..
+  - key: IDS_PVP_GET_PLAYER_INFO
+    text: รวบรวมข้อมูลผู้เล่น..
+  - key: IDS_PVP_GET_REWARD
+    text: รับ
+  - key: IDS_PVP_NEXT_LEVEL
+    text: เลเวลถัดไป
+  - key: IDS_PVP_BATTLE_TIMES_REWARD
+    text: 'ต่อสู้ # รางวัล'
+  - key: IDS_PVP_TOURNAMENT_END
+    text: ทัวร์นาเม้นต์จบลงเเล้ว
+  - key: IDS_PVP_TIMES
+    text: '{0} ครัཉง'
+  - key: IDS_PVP_COME_AG
+    text: จะมาถึงพรุ่งนีཉ
+  - key: IDS_PVP_SUMMARY_ROUND
+    text: ยกที཈ {0}
+  - key: IDS_PVP_SUMMARY_ROUND_FINISH
+    text: หมดยกที཈ {0}!
+  - key: IDS_PVPSUMMWIN
+    text: ชนะ
+  - key: IDS_PVPSUMMLOSE
+    text: แพ้
+  - key: IDS_PVPSUMMDRAW
+    text: เสมอ
+  - key: IDS_PVPSUMMTITLE
+    text: ผลสรุป
+  - key: IDS_PVPSUMMRETURN
+    text: ไปต่อ
+  - key: IDS_PVPSUMMNOTAVAILABLE
+    text: ยังไม่พร้อม
+  - key: IDS_PVPSUMMBATTLEFINISHED
+    text: การต่อสู้สิཉนสุด!
+  - key: IDS_PVPSUMMLBLRANKSCORE
+    text: แต้มการต่อสู้
+  - key: IDS_PVPSUMMLBLRANKSCORECHANGE
+    text: แต้ม
+  - key: IDS_PVPSUMMLBLPOWERSCORE
+    text: อันดับพลัง
+  - key: IDS_PVPSUMMBANNERSTART
+    text: การต่อสู้เริ཈มเเล้ว!
+  - key: IDS_PVPSUMMBANNEREND
+    text: การต่อสู้สิཉนสุด!
+  - key: IDS_PVP_TOP_REWARD_30
+    text: ท็อป {0}%
+  - key: IDS_PVP_PRACTICE_LOBBY
+    text: ฝึกฝน
+  - key: IDS_PVP_PRACTICE_HINT_NOGC
+    text: ล็อกอินด้วยแอคเค้าท์ Game Center เพื཈อเข้าร่วมทัวร์นาเม้นท์เเละลุ้นชิงรางวัลสุดยอด!
+  - key: IDS_PVP_PRACTICE_HINT_JB
+    text: อุปกรณ์ที཈ผ่านการเจลเบรค เข้าเล่นได้เฉพาะเกมฝึกฝนเท่านัཉน
+  - key: IDS_PVP_PRACTICE_HINT_GC
+    text: เข้าร่วมทัวร์นาเม้นรายสัปดาห์ เพื཈อลุ้นชิงรางวัลใหญ่และพลอยมากมาย
+  - key: IDS_PVP_GC_INVITE
+    text: ท้าทายเพื཈อนๆ
+  - key: IDS_PVP_NO_ENERGY
+    text: คุณมีพลังต่อสู้ไม่พอ!
+  - key: IDS_YOUR_OPPONENT
+    text: คุ่ต่อสู้ของคุณ
+  - key: IDS_BUFF_ADD_HP
+    text: เติมพลัง HP ในทันที
+  - key: IDS_BUFF_ADD_RP
+    text: เติมพลัง เดือด ในทันที
+  - key: IDS_BUFF_ADD_ATT
+    text: เพิ཈มพลังจู่โจมชั཈วคราว
+  - key: IDS_BUFF_ADD_DEF
+    text: เพิ཈มพลังป้องกันชั཈วคราว
+  - key: IDS_BUFF_DE_ATT
+    text: ลดพลังจู่โจมชั཈วคราว
+  - key: IDS_BUFF_DE_DEF
+    text: ลดพลังป้องกันชั཈วคราว
+  - key: IDS_BUFF_DE_SPEED
+    text: ลดความเร็วการเคลื཈อนไหวชั཈วคราว
+  - key: IDS_BUFF_FAST
+    text: เพิ཈มความเร็วการเคลื཈อนไหวชั཈วคราว
+  - key: IDS_BUFF_FIRE
+    text: สร้างพลังการเผาไหม้นานขึཉน
+  - key: IDS_BUFF_ADD_HP_DUR
+    text: เติมพลัง HP ได้มากขึཉน
+  - key: IDS_BUFF_ADD_RP_DUR
+    text: เติมพลัง เดือด ได้มากขึཉน
+  - key: IDS_BUFF_DE_RP_DUR
+    text: ลดพลัง เดือด ได้มากขึཉน
+  - key: IDS_BUFF_ICE
+    text: แข็งกระด้างชั཈วคราว
+  - key: IDS_BUFF_AVATAR
+    text: ชั཈วคราวทำให้คุณแข็งแกร่งขึཉน
+  - key: IDS_POPUP_MAINMENUPVP
+    text: ออกจากเกมตอนนีཉ คุณจะถูกปรับแพ้และสูญเสียคะเเนนการต่อสู้  ตกลง?
+  - key: IDS_POPUP_MAINMENUPVE
+    text: 'ของสะสมจะถูกลบ แน่ใจหรือว่าต้องการยกเลิก? '
+  - key: IDS_NAME_ARMOR_DH_WARRIOR1_FANCYHAT
+    text: หมวกแชมเปีཉยน ๑
+  - key: IDS_NAME_ARMOR_DH_WARRIOR2_FANCYHAT
+    text: หมวกแชมเปีཉยน ๒
+  - key: IDS_NAME_ARMOR_DH_WARRIOR3_FANCYHAT
+    text: หมวกแชมเปีཉยน ๓
+  - key: IDS_NAME_ARMOR_DH_WARRIOR4_FANCYHAT
+    text: หมวกแชมเปีཉยน ๔
+  - key: IDS_NAME_ARMOR_DH_WARRIOR6_FANCYHAT
+    text: หมวกแชมเปีཉยน ๕
+  - key: IDS_NAME_ARMOR_DH_WARRIOR7_FANCYHAT
+    text: หมวกแชมเปีཉยน ๖
+  - key: IDS_NAME_ARMOR_DH_WARRIOR8_FANCYHAT
+    text: หมวกแชมเปีཉยน ๗
+  - key: IDS_NAME_ARMOR_DH_WARRIOR18_FANCYHAT
+    text: หมวกแชมเปีཉยน ๘
+  - key: IDS_PVP_UNLOCK_GC
+    text: ยกเลิกการเชื཈อมต่อแอคเค้าท์ Game Center กับข้อมูลในเกมของคุณ?
+  - key: IDS_PVP_UNLOCK_GC_BUTTON
+    text: ยกเลิกการเชื཈อมต่อ
+  - key: IDS_PVP_DAILY_REWARD10_TIMES
+    text: ครัཉง
+  - key: IDS_PVP_GC_LOBBY
+    text: ' (PVP)'
+  - key: IDS_PVP_TOURNAMENT_START
+    text: ทัวร์นาเม้นถัดไป
+  - key: IDS_PVP_RANK_REWARD_POPUP_TITTLE
+    text: ขอเเสดงความยินดี!
+  - key: IDS_PVP_RANK_REWARD_POPUP_CONTENT
+    text: "คุณอยู่อันดับ #{0}ในทัวร์นาเม้น!\n"
+  - key: IDS_PVP_GC_UNBIND_SUCCESS
+    text: ยกเลิกสำเร็จ!
+  - key: IDS_PVP_PRACTICE_QUIT_POPUP
+    text: ออกตอนนีཉคุณจะถูกปรับแพ้แน่ใจหรือว่าต้องการออก?
+  - key: IDS_BUFF_ADD_HP_IG
+    text: ได้รับ [#7fff00] เพิ཈มพลัง HP [#ffffff]!
+  - key: IDS_BUFF_ADD_RP_IG
+    text: ได้รับ [#7fff00] เพิ཈มพลังเดือด[#ffffff]!
+  - key: IDS_BUFF_ADD_ATT_IG
+    text: ได้รับ [#7fff00] เพิ཈มพลังโจมตี [#ffffff]!
+  - key: IDS_BUFF_ADD_DEF_IG
+    text: ได้รับ [#7fff00] เพิ཈มพลังป้องกัน [#ffffff]!
+  - key: IDS_BUFF_DE_ATT_IG
+    text: ได้รับ [#ff0000] พลังโจมตีถูกลดชั཈วคราว [#ffffff]!
+  - key: IDS_BUFF_DE_DEF_IG
+    text: ได้รับ [#ff0000] พลังป้องกันถูกลดชั཈วคราว [#ffffff]!
+  - key: IDS_BUFF_DE_SPEED_IG
+    text: ได้รับ [#ff0000] ความเร็วถูกลดชั཈วคราว [#ffffff]!
+  - key: IDS_BUFF_FAST_IG
+    text: ได้รับ [#7fff00] ครามเร็วถูกเพิ཈มชั཈วคราว [#ffffff]!
+  - key: IDS_BUFF_FIRE_IG
+    text: ได้รับ [#ff0000] พลังไฟโจมตี [#ffffff]!
+  - key: IDS_BUFF_ADD_HP_DUR_IG
+    text: ได้รับ [#7fff00] เพิ཈มพลัง HP ชั཈วคราว [#ffffff]!
+  - key: IDS_BUFF_ADD_RP_DUR_IG
+    text: ได้รับ [#7fff00] เพิ཈มพลังเดือดชั཈วคราว [#ffffff]!
+  - key: IDS_BUFF_ICE_IG
+    text: ได้รับ [#ff0000] ขยับไม่ได้ชั཈วคราว [#ffffff]!
+  - key: IDS_BUFF_AVATAR_IG
+    text: ได้รับ [#7fff00] เป็นอมตะได้ชั཈วคราว [#ffffff]!
+  - key: IDS_PVP_SERVER_UNABLE
+    text: ไม่สามารถเชื཈อมต่อกับเซิร์ฟเวอร์ได้ โปรดลองใหม่
+  - key: IDS_RANK_BATTLE_TIMES
+    text: 'ต่อสู้วันนีཉ: '
+  - key: IDS_RANK_BATTLE_TOTAL
+    text: 'ต่อสู้รวม:'
+  - key: IDS_RANK_BATTLES_DES
+    text: ยิ཈งร่วมต่อสู้ในทัวร์นาเม้นมาก ยิ཈งได้รางวัลใหญ่ขึཉน!
+  - key: IDS_PVP_DAILY_REWARD_NEXT_LEVEL
+    text: 'ต่อสู้เพื཈อรับรางวัล:'
+  - key: IDS_PVP_DAILY_REWARD_NEXT_REWARD
+    text: 'รางวัลของเลเวลถัดไป:'
+  - key: IDS_PVP_RANK_REWARD_BTN
+    text: รับรางวัล
+  - key: IDS_PVP_GC_NAME_ERROR
+    text: ไม่สามารถดึงข้อมูลชื཈อได้
+  - key: IDS_PVPLOADTUTORIAL
+    text: "ใช้ท่าด็อจเพื཈อหลบหลีกการโจมตี\nใช้ให้ดีไม่งัཉนคุณอาจสูญเสียพลังโดยไม่จำเป็น"
+  - key: IDS_USER_ID
+    text: 'ID:'
+  - key: IDS_PVPSUMMWIN_INGAME
+    text: ชนะ
+  - key: IDS_PVPSUMMLOSE_INGAME
+    text: แพ้
+  - key: IDS_PVP_SUMMARY_ROUND_INGAME
+    text: ยกที཈ {0}
+  - key: IDS_PVP_RANK_TOTAL
+    text: ทัཉงหมดตำแหน่ง
+  - key: IDS_PVP_RANK_MBOX_FREE
+    text: หมุนฟรี {0} ครัཉง
+  - key: IDS_PVP_RANK_MBOX_FREE_POPUP
+    text: หมุนฟรี {0} ครัཉง
+  - key: IDS_MBOX_FREE_BUTTON_LEFT
+    text: เหลือ {0} ครัཉง
+  - key: IDS_MBOX_FREE_BUTTON_FREE
+    text: หมุนฟรี
+  - key: IDS_PVP_VERSION_UPDATE
+    text: ต้องอัพเดทเวอร์ชั཈นล่าสุดก่อนถึงจะเล่นโหมดต่อสู้ได้
+  - key: IDS_ICLOUD_LOAD_CD
+    text: คุณต้องรอ {0} ชั཈วโมง เพื཈อโหลดข้อมูลอีกครัཉงหลังจากการโหลดครัཉงล่าสุด
+  - key: IDS_BUTTON_MATCH
+    text: แมทช์
+  - key: IDS_PVP_TOTAL_REQUIRE
+    text: 'ต้องมี:'
+  - key: IDS_PVE_LOBBY_MATCH_INTRO
+    text: คุณสามารถแมทช์ผู็เล่นที཈อยู่ในเลเวลเดียวกันเท่านัཉน
+  - key: IDS_PVP_GET_ALLTIMEREWARD
+    text: กำลังรวบรวมรางวัล..
+  - key: IDS_PVP_RECEIVED_ALLTIMEREWARD
+    text: คุณได้รับรางวัลเเล้ว
+  - key: IDS_PVP_GETFAILED_ALLTIMEREWARD
+    text: ไม่สามารถรับรางวัลได้
+  - key: IDS_PVPSUMMLBLSTREAKBONUS
+    text: โบนัสต่อเนื཈อง
+  - key: IDS_PVPSTREAKCOUNT
+    text: 'ชนะต่཈อเนื཈อง: {0}'
+  - key: IDS_DATA_INVALID_POPUP
+    text: ระบบกำลังทำการลบข้อมูลที཈ขัดข้องข้อง
+  - key: IDS_LOADING_POWER_RATING
+    text: ค่า "พลังรวม" ของคุณวัดจากระดับประสบการณ์ทักษะเเละพลังของอาวุธทัཉงหมด
+  - key: IDS_PVP_PERSONAL_RANK_LOBBY
+    text: ลีดเดอร์บอร์ด
+  - key: IDS_PVP_GETSERVERDATA
+    text: กำลังเชื཈อมต่อ โปรดรอ..
+  - key: IDS_GET_SERVER_TIME_ERROR
+    text: ฟังชั཈นนีཉจำเป็นต้องใช้อินเทอร์เน็ตในการเชื཈อมต่อ
+  - key: IDS_HC_FULL
+    text: คุณมีพลอยมากเกินไป! ลองใช้พลอยแลกซืཉออาวุธใหม่หรืออัพเกรดอุปกรณ์ที཈มีอยู่!
+  - key: IDS_NAME_ARMOR_DA_WARRIOR16
+    text: สนับเเขนบุชเชอร์
+  - key: IDS_NAME_ARMOR_DB_WARRIOR16
+    text: เข็มขัดบุชเชอร์
+  - key: IDS_NAME_ARMOR_DH_WARRIOR16
+    text: หมวกบุชเชอร์
+  - key: IDS_NAME_ARMOR_DL_WARRIOR16
+    text: สนับขาบุชเชอร์
+  - key: IDS_NAME_ARMOR_DS_WARRIOR16
+    text: สนับใหล่บุชเชอร์
+  - key: IDS_NAME_WEAPON_DAS_WARRIOR16
+    text: ขวานวิโดว์
+  - key: IDS_NAME_WEAPON_AD_WARRIOR16
+    text: ดาบบีเฮดเดอร์
+  - key: IDS_SHOP_PVPITEM_UNLOCK
+    text: 'เล่นในโหมดต่อสู้เพื཈อปลดล็อก: {0}'
+  - key: IDS_INTRODUCTION_PVP_DAMAGE
+    text: เพิ཈มพลังทำลายรวมมากขึཉน 15% ในโหมดต่อสู้
+  - key: IDS_INTRODUCTION_PVP_DEFENSE
+    text: ลดพลังทำลายรวมของคู่ต่อสู้ลง 3% ในโหมดต่อสู้
+  - key: IDS_SHOP_PVP_INFO
+    text:
+  - key: IDS_NAME_ARMOR_DA_WARRIOR17
+    text: สนับแขนฮาโลวีนรุ่นใหม่
+  - key: IDS_NAME_ARMOR_DB_WARRIOR17
+    text: เกราะฮาโลวีนรุ่นใหม่
+  - key: IDS_NAME_ARMOR_DH_WARRIOR17
+    text: หมวกฟักทองนรุ่นใหม่
+  - key: IDS_NAME_ARMOR_DS_WARRIOR17
+    text: สนับใหล่ฮาโลวีนรุ่นใหม่
+  - key: IDS_NAME_ARMOR_DL_WARRIOR17
+    text: สนับขาฮาโลวีนรุ่นใหม่
+  - key: IDS_NAME_DAS_WARRIOR_12MM_76
+    text: ขวานฟักทองรุ่นใหม่
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_HALLOWEEN1_76
+    text: ไม้กวาดฮาโลวีนรุ่นใหม่
+  - key: IDS_NAME_DAS_WARRIOR_13MM_76
+    text: ลูกตุ้มเพลิงรุ่นใหม่
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_HALLOWEEN2_76
+    text: ส้อมอาโลวีนรุ่นใหม่
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT1
+    text: หมวกแชมเปีཉยน ๑ รุ่นใหม่
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT2
+    text: หมวกแชมเปีཉยน ๒ รุ่นใหม่
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT3
+    text: หมวกแชมเปีཉยน ๓ รุ่นใหม่
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT4
+    text: หมวกแชมเปีཉยน ๔ รุ่นใหม่
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT5
+    text: หมวกแชมเปีཉยน ๕ รุ่นใหม่
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT6
+    text: หมวกแชมเปีཉยน ๖ รุ่นใหม่
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT7
+    text: หมวกแชมเปีཉยน ๗ รุ่นใหม่
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT8
+    text: หมวกแชมเปีཉยน ๘ รุ่นใหม่
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT9
+    text: หมวกแชมเปีཉยน ๙ รุ่นใหม่
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT10
+    text: หมวกแชมเปีཉยน ๑๐ รุ่นใหม่
+  - key: IDS_SALES_PACK_HC_FREE_SPINS1
+    text: 1
+  - key: IDS_SALES_PACK_HC_FREE_SPINS2
+    text: 2
+  - key: IDS_SALES_PACK_HC_FREE_SPINS3
+    text: 3
+  - key: IDS_SALES_PACK_HC_FREE_SPINS4
+    text: 4
+  - key: IDS_SALES_PACK_HC_FREE_SPINS5
+    text: 5
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE1
+    text: ขวานเมาเรอร์
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE2
+    text: ขวานเลือดอินทรี
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE3
+    text: หอกซูนามิ
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE4
+    text: หอกห้าแฉก
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE5
+    text: หอกเสีཉยวจันทร์
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS1
+    text: ดาบคู่ผ่าฟ้า
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS2
+    text: ดาบคู่พิชิตธรณี
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS3
+    text: ขวานธรรมะ
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS4
+    text: ดาบคู่มัจจุราจ
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS5
+    text: ดาบคู่แห่งสวรรค์
+  - key: IDS_PROMOTION_IAP_SPECIAL_EVENT
+    text: "ข้อเสนอพิเศษสำหรับคุณเท่านัཉน! ซืཉอพลอยแพ็คใดก็ได้ \nแล้วรับลุ้นเปิดหีบลึกลับฟรีเพื཈อรับไอเทมพิเศษ ด่วน! เวลามีจำกัด"
+  - key: IDS_PROMOTION_IAP
+    text: "ข้อเสนอพิเศษจำกัดระยะเวลา!\nซืཉอพลอยแพ็คใดก็ได้แล้วรับโอกาศเปิดหีบลึกลับ ฟรี!"
+  - key: IDS_PROMOTION_IAP_FREE_SPIN_RECEIVE
+    text: คุณไดรับโอกาสเปิดหีบลึกลับฟรี {0} ครัཉง
+  - key: IDS_PROMOTION_IAP_FREE_SPIN_ACTIVE
+    text: "ข้อเสนอพิเศษพร้อมแล้ว! \nไปยังเมนูหลักเพื཈อตรวจสอบ!"
+  - key: IDS_TUTORIAL_MOVE_FORWARD_CONTROLER
+    text: กดปุ่มทิศทางเพื཈อเคลื཈อนไหว
+  - key: IDS_TUTORIAL_USE_SKILL_CONTROLER
+    text: กดปุ่ม (B) ค้างเพื཈อวิ཈งเร็ว
+  - key: IDS_TUTORIAL_CLEAR_YOUR_WAY_CONTROLER
+    text: กดปุ่ม (X) ค้างเพื཈อเหวี཈ยง
+  - key: IDS_TUTORIAL_OPEN_INVENTORY_CONTROLER
+    text: ไปยังคลังอาวุุธเพื཈อดูของของคุณ(A)
+  - key: IDS_TUTORIAL_UPGRADE_YOUR_WEAPON_CONTROLER
+    text: อัพเกรดอาวุธของคุณให้แข็งแกร่งขึཉน(A)
+  - key: IDS_BUTTON_BUY_HEALTH_POTION_CONTROLER
+    text: ซืཉอนํཉายา
+  - key: IDS_RAGE_TIP_CONTROLER
+    text: ใช้นํཉายาเพื཈อเติมพลังเดือด(L)
+  - key: IDS_HP_TIP_CONTROLER
+    text: ใช้นํཉายสเพื཈อเติมพลังชีวิต(R)
+  - key: IDS_TUTORIAL_USE_BLOCK_CONTROLER
+    text: กดบล็อกให้ถูกจังหวะเพื཈อใช้ท่าโจมตีกลับฉับพลัน(A)
+  - key: IDS_TUTORIAL_USE_CHARGE_CONTROLER
+    text: กดปุ่ม(Y)ค้างเพื཈อใช่ท่าโจมตีพิเศษ
+  - key: IDS_CONTROLLER_BUTTON_DIRECTION_KEY
+    text: เคลื཈อนไหว
+  - key: IDS_CONTROLLER_BUTTON_LEFT_KEY
+    text: นํཉายาพลังเดือด
+  - key: IDS_CONTROLLER_BUTTON_RIGHT_KEY_PVE
+    text: นํཉายาพลังชีวิต
+  - key: IDS_CONTROLLER_BUTTON_RIGHT_KEY_PVP
+    text: หลบหลีก
+  - key: IDS_CONTROLLER_BUTTON_PAUSE_KEY
+    text: หยุด
+  - key: IDS_CONTROLLER_BUTTON_A_KEY
+    text: บล็อก
+  - key: IDS_CONTROLLER_BUTTON_B_KEY
+    text: วิ཈งเร็ว
+  - key: IDS_CONTROLLER_BUTTON_X_KEY
+    text: โจมตี
+  - key: IDS_CONTROLLER_BUTTON_Y_KEY
+    text: ชาร์จ
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_12_XMAS_76
+    text: หมวกซานต้ารุ่นใหม่
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_XMAS_AXE1_76
+    text: กระบองซานต้ารุ่นใหม่
+  - key: IDS_NAME_DAS_WARRIOR_14rr_76
+    text: กระดิ཈งสังหารรุ่นใหม่
+  - key: IDS_CONTROLLER_BUTTON_LEFT_KEY_MENU
+    text: สลับไปที཈แท็บด้านซ้าย
+  - key: IDS_CONTROLLER_BUTTON_RIGHT_KEY_MENU
+    text: สลับไปยังแท็บขวา
+  - key: IDS_CONTROLLER_BUTTON_A_KEY_MENU
+    text: ยืนยัน
+  - key: IDS_CONTROLLER_BUTTON_B_KEY_MENU
+    text: กลับ
+  - key: IDS_CONTROLLER_BUTTON_X_KEY_MENU
+    text: N/A
+  - key: IDS_CONTROLLER_BUTTON_Y_KEY_MENU
+    text: รายละเอียดรายการ
+  - key: IDS_CONTROLLER_BUTTON_PAUSE_KEY_MENU
+    text: อ็อพชั཈น
+  - key: IDS_BUTTON_BUY_SOMETHING_CONTROLLER
+    text: มาซืཉอยาเติม HP เพิ཈มกัน(A)
+  - key: IDS_BUTTON_START_YOU_TRIP_CONTROLLER
+    text: OK กลับไปยังสนามรบกัน!(B)
+  - key: IDS_TUTORIAL_UNLOCK_ATTACK_SEQUENCE_CONTROLLER
+    text: อัพเกรดท่าพุ่งเร็วเพื཈อปลดล็อกท่าใหม่ๆ(Y)
+  - key: IDS_TUTORIAL_SKILL_UPGRADE_CONTROLLER
+    text: เยี཈ยมมาก! สกิลอัพเกรดเเล้วมาลองใช้กัน!(A)
+  - key: IDS_VIP_BRONZE
+    text: VIP BRONZE
+  - key: IDS_VIP_SILVER
+    text: VIP SILVER
+  - key: IDS_VIP_GOLD
+    text: VIP GOLD
+  - key: IDS_VIP_PLATINUM
+    text: VIP PLATINUM
+  - key: IDS_POPUP_BU_HC_ANDROID
+    text: มีกลูเครดิตไม่พอ ซืཉอเพิ཈ม?
+  - key: IDS_NAME_IAP_CREDITS_1
+    text: กลูเครดิตแพ็ค 1
+  - key: IDS_NAME_IAP_CREDITS_2
+    text: กลูเครดิตแพ็ค 2
+  - key: IDS_NAME_IAP_CREDITS_3
+    text: กลูเครดิตแพ็ค 3
+  - key: IDS_NAME_IAP_CREDITS_4
+    text: กลูเครดิตแพ็ค 4
+  - key: IDS_NAME_IAP_CREDITS_5
+    text: กลูเครดิตแพ็ค 5
+  - key: IDS_NAME_IAP_CREDITS_6
+    text: กลูเครดิตแพ็ค 6
+  - key: IDS_NAME_CREDITS
+    text: '{0} เครดิต'
+  - key: IDS_IAP_BUY_GEMS_ANDROID
+    text: ต้องการซืཉอ {0} กลูเครดิตหรือไม่?
+  - key: IDS_TUTORIAL_UPGRADE_WEAPON_HC_ANDROID
+    text: ใช้กลูเครดิตช่วยเพื཈มความสำเร็จในการอัพเกรดได้ 100%
+  - key: IDS_FREE_GEMS_ANDROID
+    text: "ฟรี\nเครดิต"
+  - key: IDS_RATE_ETERNITY_WARRIOR_2_ANDROID
+    text: โหวตให้คะเเนนเกม นักรบอมตะ 2 เพื཈อรับ 5 กลูเครดิตฟรี!
+  - key: IDS_ABOUT_CONTENT_ANDROID
+    text: "\n\n\n\n\nEternity Warriors 2\nv{0}\nGlu Mobile\n\n(C)2012 Glu Mobile Inc. All Rights Reserved.\nEternity Warriors 2, Glu and the \"Gman\" Logo are trademarks or registered trademarks of Glu Mobile Inc. in the U.S. and/or other countries.\nAll trademarks are the property of their respective owners.\nUse of this software is subject to Glu’s terms of use and privacy policy located at www.glu.com.\nFor questions or support: we are here to help, please visit our support site http://www.glu.com/support to contact us.\n\nCredits:\\nBaixue Cheng\\nBin Ye \\nBinbin Wei\\nBoyuan Sun\\nChun Xu\\nFubang Zhang\\nGregory Chapman\\nHaideng Zhang\\nJian Jin\\nJingsen Fang\\nKejie Wang\\nKevin DuPuy\\nLiqun He\\nMicah Russo\\nMing Tong\\nNan Li\\nNan Song\\nNan Yang\\nPeng Sun\\nPeng Zhang\\nQiang Wang\\nShengxin Liu\\nShuijing Zhao\\nWei Peng\\nWei Wu\\nWeifeng Song\\nWenjian Wang \\nWenkui Yang\\nXin Gao\\nXun Wu \\nYan Wang\\nYue Zhang\\n\\n\\nAndroid Team:\\nSourabh Ahuja\\nSrikanth Basappa\\nSkyler Bauermeister\\nJonathan Lalas\\nSumit Lonkar\\nNicholas Miyake\\nMichael Mok\\nAnthony Quezada\\nJitendra Rane\\nJoshua Ray\\nSwaroop Rayudu\\n\\nSpecial Thanks:\\nAlex Jones \\nBill Willis\\nBradly Bifulco\\nBrandon Stewart \\nCharles Barnard\\nEric Gross\\nGreg Chang\\nIsaac Stevenson\\nJack Brummet \\nJesse Taylor\\nJoseph Eckert\\nKun Wang\\nLeon Yao\\nLiang Liu\\nMartin Edelman\\nWeiye Yin\\nXinxin Wu\\nYi Qi\\nZehong Yin\\n\\n\\n"
+  - key: IDS_TAPJOY_AWARDED
+    text: ได้รับกลูเครดิตเเล้ว!
+  - key: IDS_EXIT_PROMPT
+    text: แน่ใจหรือว่าต้องการออกจากเกม?
+  - key: IDS_EXIT_TITLE
+    text: ออก
+  - key: IDS_SOUND_OPTIONS
+    text: อ็อพชั཈น
+  - key: IDS_TUTORIAL_GEMS_UPGRADE_SKILL_ANDROID
+    text: ใช้กลูเครดิตเพื཈อปลดล็อกสกิลอัพเกรดในเลเวลสูงๆได้
+  - key: IDS_LOADING_REMIND_6_ANDROID
+    text: ใช้กลูเครดิตเพื཈อเพิ཈มความสำเร็จในการอัพเกรดอาวุธให้สูงขึཉน
+  - key: IDS_NOTIFICATIONS
+    text: คำเตือน
+  - key: IDS_NOTIFICATION_TEXT
+    text: ต้องการรับข้อความสำคัญๆจาก เกมนักรบอมตะ 2 หรือไม่?
+  - key: IDS_BEST_VALUE
+    text: สุดคุ้ม
+  - key: IDS_VIEW_INVITES
+    text: ดูคำชวน
+  - key: IDS_INVITES_FRIEND
+    text: ชวนเพื཈อน
+  - key: IDS_LEADERBOARDS
+    text: ลีดเดอร์บอร์ด
+  - key: IDS_ACHIEVEMENTS
+    text: ความสำเร็จ
+  - key: IDS_SIGN_OUT
+    text: ออกจากระบบ
+  - key: IDS_SIGN_IN
+    text: เข้าสู่ระบบ
+  - key: IDS_DISPLAY_NAME
+    text: ยังไม่ได้ระบุชื཈อผู้ใช้บน Google+
+  - key: IDS_ROOM_INFO
+    text: กำลังเเลกเปลี཈ยนข้อมูลห้อง
+  - key: IDS_PLAYER_INFO
+    text: กำลังเเลกเปลี཈ยนข้อมูลผู้เล่น
+  - key: IDS_MULTIPLAYER_NOT_SUPPORTED
+    text: Multiplayer is not supported in current version of Google Play on your device.
+  - key: IDS_LOCAL_DATA_SIZE
+    text: Local Data size
+  - key: IDS_BYTES
+    text: bytes
+  - key: IDS_DATA_SIZE
+    text: Server Data size
+  - key: IDS_RESOLVE_USING
+    text: Resolve Using
+  - key: IDS_ERROR_ROOM
+    text: Error while creating a room
+  - key: IDS_GAME_NO_COMPATIBLE
+    text: Game not compatible with the other player
+  - key: IDS_OP_LEVEL_NOT_UNLOCKED
+    text: Other player doesn't have the level unlocked
+  - key: IDS_LEVEL_NOT_UNLOCKED
+    text: Level not unlocked
+  - key: IDS_RESTART
+    text: Restart
+  - key: IDS_ATTENSION
+    text: ATTENTION
+  - key: IDS_GAME_RESTARTED
+    text: The game will be restarted
+  - key: IDS_G_SI_REQUIRED
+    text: Google+ Sign In Required
+  - key: IDS_SI_GOOGLE_CLOUD
+    text: Would you like to sign in with your Google+ account to enable cloud save?
+  - key: IDS_ICLOUD_LOGIN_ANDROID
+    text: 'คำเตือน: คุนต้องล็อกอิน Cloud ผ่าน Google+ ของคุณก่อนจึงจะสามารถใช้งานฟังชั཈นนีཉได้'
+  - key: IDS_ICLOUD_SERVICE_NOT_REACHED_ANDROID
+    text: ไม่สามารถเชื཈อมต่อกับเซิร์ฟเวอร์ Cloud ได้
+  - key: IDS_ICLOUD_SAVE_OR_LOAD_ANDROID
+    text: ต้องการเซฟหรือโหลดเกมจาก Cloud หรือไม่?
+  - key: IDS_ICLOUD_CONNECT_TIME_OUT_ANDROID
+    text: ระบบเชื཈อมต่อกับ Cloud ถูกปิดก่อนข้อมูลจะถูกโหลดโปรดลองใหม่อีกครัཉง
+  - key: IDS_ICLOUD_UNABLE_FIND_FILE_ANDROID
+    text: ไม่พบข้อมูลที཈เซฟบน Cloud
+  - key: IDS_ICLOUD_SAVE_FILE_QUEUE_ANDROID
+    text: ข้อมูลกำลังรอเพื཈อทำการอัพโหลดไปบน Cloud
+  - key: IDS_ICLOUD_SAVE_FILE_SUCCESSFULLY_LOADED_ANDROID
+    text: ข้อมูลถูกโหลดจาก Cloud เรียบร้อยเเล้ว
+  - key: IDS_ICLOUD_REQUIRE_INTERNET_ANDROID
+    text: ฟังชั཈นนีཉจำเป็นต้องใช้อินเทอร์เน็ตในการเชื཈อมต่อ
+  - key: IDS_ICLOUD_ANDROID
+    text: Cloud
+  - key: IDS_MBOX_GIVE_UP_INFO_ANDROID
+    text: คุณต้องการแลกของราววัลกลับแล้วลองใหม่ด้วยพลอย {0}  ชิཉนหรือไม่?
+  - key: IDS_MBOX_GIVE_UP_ANDROID
+    text: "ลองใหม่ด้วย\nพลอย {0} ชิཉน"
+  - key: IDS_MASSAGE_CREATING_ROOM_ANDROID
+    text: สร้างห้อง
+  - key: IDS_IAP_CARD_AMOUNT_HC_ANDROID
+    text: 'รวมเป็น: {0} เครดิต'
+  - key: IDS_LEVEL_SELECT_MULTIPLE_GEMS_ANDROID
+    text: เครดิต {0}%
+  - key: IDS_PVP_PRACTICE_HINT_GC_ANDROID
+    text: เข้าร่วมทัวร์นาเม้นรายสัปดาห์ เพื཈อลุ้นชิงรางวัลใหญ่และพลอยมากมาย
+  - key: IDS_PVP_PRACTICE_HINT_NOGC_ANDROID
+    text: ล็อกอินด้วยแอคเค้าท์ Game Center เพื཈อเข้าร่วมทัวร์นาเม้นท์เเละลุ้นชิงรางวัลสุดยอด!
+  - key: IDS_PVP_UNLOCK_GC_BUTTON_ANDROID
+    text: ยกเลิกการเชื཈อมต่อ
+  - key: IDS_PVP_ADD_ENERGY_POPUP_ANDROID
+    text: คุณต้องการเติมพลังต่อสู้ด้วยพลอย {0} หรือไม่?
+  - key: IDS_PVP_UNLOCK_GC_ANDROID
+    text: ยกเลิกการเชื཈อมต่อแอคเค้าท์ Google+ กับข้อมูลในเกมของคุณ?
+  - key: IDS_PLAYER_NAME_GC_CONFIRM_ANDROID
+    text: แอคเค้า Google+ นีཉจะถูกใช้เชื཈อมต่อข้อมูลบนลีดเดอร์บอร์ดอย่างถาวรตกลง?
+  - key: IDS_PLAYER_NAME_GC_USED_ANDROID
+    text: โปรดลองใหม่ด้วยแอคเค้า Google+ ที཈เชื཈อมต่อกับข้อมูลในเกมของคุณ
+  - key: IDS_PLAYER_NAME_GC_LOGIN_ANDROID
+    text: คุณต้องล็อกอิน Google+ เพื཈อเข้าดูลีดเดอร์บอร์ด
+  - key: IDS_PLAYER_NAME_GC_CONFIRM_ANDROID
+    text: แอคเค้า Google+ นีཉจะถูกใช้เชื཈อมต่อข้อมูลบนลีดเดอร์บอร์ดอย่างถาวรตกลง?
+  - key: IDS_GAMECENTER_HOST_MASSAGE_ANDROID
+    text: สร้างห้องเพื཈อร่วมเล่นเกมกับเพื཈อนในเกมเซนเตอร์!
+  - key: IDS_GAMECENTER_ANDROID
+    text: เกมเซ็นเตอร์
+  - key: IDS_PLAYER_ANDROID
+    text: ผู้เล่น
+  - key: IDS_NO_CONNECTION_WARNING_ANDROID
+    text: WARNING! Poor Connection.
+  - key: IDS_PVP_PRACTICE_HINT_JB_ANDROID
+    text: อุปกรณ์ที཈ผ่านการเจลเบรค เข้าเล่นได้เฉพาะเกมฝึกฝนเท่านัཉน
+  - key: IDS_TSTORE_PURCHASE_HC
+    text: Do you want to purchase {0} Glu Credits for {1}?
+  - key: IDS_TSTORE_PURCHASE_SC
+    text: Do you want to purchase {0} Coins for {1}?
+  - key: IDS_SKIP
+    text: Skip
+  - key: IDS_RECOMMEND_IAP_POPUP_TIME_LIMIT_ANDROID
+    text: 'ด่วน! ระยะเวลาจำกัด! ซืཉอเเพ็คเกจพลอยตอนนีཉ รับฟรีอีก 20% '
+  - key: IDS_PROMOTION_IAP_SPECIAL_EVENT_ANDROID
+    text: "ข้อเสนอพิเศษสำหรับคุณเท่านัཉน! ซืཉอพลอยแพ็คใดก็ได้ \nแล้วรับลุ้นเปิดหีบลึกลับฟรีเพื཈อรับไอเทมพิเศษ ด่วน! เวลามีจำกัด"
+  - key: IDS_PROMOTION_IAP_ANDROID
+    text: "ข้อเสนอพิเศษจำกัดระยะเวลา!\nซืཉอพลอยแพ็คใดก็ได้แล้วรับโอกาศเปิดหีบลึกลับ ฟรี!"

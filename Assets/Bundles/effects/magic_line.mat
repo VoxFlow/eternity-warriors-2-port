@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: magic_line
+  m_Shader: {fileID: 4800000, guid: cbe629f09d08a0e468deb887c18703a9, type: 3}
+  m_ShaderKeywords: []
+  m_SavedProperties:
+    serializedVersion: 2
+    m_TexEnvs:
+      data:
+        first:
+          name: _MainTex
+        second:
+          m_Texture: {fileID: 2800000, guid: f19925c8a8de54e4491202f9cc6c7774, type: 3}
+          m_Scale: {x: 0, y: 0}
+          m_Offset: {x: 0, y: 0}
+      data:
+        first:
+          name: _AdditiveTex
+        second:
+          m_Texture: {fileID: 2800000, guid: 14e664bac169fac409b11f40eaaea4f3, type: 3}
+          m_Scale: {x: 1, y: 1}
+          m_Offset: {x: 0, y: 0}
+    m_Floats:
+      data:
+        first:
+          name: _InvFade
+        second: 1
+      data:
+        first:
+          name: _USpeed
+        second: -5
+      data:
+        first:
+          name: _VSpeed
+        second: 0
+      data:
+        first:
+          name: _AdditiveUSpeed
+        second: 7
+      data:
+        first:
+          name: _AdditiveVSpeed
+        second: 0
+    m_Colors:
+      data:
+        first:
+          name: _Color
+        second: {r: 0.087516986, g: 0.96268654, b: 0, a: 0.7058824}
+      data:
+        first:
+          name: _TintColor
+        second: {r: 0.9402985, g: 0.07718867, b: 0.07718867, a: 0.53333336}

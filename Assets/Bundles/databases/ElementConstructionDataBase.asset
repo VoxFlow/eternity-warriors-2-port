@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c934c149d4c9a855d9db53f7d89e4194, type: 3}
+  m_Name: ElementConstructionDataBase
+  m_EditorClassIdentifier:
+  _dataTable:
+  - _elementId: element_1
+    _elementCount1: 1
+    _elementCount2: 4
+    _successRate: 0.9
+    _scCost: 100
+    _hcCost: 3
+    _targetElementId: element_2
+  - _elementId: element_2
+    _elementCount1: 1
+    _elementCount2: 4
+    _successRate: 0.8
+    _scCost: 500
+    _hcCost: 6
+    _targetElementId: element_3
+  - _elementId: element_3
+    _elementCount1: 1
+    _elementCount2: 4
+    _successRate: 0.6
+    _scCost: 1500
+    _hcCost: 12
+    _targetElementId: element_4
+  - _elementId: element_4
+    _elementCount1: 1
+    _elementCount2: 4
+    _successRate: 0.4
+    _scCost: 4000
+    _hcCost: 30
+    _targetElementId: element_5

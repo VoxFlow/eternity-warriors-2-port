@@ -1,0 +1,2432 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5f79921028f2e949b841be399aa49eb, type: 3}
+  m_Name: LanguageDataBaseFR
+  m_EditorClassIdentifier:
+  stringTable:
+  - key: IDS_LOOT
+    text: Trouvé {0}{1}{2}
+  - key: IDS_LEVELUP
+    text: Niveau {0} atteint ! Santé accrue !
+  - key: IDS_ACHIEVEMENT
+    text: .
+  - key: IDS_CHEST
+    text: .
+  - key: IDS_REVIVE
+    text: Vous venez de ressusciter !
+  - key: IDS_INFO_MC_DEAD
+    text: Vous avez péri !
+  - key: IDS_INFO_LOSE_WARNING
+    text: 'Ressuscitez pour ne pas perdre :'
+  - key: IDS_BUTTON_GIVE_UP
+    text: ABANDONNER
+  - key: IDS_BUTTON_REVIVE
+    text: 'RESSUSCITER '
+  - key: IDS_POPUP_EXIT
+    text: Voulez-vous vraiment abandonner ? Vous perdrez tout le butin accumulé.
+  - key: IDS_POPUP_BU_HC
+    text: Pas assez de gemmes. Voulez-vous en acheter ?
+  - key: IDS_POPUP_BU_SC
+    text: Pas assez de pièces. Voulez-vous en acheter ?
+  - key: IDS_BUTTON_YES
+    text: Oui
+  - key: IDS_BUTTON_NO
+    text: Non
+  - key: IDS_BUTTON_OK
+    text: O.K.
+  - key: IDS_BUTTON_UPGRADE
+    text: AMÉLIORER
+  - key: IDS_BUTTON_EQUIP
+    text: ÉQUIPER
+  - key: IDS_BUTTON_SALVAGE
+    text: .
+  - key: IDS_BUTTON_SELL
+    text: VENDRE
+  - key: IDS_POPUP_SALVAGE
+    text: .
+  - key: IDS_POPUP_SALVAGE_RESULT
+    text: .
+  - key: IDS_HINT_SALVAGE
+    text: .
+  - key: IDS_TITLE_COMPLETE_LEVEL
+    text: Niveau terminé !
+  - key: IDS_TITLE_TIMEUP
+    text: .
+  - key: IDS_BUTTON_INVENTORY
+    text: Inventaire
+  - key: IDS_BUTTON_NEXT_LEVEL
+    text: Suivant
+  - key: IDS_TITLE_FAILED
+    text: Vous avez échoué !
+  - key: IDS_KILL_BOSS
+    text: Boss vaincu !
+  - key: IDS_AS_CANCEL_TITLE
+    text: Annuler
+  - key: IDS_AS_CANCEL_TEXT
+    text: Vraiment ?
+  - key: IDS_AS_BUTTON_ONE
+    text: Oui
+  - key: IDS_AS_BUTTON_TWO
+    text: O.K.
+  - key: IDS_AS_CHECK_VERSION
+    text: Vérification de la version
+  - key: IDS_AS_MISSING_FILES_TITLE
+    text: Introuvable !
+  - key: IDS_AS_MISSING_FILES_TEXT
+    text: Fichiers introuvables !
+  - key: IDS_AS_MISSING_FILES_BUTTON_ONE
+    text: O.K.
+  - key: IDS_AS_NO_INTERNET_TITLE
+    text: Aucune connexion détectée
+  - key: IDS_AS_NO_INTERNET_TEXT
+    text: Vraiment ?
+  - key: IDS_AS_NO_INTERNET_BUTTON_ONE
+    text: O.K.
+  - key: IDS_AS_CONNECTION_ERROR_TITLE
+    text: Erreur
+  - key: IDS_AS_CONNECTION_ERROR_TEXT
+    text: Erreur de connexion, veuillez vous connecter puis réessayer.
+  - key: IDS_AS_CONNECTION_ERROR_BUTTON_ONE
+    text: O.K.
+  - key: IDS_AS_UPDATE_REQUIRED_TITLE
+    text: .
+  - key: IDS_AS_UPDATE_REQUIRED_TEXT
+    text: Vraiment ?
+  - key: IDS_AS_UPDATE_REQUIRED_BUTTON_ONE
+    text: O.K.
+  - key: IDS_AS_UPDATE_AVAILABLE_TITLE
+    text: Nouvelle version !
+  - key: IDS_AS_UPDATE_AVAILABLE_TEXT
+    text: Une nouvelle version est disponible ! Téléchargez-la maintenant depuis le magasin !
+  - key: IDS_AS_UPDATE_AVAILABLE_BUTTON_ONE
+    text: Téléchargement en cours...
+  - key: IDS_AS_UPDATE_AVAILABLE_BUTTON_TWO
+    text: Passer
+  - key: IDS_AS_DOWNLOADING_TEXT
+    text: Téléchargement en cours...
+  - key: IDS_AS_LOADING_TEXT
+    text: Chargement en cours...
+  - key: IDS_DOOR_OPEN
+    text: La voie est libre !
+  - key: IDS_ATTACK
+    text: Attaque +{0}
+  - key: IDS_FIRE_ATT
+    text: Attaque de feu +{0}
+  - key: IDS_POSION_ATT
+    text: Attaque empoisonnée +{0}
+  - key: IDS_THUNDER_ATT
+    text: Attaque de tonnerre +{0}
+  - key: IDS_ICE_ATT
+    text: Attaque de glace +{0}
+  - key: IDS_CRIT_RATE
+    text: Taux de coup critique +{0} %
+  - key: IDS_CRIT_DAMAGE
+    text: Dégâts de coup critique +{0} %
+  - key: IDS_EXP_ADD
+    text: .
+  - key: IDS_RAGE_RESTORE
+    text: .
+  - key: IDS_MANA_RESTORE
+    text: .
+  - key: IDS_HP_RESTORE
+    text: .
+  - key: IDS_RUN_SPEED_P
+    text: .
+  - key: IDS_HP
+    text: PV +{0}
+  - key: IDS_MANA
+    text: .
+  - key: IDS_FIRE_RESIST
+    text: Résistance au feu +{0}
+  - key: IDS_POSION_RESIST
+    text: Résistance au poison +{0}
+  - key: IDS_THUNDER_RESIST
+    text: Résistance au tonnerre +{0}
+  - key: IDS_ICE_RESIST
+    text: Résistance à la glace +{0}
+  - key: IDS_DEF
+    text: Défense +{0}
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1
+    text: Hache simple
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1_A
+    text: Hache de bûcheron
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1_B
+    text: Couperet
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1_C
+    text: Hache d'apprenti
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE1_D
+    text: Hache de soldat
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2
+    text: Hache sauvage
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2_A
+    text: Hache de fer
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2_B
+    text: Hache de cuivre
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2_C
+    text: Hache d'acier
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE2_D
+    text: Hache d'argent
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3
+    text: Hache sanguinaire
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3_A
+    text: Hache recourbée
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3_B
+    text: Ancienne hache
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3_C
+    text: Hache de voleur
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE3_D
+    text: Hache de feu
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4
+    text: Hache d'élite
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4_A
+    text: Hache double
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4_B
+    text: Hachereau
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4_C
+    text: Hache morne
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE4_D
+    text: Hache de ruine
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1
+    text: Faux à piques
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1_A
+    text: Faux de la Mort
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1_B
+    text: Faux de terreur
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1_C
+    text: Faux noire
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER1_D
+    text: Faux du jugement
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2
+    text: Faux de démon
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2_A
+    text: Faux de lave
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2_B
+    text: Faux de jade
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2_C
+    text: Faux démoniaque
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_REAPER2_D
+    text: Faux sinistre
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1
+    text: Épée tranchante
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1_A
+    text: Épée punisseur
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1_B
+    text: Épée de la Mort
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1_C
+    text: Épée des enfers
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD1_D
+    text: Épée des dieux
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2
+    text: Épée de l'âme
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2_A
+    text: Épée de fantôme
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2_B
+    text: Ancienne épée
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2_C
+    text: Épée morne
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD2_D
+    text: Épée de chef
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5
+    text: Hache en or
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5_A
+    text: Hache punisseur
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5_B
+    text: Hache des enfers
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5_C
+    text: Hache d'honneur
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE5_D
+    text: Hache de combat
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6
+    text: Hache de fantôme
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6_A
+    text: Hache du diable
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6_B
+    text: Hache de l'âme
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6_C
+    text: Hache osseuse
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE6_D
+    text: Hache maudite
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7
+    text: Hache tranchante
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7_A
+    text: Hache d'au-delà
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7_B
+    text: Hache du scarabée
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7_C
+    text: Hache brûlante
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE7_D
+    text: Hache mystique
+  - key: IDS_NAME_ARMOR_DH_WARRIOR0
+    text: Pas de casque
+  - key: IDS_NAME_ARMOR_DH_WARRIOR1
+    text: Casque guerrier
+  - key: IDS_NAME_ARMOR_DH_WARRIOR2
+    text: Casque de titan
+  - key: IDS_NAME_ARMOR_DH_WARRIOR3
+    text: Casque royal
+  - key: IDS_NAME_ARMOR_DH_WARRIOR4
+    text: Casque de combat
+  - key: IDS_NAME_ARMOR_DH_WARRIOR5
+    text: Casque assassin
+  - key: IDS_NAME_ARMOR_DH_WARRIOR6
+    text: Casque de chef
+  - key: IDS_NAME_ARMOR_DH_WARRIOR7
+    text: Casque de dragon
+  - key: IDS_NAME_ARMOR_DH_WARRIOR8
+    text: Casque démon
+  - key: IDS_NAME_ARMOR_DS_WARRIOR1
+    text: Épaulière guerrier
+  - key: IDS_NAME_ARMOR_DS_WARRIOR2
+    text: Épaulière de titan
+  - key: IDS_NAME_ARMOR_DS_WARRIOR3
+    text: Épaulière royale
+  - key: IDS_NAME_ARMOR_DS_WARRIOR4
+    text: Épaulière combat
+  - key: IDS_NAME_ARMOR_DS_WARRIOR5
+    text: Épauli. assassin
+  - key: IDS_NAME_ARMOR_DS_WARRIOR6
+    text: Épaulière de chef
+  - key: IDS_NAME_ARMOR_DS_WARRIOR7
+    text: Épaulière dragon
+  - key: IDS_NAME_ARMOR_DS_WARRIOR8
+    text: Épaulière démon
+  - key: IDS_NAME_ARMOR_DB_WARRIOR1
+    text: Ceinture guerrier
+  - key: IDS_NAME_ARMOR_DB_WARRIOR2
+    text: Ceinture titan
+  - key: IDS_NAME_ARMOR_DB_WARRIOR3
+    text: Ceinture royale
+  - key: IDS_NAME_ARMOR_DB_WARRIOR4
+    text: Ceinture combat
+  - key: IDS_NAME_ARMOR_DB_WARRIOR5
+    text: Ceinture assassin
+  - key: IDS_NAME_ARMOR_DB_WARRIOR6
+    text: Ceinture de chef
+  - key: IDS_NAME_ARMOR_DB_WARRIOR7
+    text: Ceinture dragon
+  - key: IDS_NAME_ARMOR_DB_WARRIOR8
+    text: Ceinture démon
+  - key: IDS_NAME_ARMOR_DA_WARRIOR1
+    text: Brassard guerrier
+  - key: IDS_NAME_ARMOR_DA_WARRIOR2
+    text: Brassard de titan
+  - key: IDS_NAME_ARMOR_DA_WARRIOR3
+    text: Brassard royal
+  - key: IDS_NAME_ARMOR_DA_WARRIOR4
+    text: Brassard combat
+  - key: IDS_NAME_ARMOR_DA_WARRIOR5
+    text: Brassard assassin
+  - key: IDS_NAME_ARMOR_DA_WARRIOR6
+    text: Brassard de chef
+  - key: IDS_NAME_ARMOR_DA_WARRIOR7
+    text: Brassard dragon
+  - key: IDS_NAME_ARMOR_DA_WARRIOR8
+    text: Brassard démon
+  - key: IDS_NAME_ARMOR_DL_WARRIOR1
+    text: Jambières guerrier
+  - key: IDS_NAME_ARMOR_DL_WARRIOR2
+    text: Jambières de titan
+  - key: IDS_NAME_ARMOR_DL_WARRIOR3
+    text: Jambières royales
+  - key: IDS_NAME_ARMOR_DL_WARRIOR4
+    text: Jambières combat
+  - key: IDS_NAME_ARMOR_DL_WARRIOR5
+    text: Jambi. assassin
+  - key: IDS_NAME_ARMOR_DL_WARRIOR6
+    text: Jambières de chef
+  - key: IDS_NAME_ARMOR_DL_WARRIOR7
+    text: Jambières dragon
+  - key: IDS_NAME_ARMOR_DL_WARRIOR8
+    text: Casque pharaon
+  - key: IDS_NAME_ARMOR_DH_WARRIOR9
+    text: Épaulière pharaon
+  - key: IDS_NAME_ARMOR_DS_WARRIOR9
+    text: Ceinture pharaon
+  - key: IDS_NAME_ARMOR_DB_WARRIOR9
+    text: Brassard pharaon
+  - key: IDS_NAME_ARMOR_DA_WARRIOR9
+    text: Jambières pharaon
+  - key: IDS_NAME_ARMOR_DL_WARRIOR9
+    text: Jambières démon
+  - key: IDS_NAME_ELEMENT_LEVEL1
+    text: Élément niveau 1
+  - key: IDS_NAME_ELEMENT_LEVEL2
+    text: Élément niveau 2
+  - key: IDS_NAME_ELEMENT_LEVEL3
+    text: Élément niveau 3
+  - key: IDS_NAME_ELEMENT_LEVEL4
+    text: Élément niveau 4
+  - key: IDS_NAME_ELEMENT_LEVEL5
+    text: Élément niveau 5
+  - key: IDS_NAME_DRUG_HP
+    text: Potion de soins
+  - key: IDS_NAME_DRUG_MANA
+    text: .
+  - key: IDS_NAME_DRUG_RAGE
+    text: Potion de rage
+  - key: IDS_TUTORIAL_MOVE_FORWARD
+    text: Utilisez le curseur à gauche pour vous déplacer.
+  - key: IDS_TUTORIAL_CLEAR_YOUR_WAY
+    text: Appuyez sur l'icône d'attaque pour frapper.
+  - key: IDS_TUTORIAL_GOOD_JOB
+    text: Bien joué !
+  - key: IDS_TUTORIAL_LET_FIGHT
+    text: Tuez les démons pour terminer ce niveau.
+  - key: IDS_TUTORIAL_USE_SKILL
+    text: Appuyez sur l'icône de compétence spéciale.
+  - key: IDS_TUTORIAL_KILL_ALL
+    text: Éliminez tous les démons du niveau pour progresser.
+  - key: IDS_TUTORIAL_OPEN_INVENTORY
+    text: Ouvrez votre inventaire pour accéder à votre équipement.
+  - key: IDS_TUTORIAL_CLICK_SALVAGE
+    text: .
+  - key: IDS_TUTORIAL_ELEMENT_IS_FOR_WEAPON_UPGRADE
+    text: .
+  - key: IDS_TUTORIAL_UPGRADE_YOUR_WEAPON
+    text: Améliorez votre arme pour la rendre plus puissante.
+  - key: IDS_TUTORIAL_BUY_LIFE_POTION
+    text: .
+  - key: IDS_TUTORIAL_BACK_TO_BATTLE
+    text: .
+  - key: IDS_TUTORIAL_GO_TO_NEXT_LEVEL
+    text: .
+  - key: IDS_TUTORIAL_USE_LIFE_POTION
+    text: .
+  - key: IDS_TUTORIAL_REVIVE_BY_GEMS
+    text: .
+  - key: IDS_NAME_DRUG_HP_10
+    text: Potion de soins x 10
+  - key: IDS_NAME_DRUG_RAGE_10
+    text: Potion de rage x 10
+  - key: IDS_NAME_GEMS
+    text: '{0} gemmes'
+  - key: IDS_NAME_COINS
+    text: '{0} pièces'
+  - key: IDS_TUTORIAL_OPEN_TREASURE_CHEST
+    text: Détruisez les coffres pour récupérer des trésors.
+  - key: IDS_TUTORIAL_LEVEL_CLEAR
+    text: NIVEAU TERMINÉ
+  - key: IDS_TUTORIAL_YOU_HAVE_GOT
+    text: 'Récompense :'
+  - key: IDS_NAME_GEMS_110
+    text: 110 gemmes
+  - key: IDS_NAME_COINS_5500
+    text: 5 500 pièces
+  - key: IDS_NAME_GEMS_260
+    text: 260 gemmes
+  - key: IDS_NAME_COINS_13000
+    text: 13 000 pièces
+  - key: IDS_NAME_GEMS_640
+    text: 640 gemmes
+  - key: IDS_NAME_COINS_32000
+    text: 32 000 pièces
+  - key: IDS_NAME_GEMS_2000
+    text: 2 000 gemmes
+  - key: IDS_NAME_COINS_100000
+    text: 100 000 pièces
+  - key: IDS_NAME_GEMS_5200
+    text: 5 200 gemmes
+  - key: IDS_NAME_COINS_260000
+    text: 260 000 pièces
+  - key: IDS_IAP_PURCHASE_SUCCESSFUL
+    text: Achat réussi !
+  - key: IDS_IAP_PURCHASE_FAILED
+    text: Échec de l'achat !
+  - key: IDS_MAP_TOWER1
+    text: Tour des morts
+  - key: IDS_MAP_TOWER2
+    text: Refuge glacial
+  - key: IDS_MAP_DUNGEON1
+    text: Antre des araignées
+  - key: IDS_MAP_DUNGEON2
+    text: Déluge de feu
+  - key: IDS_MAP_DUNGEON3
+    text: Tombe oubliée
+  - key: IDS_MAP_DUNGEON5
+    text: Ruée vers le boss !
+  - key: IDS_MAP_FLOOR1
+    text: Niveau 1
+  - key: IDS_MAP_FLOOR2
+    text: Niveau 2
+  - key: IDS_MAP_FLOOR3
+    text: Niveau 3
+  - key: IDS_MAP_FLOOR4
+    text: Niveau 4
+  - key: IDS_MAP_FLOOR5
+    text: Niveau 5
+  - key: IDS_MAP_FLOOR6
+    text: Niveau 6
+  - key: IDS_MAP_FLOOR7
+    text: Niveau 7
+  - key: IDS_MAP_FLOOR8
+    text: Niveau 8
+  - key: IDS_MAP_FLOOR9
+    text: Niveau 9
+  - key: IDS_MAP_FLOOR10
+    text: Niveau 10
+  - key: IDS_MAP_ENDLESS
+    text: Donjon
+  - key: IDS_BUTTON_SINGLE_PLAY
+    text: Solo
+  - key: IDS_BUTTON_MULTI_PLAY
+    text: Multijoueur
+  - key: IDS_BUTTON_SHOP
+    text: Magasin
+  - key: IDS_BUTTON_INVENTORY
+    text: Inventaire
+  - key: IDS_BUTTON_LOBBY
+    text: Salon
+  - key: IDS_BUTTON_CREATE
+    text: Créer
+  - key: IDS_BUTTON_QUICK_JOIN
+    text: .
+  - key: IDS_BUTTON_NORMAL
+    text: Normal
+  - key: IDS_BUTTON_HARD
+    text: Difficile
+  - key: IDS_BUTTON_LEVEL_SELECT
+    text: .
+  - key: IDS_BUTTON_LOADING
+    text: Chargement en cours...
+  - key: IDS_BUTTON_NEXT
+    text: Suivant
+  - key: IDS_BUTTON_SCORE
+    text: .
+  - key: IDS_BUTTON_RANK
+    text: Rang
+  - key: IDS_BUTTON_BONUS
+    text: Bonus
+  - key: IDS_BUTTON_OPEN_INVENTORY
+    text: .
+  - key: IDS_BUTTON_SELECT_THIS_WEAPON
+    text: .
+  - key: IDS_BUTTON_SURE_TO_SALVAGE_THIS_ITEM
+    text: .
+  - key: IDS_BUTTON_ELEMENT_FOR_UPGRADE
+    text: .
+  - key: IDS_BUTTON_UPGRADE_YOUR_WEAPON
+    text: .
+  - key: IDS_BUTTON_BUY_SOMETHING
+    text: Achetons une nouvelle potion de soins.
+  - key: IDS_BUTTON_BUY_HEALTH_POTION
+    text: Appuyez pour acheter une potion.
+  - key: IDS_BUTTON_START_YOU_TRIP
+    text: Retournons au combat !
+  - key: IDS_GUEST
+    text: Invité
+  - key: IDS_LEVEL_LIMIT
+    text: Niveau {0}
+  - key: IDS_SKILL_UNLOCK_BLOCK
+    text: '[#ffff00]Nouvelle compétence déverrouillée : Contre'
+  - key: IDS_SKILL_BLOCK
+    text: Contre
+  - key: IDS_APP_TEXT1
+    text: Les achats à partir de l'app sont désactivés dans les paramètres de votre appareil.  Activez d'abord cette option pour effectuer des achats.
+  - key: IDS_COPYRIGHT
+    text: (c) 2012.Glu Mobile Inc. Tous droits réservés. Eternity Warriors 2, Glu et le logo g-man sont les marques de commerce et / ou les marques déposées de Glu Mobile Inc. et de ses filiales aux États-Unis et / ou dans d'autres juridictions. Vous êtes tenu d'utiliser Eternity Warriors 2 selon les Conditions d'utilisation (www.glu.com/terms) et la Politique de confidentialité (www.glu.com/privacy) de Glu Mobile.
+  - key: IDS_NEXT_FLOOR
+    text: Chargement du niveau suivant...
+  - key: IDS_YOU_GET
+    text: 'Vous récupérez :'
+  - key: IDS_NEW_ATTRIBUTE
+    text: 'Nouvel attribut :'
+  - key: IDS_SELECT_TOWER
+    text: Touchez un lieu pour y entrer.
+  - key: IDS_LOAD_NEXT_AREA
+    text: Chargement du niveau suivant...
+  - key: IDS_FILTER_SINGLE
+    text: Solo
+  - key: IDS_FILTER_HEAVY
+    text: Lourd
+  - key: IDS_FILTER_HELM
+    text: Casque
+  - key: IDS_FILTER_SHOULDER
+    text: Épaulière
+  - key: IDS_FILTER_CHEST
+    text: Ceinture
+  - key: IDS_FILTER_ARMS
+    text: Brassard
+  - key: IDS_FILTER_LEGS
+    text: Jambières
+  - key: IDS_FILTER_ELEMENT
+    text: Éléments
+  - key: IDS_FILTER_POTIONS
+    text: Potion
+  - key: IDS_FILTER_WEAPON
+    text: Arme
+  - key: IDS_FILTER_IAP
+    text: Banque
+  - key: IDS_FILTER_FEATURED
+    text: Vedette
+  - key: IDS_IAP_BUY_GEMS
+    text: Voulez-vous acheter {0} gemmes ?
+  - key: IDS_IAP_BUY_COIN
+    text: Voulez-vous acheter {0} pièces ?
+  - key: IDS_IAP_FOR
+    text: pour
+  - key: IDS_MULTI_FAILED
+    text: Vous avez échoué !
+  - key: IDS_MULTI_CONNECTING
+    text: Connexion en cours...
+  - key: IDS_MULTI_CANNOT_CONNECT_TO_SERVER
+    text: Connexion au serveur impossible.
+  - key: IDS_MULTI_RETRY
+    text: Réessayer
+  - key: IDS_MULTI_DISCONNECTED_FROM_SERVER
+    text: Connexion au serveur perdue.
+  - key: IDS_MULTI_FAILED_CREATE_GAME
+    text: Impossible de créer une partie.
+  - key: IDS_MULTI_FAILED_JOIN_GAME
+    text: Impossible de rejoindre une partie.
+  - key: IDS_MULTI_FAILED_QUICK_JOIN_GAME
+    text: .
+  - key: IDS_BUTTON_CLOSE
+    text: Fermer
+  - key: IDS_MULTI_CHECK_NETWORK
+    text: Vérification du réseau...
+  - key: IDS_MULTI_FAILED_CONNECT_NETWORK
+    text: Connexion au réseau impossible.
+  - key: IDS_MULTI_NEW_UPDATE
+    text: Une nouvelle mise à jour est requise pour jouer en mode multijoueur. Mettre à jour maintenant ?
+  - key: IDS_INVENTORY_FULL
+    text: 'Pas assez d''espace libre dans l''inventaire pour de nouveaux objets. Les objets inférieurs ont été vendus pour :'
+  - key: IDS_DIED_CAMERA
+    text: Consulter
+  - key: IDS_UPGRADE_SUCCESS
+    text: Réussite !
+  - key: IDS_UPGRADE_FAIL
+    text: Échec !
+  - key: IDS_PAUSE_TITLE
+    text: Jeu en pause
+  - key: IDS_PAUSE_BUTTON_RESUME
+    text: Reprendre
+  - key: IDS_PAUSE_BUTTON_MAIN_MENU
+    text: Menu principal
+  - key: IDS_EQUIPPED
+    text: Équipé
+  - key: IDS_YOU_OWN
+    text: 'Vous possédez :'
+  - key: IDS_COST
+    text: Coût
+  - key: IDS_LV
+    text: 'niv. '
+  - key: IDS_WAITING
+    text: En attente
+  - key: IDS_ROOM
+    text: Salon de {0}
+  - key: IDS_FREE
+    text: GRATUIT
+  - key: IDS_FEATURED
+    text: Vedette
+  - key: IDS_REQUIRE_LV
+    text: 'Niv. requis : '
+  - key: IDS_OWN
+    text: 'Possède:'
+  - key: IDS_BUTTON_NEXT_FLOOR
+    text: NIVEAU SUIVANT
+  - key: IDS_MODE
+    text: Mode
+  - key: IDS_QUICK
+    text: Rapide
+  - key: IDS_JOIN
+    text: Entrer
+  - key: IDS_START
+    text: DÉMARRER
+  - key: IDS_TAP_TO_EXIT
+    text: Touchez n'importe où pour quitter.
+  - key: IDS_COMPARE
+    text: Comparer
+  - key: IDS_SCORE
+    text:
+  - key: IDS_RANK
+    text: Rang
+  - key: IDS_BONUS
+    text: 'Pièces :'
+  - key: IDS_ONLY_BUY
+    text: Vous ne pouvez transporter que {0} potions de soins en même temps.
+  - key: IDS_NAME_MONSTER_ZOMBIE_DEFAULT
+    text:
+  - key: IDS_NAME_MONSTER_ZOMBIE_POISON
+    text:
+  - key: IDS_NAME_MONSTER_ZOMBIE_GIANT
+    text: Zombie Géant
+  - key: IDS_NAME_MONSTER_SKELETON_DEFAULT
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_AXE1
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_AXE2
+    text:
+  - key: IDS_NAME_MONSTER_SPIDER_TINY
+    text:
+  - key: IDS_NAME_MONSTER_SPIDER_SMALL
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER_FIRE
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER_ICE
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER_THUNDER
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_ARCHER_POISON
+    text:
+  - key: IDS_NAME_MONSTER_GOAT_AXE
+    text:
+  - key: IDS_NAME_MONSTER_GOAT_SPEAR
+    text:
+  - key: IDS_NAME_MONSTER_WIZARD_GOAT
+    text:
+  - key: IDS_NAME_MONSTER_WIZARD_GOAT_ICE
+    text:
+  - key: IDS_NAME_MONSTER_ZOMBIE_PLUS
+    text:
+  - key: IDS_NAME_MONSTER_SKELETON_PLUS
+    text:
+  - key: IDS_NAME_ELITE_SKELETON_GIANT
+    text: Squelette géant
+  - key: IDS_NAME_ELITE_DEMON_WARRIOR_DEFAULT
+    text: Guerrier démon
+  - key: IDS_NAME_ELITE_GUARD_DEFAULT
+    text: Garde
+  - key: IDS_NAME_ELITE_GUARD
+    text: Garde puissant
+  - key: IDS_NAME_ELITE_DEMON_WARRIOR
+    text: Guerrier démon d'élite
+  - key: IDS_NAME_ELITE_SPIDER_HUGE
+    text: Araignée géante
+  - key: IDS_NAME_ELITE_DEMON_WARRIOR_HAMMER
+    text: Roi guerrier démon
+  - key: IDS_NAME_ELITE_MINOTAUR
+    text: Minotaure élite
+  - key: IDS_NAME_ELITE_SKELETON_ARCHER_ICE
+    text: Archer de glace squelette élite
+  - key: IDS_NAME_ELITE_GOAT_SPEAR
+    text: Piquier bouc élite
+  - key: IDS_NAME_ELITE_WIZARD_GOAT_ICE
+    text: Mage de glace bouc élite
+  - key: IDS_NAME_ELITE_GUARD_YETI
+    text: Garde yéti élite
+  - key: IDS_NAME_ELITE_ANUBIS_WARRIOR
+    text: Guerrier anubis élite
+  - key: IDS_NAME_ELITE_AMMIT_WIZARD
+    text: Mage ammout élite
+  - key: IDS_NAME_ELITE_SKELETON_ARCHER_FIRE
+    text: Archer squelette élite
+  - key: IDS_NAME_UNIQUE_ZOMBIE_GUARD
+    text: Garde zombie
+  - key: IDS_NAME_UNIQUE_GUARD
+    text: Super garde
+  - key: IDS_NAME_UNIQUE_MINOTAUR
+    text: Seigneur minotaure
+  - key: IDS_NAME_UNIQUE_SHADOW_WARRIOR
+    text: Guerrier des ténèbres
+  - key: IDS_NAME_BOSS_D3_SKELETON_AXE_GAINT
+    text: Gardien du temple
+  - key: IDS_NAME_BOSS_D3_SPIDER_HUGE
+    text: Tisseuse maudite
+  - key: IDS_NAME_BOSS_D3_MINOTAUR_SKELETON
+    text: Minotaure enragé
+  - key: IDS_NAME_BOSS_D3_COBRA_WARRIOR
+    text: Seigneur cobra
+  - key: IDS_NAME_RARE_GUARD
+    text: Garde rare
+  - key: IDS_NAME_RARE_DEMON_WARRIOR_DEFAULT
+    text: Guerrier démon rare
+  - key: IDS_NAME_RARE_ZOMBIE_DEFAULT
+    text: Zombie rare
+  - key: IDS_NAME_RARE_ZOMBIE_POISON
+    text: Zombie venimeux rare
+  - key: IDS_NAME_RARE_SKELETON_AXE2
+    text: Squelette à grosse hache rare
+  - key: IDS_NAME_RARE_SPIDER
+    text: Araignée rare
+  - key: IDS_NAME_RARE_ZOMBIE_GUARD
+    text: Garde zombie rare
+  - key: IDS_NAME_RARE_DEMON_WARRIOR_HAMMAR
+    text: Roi guerrier démon rare
+  - key: IDS_NAME_RARE_SKELETON_ARCHER
+    text: Archer squelette rare
+  - key: IDS_NAME_RARE_GOAT_SPEAR
+    text: Piquier bouc rare
+  - key: IDS_NAME_RARE_WIZARD_GOAT
+    text: Mage bouc rare
+  - key: IDS_NAME_BARREL
+    text:
+  - key: IDS_NAME_POTTERY
+    text:
+  - key: IDS_NAME_CHEST
+    text:
+  - key: IDS_POPUP_BACK_TO_MAIN_MENU
+    text: Voulez-vous vraiment abandonner et retourner au menu principal ?
+  - key: IDS_POPUP_SELL
+    text: Voulez-vous vraiment vendre :{0} ?
+  - key: IDS_ATTRIBUTE_COUNT
+    text: Attributs {0}
+  - key: IDS_DUNGEON
+    text: Donjon
+  - key: IDS_POPUP_UNLOCK_DUNHEON
+    text: Vous avez déverrouillé un nouveau donjon !
+  - key: IDS_WAVE
+    text: Vague
+  - key: IDS_CLEARED
+    text: Terminé
+  - key: IDS_ATTRIBUTE_TITLE
+    text: 'Attribut :'
+  - key: IDS_WARNING_LOSE_CONNECTION
+    text: '[#ff0000]Attention ! La connexion pourra être interrompue !'
+  - key: IDS_DUNGEON_INFO
+    text: Vainquez les démons pour obtenir de somptueux trésors !
+  - key: IDS_INFO_LOSE_WARNING_MULTI
+    text: 'Astuces : appuyer sur l''icône Caméra pour voir les autres joueurs.'
+  - key: IDS_ENDLESS
+    text: Infini
+  - key: IDS_MASSAGE_CREATING_ROOM
+    text: Création du salon...
+  - key: IDS_POPUP_DISCONNECTED_WITH_HOST
+    text: Connexion à l'hôte perdue.
+  - key: IDS_POPUP_MAINMENU
+    text: Voulez-vous vraiment abandonner ? Vous perdrez tout le butin accumulé.
+  - key: IDS_MASSAGE_NO_ROOM_LIST
+    text: Aucun salon disponible.
+  - key: IDS_LOBBY
+    text: Salon
+  - key: IDS_DAY
+    text: jour
+  - key: IDS_DAYS
+    text: jours
+  - key: IDS_HOUR
+    text: h
+  - key: IDS_MINUTE
+    text: m
+  - key: IDS_LIMIT
+    text: Limité
+  - key: IDS_SALE_OFF
+    text: Non
+  - key: IDS_NEW
+    text: Nouveau
+  - key: IDS_XP
+    text: '[#00ffff]Exp. +{0}'
+  - key: IDS_RAGE
+    text: '[#ffff00]Rage +{0}'
+  - key: IDS_SKILL_DASH
+    text: Choc
+  - key: IDS_SKILL_DEFENSE
+    text: Contre
+  - key: IDS_SKILL_CHARGE
+    text: Assaut
+  - key: IDS_SKILL_DAMAGE
+    text: Dégâts
+  - key: IDS_SKILL_RAGE
+    text: Rage
+  - key: IDS_SKILL_SPECIAL
+    text: Spécial
+  - key: IDS_SKILL_DASH_DAMAGE_DES1
+    text: La totalité des dégâts augmente de 15 %.
+  - key: IDS_SKILL_DASH_DAMAGE_DES2
+    text: La totalité des dégâts augmente de 35 %.
+  - key: IDS_SKILL_DASH_DAMAGE_DES3
+    text: La totalité des dégâts augmente de 55 %.
+  - key: IDS_SKILL_DASH_DAMAGE_DES4
+    text: La totalité des dégâts augmente de 100 %.
+  - key: IDS_SKILL_DASH_RAGE_DES1
+    text: Le coût de la rage diminue de 15 %.
+  - key: IDS_SKILL_DASH_RAGE_DES2
+    text: Le coût de la rage diminue de 25 %.
+  - key: IDS_SKILL_DASH_RAGE_DES3
+    text: Le coût de la rage diminue de 40 %.
+  - key: IDS_SKILL_DASH_RAGE_DES4
+    text: Le coût de la rage diminue de 80 %.
+  - key: IDS_SKILL_DASH_SPECIAL_DES1
+    text: Ajoutez un effet de vrille dévastateur à votre attaque Choc.
+  - key: IDS_SKILL_DASH_SPECIAL_DES2
+    text: L'attaque Choc est plus puissante et sa zone d'effet plus vaste.
+  - key: IDS_SKILL_DASH_SPECIAL_DES3
+    text: Ajoutez un écrasement dévastateur à votre attaque Choc.
+  - key: IDS_SKILL_DASH_SPECIAL_DES4
+    text: L'écrasement brûle toutes les cibles, infligeant 200 % de dégâts d'arme pendant 5 secondes.
+  - key: IDS_SKILL_DEFENSE_DAMAGE_DES1
+    text: Le contre inflige des dégâts d'arme supplémentaires de 30 %.
+  - key: IDS_SKILL_DEFENSE_DAMAGE_DES2
+    text: Le contre inflige des dégâts d'arme supplémentaires de 50 %.
+  - key: IDS_SKILL_DEFENSE_DAMAGE_DES3
+    text: Le contre inflige des dégâts d'arme supplémentaires de 70 %.
+  - key: IDS_SKILL_DEFENSE_DAMAGE_DES4
+    text: Le contre inflige des dégâts d'arme supplémentaires de 200 %.
+  - key: IDS_SKILL_DEFENSE_RAGE_DES1
+    text: Le coût de la rage du contre diminue de 20 %.
+  - key: IDS_SKILL_DEFENSE_RAGE_DES2
+    text: Récupérez 2 points de rage après un contre réussi.
+  - key: IDS_SKILL_DEFENSE_RAGE_DES3
+    text: Le coût de la rage du contre diminue de 45 %.
+  - key: IDS_SKILL_DEFENSE_RAGE_DES4
+    text: Récupérez 3 points de rage après un contre réussi.
+  - key: IDS_SKILL_DEFENSE_SPECIAL_DES1
+    text: Envoyez une lame de fond après avoir contré une attaque de mêlée !
+  - key: IDS_SKILL_DEFENSE_SPECIAL_DES2
+    text: Envoyez une lame de fond après avoir contré un projectile !
+  - key: IDS_SKILL_DEFENSE_SPECIAL_DES3
+    text: Les dégâts de la lame de fond augmentent de 50 % !
+  - key: IDS_SKILL_DEFENSE_SPECIAL_DES4
+    text: Envoyez deux lames de fond en contrant n'importe quelle attaque !
+  - key: IDS_SKILL_CHARGE_DAMAGE_DES1
+    text: Les dégâts de la vague de destruction augmentent de 35 %.
+  - key: IDS_SKILL_CHARGE_DAMAGE_DES2
+    text: Les dégâts de la vague de destruction augmentent de 65 %.
+  - key: IDS_SKILL_CHARGE_DAMAGE_DES3
+    text: Les dégâts de la vague de destruction augmentent de 100 %.
+  - key: IDS_SKILL_CHARGE_DAMAGE_DES4
+    text: Les dégâts de la vague de destruction augmentent de 135 %.
+  - key: IDS_SKILL_CHARGE_RAGE_DES1
+    text: Le coût de la rage diminue de 15 %.
+  - key: IDS_SKILL_CHARGE_RAGE_DES2
+    text: Le coût de la rage diminue de 30 %.
+  - key: IDS_SKILL_CHARGE_RAGE_DES3
+    text: Le coût de la rage diminue de 45 %.
+  - key: IDS_SKILL_CHARGE_RAGE_DES4
+    text: Le coût de la rage diminue de 70 %.
+  - key: IDS_SKILL_CHARGE_SPECIAL_DES1
+    text: La vague de destruction assomme la cible pendant 5 secondes !
+  - key: IDS_SKILL_CHARGE_SPECIAL_DES2
+    text: Envoyez deux vagues de destruction qui touchent plus de cibles et font plus de dégâts !
+  - key: IDS_SKILL_CHARGE_SPECIAL_DES3
+    text: Le temps de charge diminue de 50 % et le temps d'attente de 2 secondes.
+  - key: IDS_SKILL_CHARGE_SPECIAL_DES4
+    text: 'Ajoutez deux vagues de destruction et infligez 150 % de dégâts d''arme supplémentaires pendant 5 secondes. '
+  - key: IDS_PLAYERS_ONLINE
+    text: '{0} joueurs en ligne'
+  - key: IDS_SKILL
+    text: Compétences
+  - key: IDS_LOST_PLAYER
+    text: '{0} a quitté la partie.'
+  - key: IDS_QUEST_KILL_ENEMY
+    text: 'Tuez : {0} {1} fois'
+  - key: IDS_QUEST_FINISH_FLOOR1
+    text: Terminez Tour des morts
+  - key: IDS_QUEST_FINISH_FLOOR2
+    text: Terminez Refuge glacial.
+  - key: IDS_QUEST_FINISH_FLOOR3
+    text: Terminez Antre des araignées.
+  - key: IDS_QUEST_FINISH_FLOOR4
+    text: Terminez Déluge de feu.
+  - key: IDS_QUEST_COLLECT_COINS
+    text: Accumulez {0} pièces au combat.
+  - key: IDS_QUEST_LEVEL_UP
+    text: Atteignez le niveau {0}.
+  - key: IDS_QUEST_UPGRADE
+    text: Effectuez {0} améliorations d'armes.
+  - key: IDS_QUEST_MULTI_PLAYER
+    text: Participez à {0} parties multijoueur.
+  - key: IDS_QUEST_SKILL_UPGRADE
+    text: Améliorez une compétence d'arme {0} fois.
+  - key: IDS_QUEST_FLOOR_CLEAR
+    text: Terminez {0} niveaux.
+  - key: IDS_QUEST_COMBO
+    text: Réussissez un combo {0}.
+  - key: IDS_QUEST_LEAVE_TIME
+    text: Vous quitterez cette zone dans [#ff0000]{0}
+  - key: IDS_TUTORIAL_SELECT_SKILL_POINT
+    text: .
+  - key: IDS_TUTORIAL_UNLOCK_ATTACK_SEQUENCE
+    text: Améliorez la compétence Choc pour déverrouiller un nouveau coup.
+  - key: IDS_TUTORIAL_SKILL_UPGRADE
+    text: Parfait, compétence améliorée. Essayons-la pendant un combat !
+  - key: IDS_TUTORIAL_UPGRADE_WEAPON_HC
+    text: Utilisez des gemmes pour assurer la réussite d'une amélioration.
+  - key: IDS_TUTORIAL_FAILURE_UPGRADE_WEAPON
+    text: Les démons sont puissants. Améliorez votre arme pour avoir une chance.
+  - key: IDS_TUTORIAL_FAILURE_UPGRADE_SKILL
+    text: Essayez d'améliorer vos compétences pour jouir de toute votre puissance !
+  - key: IDS_TUTORIAL_FAILURE_SHOP
+    text: Choisissez une meilleure arme et des potions dans le magasin pour éviter de perdre !
+  - key: IDS_TUTORIAL_SUCCESS_TOWER_UNLOCK
+    text: 'Vous avez déverrouillé : {0}. Un nouveau défi vous attend !'
+  - key: IDS_TUTORIAL_SUCCESS_SKILL_UNLOCK
+    text: La compétence {0} a été déverrouillée ! Il faut l'améliorer pour gagner en puissance !
+  - key: IDS_TUTORIAL_SUCCESS_SHOP
+    text: Un puissant démon approche. Vous devriez vous préparer avant le combat...
+  - key: IDS_BUTTON_LET_US_GO
+    text: Choix du niveau
+  - key: IDS_BUTTON_BACK
+    text: Combattre
+  - key: IDS_TAPJOY_CLAIM_HC
+    text: Félicitations, vous avez terminé l'offre.
+  - key: IDS_NAME_RARE_SKELETON_ARCHER_FIRE_LAVA
+    text: Archer squelette de lave
+  - key: IDS_NAME_RARE_SKELETON_ARCHER_ICE_LAVA
+    text: Archer squelette de lave
+  - key: IDS_NAME_RARE_WIZARD_GOAT_LAVA
+    text: Mage de lave bouc
+  - key: IDS_NAME_RARE_SPIDER_HUGE_LAVA
+    text: Araignée de lave géante
+  - key: IDS_NAME_DAS_WARRIOR_1AA
+    text: Haches I
+  - key: IDS_NAME_DAS_WARRIOR_1AA_A
+    text: Haches II
+  - key: IDS_NAME_DAS_WARRIOR_1AA_B
+    text: Haches III
+  - key: IDS_NAME_DAS_WARRIOR_1AA_C
+    text: Haches IV
+  - key: IDS_NAME_DAS_WARRIOR_1AA_D
+    text: Haches V
+  - key: IDS_NAME_DAS_WARRIOR_2SS
+    text: Épées I
+  - key: IDS_NAME_DAS_WARRIOR_2SS_A
+    text: Épées II
+  - key: IDS_NAME_DAS_WARRIOR_2SS_B
+    text: Épées III
+  - key: IDS_NAME_DAS_WARRIOR_2SS_C
+    text: Épées IV
+  - key: IDS_NAME_DAS_WARRIOR_2SS_D
+    text: Épées V
+  - key: IDS_NAME_DAS_WARRIOR_3MM
+    text: Masses I
+  - key: IDS_NAME_DAS_WARRIOR_3MM_A
+    text: Masses II
+  - key: IDS_NAME_DAS_WARRIOR_3MM_B
+    text: Masses III
+  - key: IDS_NAME_DAS_WARRIOR_3MM_C
+    text: Masses IV
+  - key: IDS_NAME_DAS_WARRIOR_3MM_D
+    text: Masses V
+  - key: IDS_NAME_DAS_WARRIOR_4SA
+    text: Hache et épée I
+  - key: IDS_NAME_DAS_WARRIOR_4SA_A
+    text: Hache et épée II
+  - key: IDS_NAME_DAS_WARRIOR_4SA_B
+    text: Hache et épée III
+  - key: IDS_NAME_DAS_WARRIOR_4SA_C
+    text: Hache et épée IV
+  - key: IDS_NAME_DAS_WARRIOR_4SA_D
+    text: Hache et épée V
+  - key: IDS_NAME_DAS_WARRIOR_5SM
+    text: Masse et épée I
+  - key: IDS_NAME_DAS_WARRIOR_5SM_A
+    text: Masse et épée II
+  - key: IDS_NAME_DAS_WARRIOR_5SM_B
+    text: Masse et épée III
+  - key: IDS_NAME_DAS_WARRIOR_5SM_C
+    text: Masse et épée IV
+  - key: IDS_NAME_DAS_WARRIOR_5SM_D
+    text: Masse et épée V
+  - key: IDS_NAME_DAS_WARRIOR_6SR
+    text: Faux et épée I
+  - key: IDS_NAME_DAS_WARRIOR_6SR_A
+    text: Faux et épée II
+  - key: IDS_NAME_DAS_WARRIOR_6SR_B
+    text: Faux et épée III
+  - key: IDS_NAME_DAS_WARRIOR_6SR_C
+    text: Faux et épée IV
+  - key: IDS_NAME_DAS_WARRIOR_6SR_D
+    text: Faux et épée V
+  - key: IDS_NAME_DAS_WARRIOR_7AM
+    text: Hache et masse I
+  - key: IDS_NAME_DAS_WARRIOR_7AM_A
+    text: Hache et masse II
+  - key: IDS_NAME_DAS_WARRIOR_7AM_B
+    text: Hache et masse III
+  - key: IDS_NAME_DAS_WARRIOR_7AM_C
+    text: Hache et masse IV
+  - key: IDS_NAME_DAS_WARRIOR_7AM_D
+    text: Hache et masse V
+  - key: IDS_NAME_DAS_WARRIOR_8AR
+    text: Hache et faux I
+  - key: IDS_NAME_DAS_WARRIOR_8AR_A
+    text: Hache et faux II
+  - key: IDS_NAME_DAS_WARRIOR_8AR_B
+    text: Hache et faux III
+  - key: IDS_NAME_DAS_WARRIOR_8AR_C
+    text: Hache et faux IV
+  - key: IDS_NAME_DAS_WARRIOR_8AR_D
+    text: Hache et faux V
+  - key: IDS_NAME_DAS_WARRIOR_9AM
+    text: Faux et masse I
+  - key: IDS_NAME_DAS_WARRIOR_9AM_A
+    text: Faux et masse II
+  - key: IDS_NAME_DAS_WARRIOR_9AM_B
+    text: Faux et masse III
+  - key: IDS_NAME_DAS_WARRIOR_9AM_C
+    text: Faux et masse IV
+  - key: IDS_NAME_DAS_WARRIOR_9AM_D
+    text: Faux et masse V
+  - key: IDS_NAME_DAS_WARRIOR_10RR
+    text: Faux I
+  - key: IDS_NAME_DAS_WARRIOR_10RR_A
+    text: Faux II
+  - key: IDS_NAME_DAS_WARRIOR_10RR_B
+    text: Faux III
+  - key: IDS_NAME_DAS_WARRIOR_10RR_C
+    text: Faux IV
+  - key: IDS_NAME_DAS_WARRIOR_10RR_D
+    text: Faux V
+  - key: IDS_NAME_DAS_WARRIOR_11SS
+    text: Faucille I
+  - key: IDS_NAME_DAS_WARRIOR_11SS_A
+    text: Faucille II
+  - key: IDS_NAME_DAS_WARRIOR_11SS_B
+    text: Faucille III
+  - key: IDS_NAME_DAS_WARRIOR_11SS_C
+    text: Faucille IV
+  - key: IDS_NAME_DAS_WARRIOR_11SS_D
+    text: Faucille V
+  - key: IDS_BUTTON_BUY
+    text: Acheter
+  - key: IDS_RATE_ETERNITY_WARRIOR_2
+    text: 'Évaluez Eternity Warriors 2 pour le garder à jour ! '
+  - key: IDS_RECOMMEND_WEAPON
+    text: Arme recommandée
+  - key: IDS_BUTTON_BUY_EQUIP
+    text: Acheter et équiper
+  - key: IDS_SOUND
+    text: 'Son :'
+  - key: IDS_MUSIC
+    text: 'Musique :'
+  - key: IDS_ON
+    text: Oui
+  - key: IDS_OFF
+    text: Non
+  - key: IDS_WARRIOR_CALL_YOU
+    text: Guerrier !  L'Udar du Nord t'appelle ! Il est l'heure de retourner au combat !
+  - key: IDS_QUEST
+    text: Quêtes
+  - key: IDS_REWARD
+    text: 'Récompense :'
+  - key: IDS_SERVER_SELECT
+    text: Choix du serveur
+  - key: IDS_SELECT_SERVER_JOIN_MULTIPLAYER_GAME
+    text: Choisissez un serveur pour rejoindre une partie multijoueur.
+  - key: IDS_SERVER_SELECT_TIPS
+    text: Vous pouvez choisir un autre serveur dans les Options.
+  - key: IDS_US
+    text: Amérique du N.
+  - key: IDS_ASIA
+    text: Asie
+  - key: IDS_EU
+    text: Europe
+  - key: IDS_FREE_GEMS
+    text: "Gemmes\nGratuites"
+  - key: IDS_MONSTER_CLASS_ZOMBIE
+    text: Zombie
+  - key: IDS_MONSTER_CLASS_SKELETON
+    text: Squelette
+  - key: IDS_MONSTER_CLASS_DEMON_WARRIOR
+    text: Guerrier démon
+  - key: IDS_MONSTER_CLASS_SPIDER
+    text: Araignée
+  - key: IDS_MONSTER_CLASS_GOAT
+    text: Bouc
+  - key: IDS_MONSTER_CLASS_GUARD
+    text: Garde
+  - key: IDS_MONSTER_CLASS_MINOTAUR
+    text: Minotaure
+  - key: IDS_MONSTER_CLASS_SHADOW_WARRIOR
+    text: Guerrier des ténèbres
+  - key: IDS_ABOUT
+    text: À propos de
+  - key: IDS_SERVER
+    text: Serveur
+  - key: IDS_CURRENT_SERVER
+    text: 'Serveur : {0} '
+  - key: IDS_DUNGEON2_FAIL_TIP
+    text: Améliorer la compétence Contre peut vous aider à vous protéger des attaques à distance !
+  - key: IDS_IAP_PURCHASE_HUGE_SUCCESSFUL
+    text: Achat réussi !
+  - key: IDS_ABOUT_CONTENT
+    text: "\n\n\n\n\nEternity Warriors 2\nv{0}\nGlu Mobile\n\n(C)2012 Glu Mobile Inc. All Rights Reserved.\nEternity Warriors 2, Glu and the \"Gman\" Logo are trademarks or registered trademarks of Glu Mobile Inc. in the U.S. and/or other countries.\nAll trademarks are the property of their respective owners.\nFor questions or support: we are here to help, please visit our support site http://www.glu.com/support to contact us.\n\nCredits:\\nBaixue Cheng\\nBaoyu Mou\\nBin Ye \\nBinbin Wei\\nBoyuan Sun\\nChun Xu\\nDaowei Huang\\nDave Jimenez\\nFubang Zhang\\nGregory Chapman\\nHaideng Zhang\\nHaijiao Ren\\nJian Jin\\nJiangyue Zhao\\nJingsen Fang\\nJuqiang Li\\nKejie Wang\\nKevin DuPuy\\nLiqun He\\nMiaomiao Li\\nMicah Russo\\nMing Tong\\nNan Li\\nNan Song\\nNan Yang\\nPeng Sun\\nPeng Zhang\\nQiang Wang\\nShengxin Liu\\nShuijing Zhao\\nTony Suen\\nWei Peng\\nWei Wu\\nWeifeng Song\\nWenjian Wang \\nWenkui Yang\\nXin Gao\\nXun Wu \\nYan Wang\\nYuhong Wang\\nYue Zhang\\nZhipeng Sun\\nZitao Na\\n\\nSpecial Thanks:\\nAlex Jones \\nBill Willis\\nBradly Bifulco\\nBrandon Stewart \\nCharles Barnard\\nEric Gross\\nGreg Chang\\nIsaac Stevenson\\nJack Brummet \\nJesse Taylor\\nJoseph Eckert\\nKun Wang\\nLeon Yao\\nLiang Liu\\nMartin Edelman\\nWeiye Yin\\nXinxin Wu\\nYi Qi\\nZehong Yin\\n\\n"
+  - key: IDS_ICLOUD_SAVE_OR_LOAD
+    text: Voulez-vous sauvegarder ou charger votre partie via votre compte iCloud ?
+  - key: IDS_ICLOUD_LOAD
+    text: Charger
+  - key: IDS_ICLOUD_SAVE
+    text: Sauvegarder
+  - key: IDS_ICLOUD_LOGIN
+    text: 'Conseil : pour pouvoir utiliser cette fonctionnalité, vous devez vous connecter à un compte iCloud dans Paramètres iOS.'
+  - key: IDS_ICLOUD_SERVICE_NOT_REACHED
+    text: 'Impossible d''atteindre le service iCloud. '
+  - key: IDS_ICLOUD_CONNECT_TIME_OUT
+    text: La connexion au service iCloud a été perdue avant de pouvoir charger vos données. Veuillez réessayer.
+  - key: IDS_ICLOUD_UNABLE_FIND_FILE
+    text: Fichier de sauvegarde introuvable sur le service iCloud.
+  - key: IDS_ICLOUD_SAVE_FILE_QUEUE
+    text: Votre fichier de sauvegarde a été mis en file d'attente pour être chargé sur le service iCloud.
+  - key: IDS_ICLOUD_SAVE_FILE_SUCCESSFULLY_LOADED
+    text: Votre fichier de sauvegarde a été chargé avec succès à partir du service iCloud.
+  - key: IDS_ICLOUD_REQUIRE_INTERNET
+    text: Cette fonctionnalité nécessite une connexion à Internet.
+  - key: IDS_MORE
+    text: Other
+  - key: IDS_GAMES
+    text: Jeux
+  - key: IDS_CONNECTING_TIME_OUT
+    text: Temps mort
+  - key: IDS_FLOOR_START
+    text: DÉBUT DU NIVEAU
+  - key: IDS_FLOOR_CLEAR
+    text: NIVEAU TERMINÉ
+  - key: IDS_SKILL_UNLOCK_CHARGE
+    text: '[#ffff00]Nouvelle compétence déverrouillée : Assaut'
+  - key: IDS_TUTORIAL_USE_CHARGE
+    text: Appuyez sur l'icône de compétences pour utiliser Assaut.
+  - key: IDS_HP_TIP
+    text: Utilisez des potions de soin pour récupérer de la santé.
+  - key: IDS_RAGE_TIP
+    text: Utilisez des potions de rage pour récupérer de la rage.
+  - key: IDS_LEVEL_UP_BIG
+    text: NIVEAU SUPÉRIEUR
+  - key: IDS_TODAY
+    text: Aujourd'hui
+  - key: IDS_DAILY_BONUS
+    text: Bonus du jour
+  - key: IDS_SUMMARY_TITLE
+    text: Victoire !
+  - key: IDS_SOUND_MUSIC
+    text: Audio
+  - key: IDS_ICLOUD
+    text: iCloud
+  - key: IDS_LEVEL
+    text: Niveau {0}
+  - key: IDS_TUTORIAL_USE_BLOCK
+    text: Contrez un ennemi au bon moment pour parer son attaque.
+  - key: IDS_DUNGEON_FLOOR1
+    text: Donjon 1
+  - key: IDS_DUNGEON_FLOOR2
+    text: Donjon 2
+  - key: IDS_DUNGEON_FLOOR3
+    text: Donjon 3
+  - key: IDS_DUNGEON_FLOOR4
+    text: Donjon 4
+  - key: IDS_DUNGEON_FLOOR5
+    text: Donjon 5
+  - key: IDS_DUNGEON_FLOOR6
+    text: Donjon 6
+  - key: IDS_DUNGEON_FLOOR7
+    text: Donjon 7
+  - key: IDS_DUNGEON_FLOOR8
+    text: Donjon 8
+  - key: IDS_DUNGEON_FLOOR9
+    text: Donjon 9
+  - key: IDS_DUNGEON_FLOOR10
+    text: Donjon 10
+  - key: IDS_UPGRADE
+    text: Améliorer
+  - key: IDS_SUCCESS_RATE
+    text: Taux réussite
+  - key: IDS_LOADING_REMIND_1
+    text: Les armes dont le nom est écrit en orange sont les meilleures et les plus rares !
+  - key: IDS_LOADING_REMIND_2
+    text: Les armes dont le nom est écrit en bleu sont meilleures que celles écrites en blanc.
+  - key: IDS_LOADING_REMIND_3
+    text: Gagnez davantage de butin et d'Exp. dans Antre des araignées et Déluge de feu.
+  - key: IDS_LOADING_REMIND_4
+    text: Utilisez la compétence Contre pour vous protéger des archers.
+  - key: IDS_LOADING_REMIND_5
+    text: Améliorez vos armes pour une puissance d'attaque accrue et davantage d'attributs.
+  - key: IDS_LOADING_REMIND_6
+    text: Utilisez les gemmes pour garantir le succès des améliorations des armes.
+  - key: IDS_LOADING_REMIND_7
+    text: Améliorer vos armes peut ajouter un attribut de poison.
+  - key: IDS_LOADING_REMIND_8
+    text: Les donjons deviennent plus difficiles et offrent davantage de butin.
+  - key: IDS_LOADING_REMIND_9
+    text: Jouez en multijoueur pour gagner plus d'Exp. et de butin !
+  - key: IDS_LOADING_REMIND_10
+    text: Ravitaillez-vous en potions de soins et de rage avant de partir au combat.
+  - key: IDS_LOADING_REMIND_11
+    text: Améliorez vos compétences pour jouir de toute votre puissance !
+  - key: IDS_LOADING_REMIND_12
+    text: 'Vous devez terminer un niveau pour récupérer votre butin.  '
+  - key: IDS_DAILY_DAY
+    text: Jour {0}
+  - key: IDS_MULTI_USERNAME_PREFIX
+    text: Invité {0}
+  - key: IDS_MORE_GAME
+    text: "Autres\nJeux"
+  - key: IDS_TUTORIAL_BEAT_DUNGEON
+    text: Vous avez nettoyé ce donjon et déverrouillé le prochain !
+  - key: IDS_TUTORIAL_SPIDER_LAIR_UNLOCK
+    text: Le niveau Antre des araignées a été déverrouillé ! Venez à bout de 10 vagues d'ennemis pour gagner encore plus de butin !
+  - key: IDS_TUTORIAL_GEMS_UPGRADE_SKILL
+    text: Utilisez des gemmes pour améliorer vos compétences au-delà de votre niveau actuel.
+  - key: IDS_DUNGEON_UNLOCK
+    text: Niveau requis {0}
+  - key: IDS_TOWER_UNLOCK
+    text: Terminez {0}.
+  - key: IDS_BUTTON_LATER
+    text: Plus tard
+  - key: IDS_NAME_IAP_GEM_1
+    text: Pack de gemmes 1
+  - key: IDS_NAME_IAP_GEM_2
+    text: Pack de gemmes 2
+  - key: IDS_NAME_IAP_GEM_3
+    text: Pack de gemmes 3
+  - key: IDS_NAME_IAP_GEM_4
+    text: Pack de gemmes 4
+  - key: IDS_NAME_IAP_GEM_5
+    text: Pack de gemmes 5
+  - key: IDS_NAME_IAP_GEM_6
+    text: Pack de gemmes 6
+  - key: IDS_NAME_IAP_COIN_1
+    text: Pack de pièces 1
+  - key: IDS_NAME_IAP_COIN_2
+    text: Pack de pièces 2
+  - key: IDS_NAME_IAP_COIN_3
+    text: Pack de pièces 3
+  - key: IDS_NAME_IAP_COIN_4
+    text: Pack de pièces 4
+  - key: IDS_NAME_IAP_COIN_5
+    text: Pack de pièces 5
+  - key: IDS_NAME_IAP_COIN_6
+    text: Pack de pièces 6
+  - key: IDS_IAP_SELL_BONUS
+    text: Bonus !
+  - key: IDS_WAVE_CLEARED
+    text: Fin de la vague {0}
+  - key: IDS_DAILY_DAY_MORE
+    text: Jour {0} +
+  - key: IDS_MULTI_WAIT_HOST
+    text: 'En attente : l''hôte doit démarrer la partie...'
+  - key: IDS_SHOP_PACK_REAPER2_ELEMENT2_RAGE
+    text: Pack de lave
+  - key: IDS_SHOP_PACK_WARRIOR_4SA_ELEMENT3_RAGE
+    text: Pack de puissance
+  - key: IDS_SELECT_LEVEL
+    text: Choisissez un niveau.
+  - key: IDS_SELECT_ONSLAUGHT
+    text: Choisissez un donjon.
+  - key: IDS_FILTER_PACK
+    text: Pack
+  - key: IDS_SHOP_PACK_SWORD_ELEMENT3_RAGE
+    text: Ancien pack
+  - key: IDS_NOTIFICATION
+    text: 'Notification :'
+  - key: IDS_QUICK_JOIN
+    text: "Partie\nrapide"
+  - key: IDS_GAMECENTER
+    text: Game Center
+  - key: IDS_REVIVE_BY_OTHER
+    text: Votre coéquipier vous a permis de ressusciter !
+  - key: IDS_REVIVE_OTHER_SUCCESS
+    text: Vous avez ressuscité votre coéquipier !
+  - key: IDS_REVIVE_OTHER_FAIL
+    text: Vous n'avez pas réussi à ressusciter votre coéquipier.
+  - key: IDS_WARNING_NOT_ENOUGH_INVENTORY
+    text: Espace libre inventaire faible. Vous n'aurez peut-être pas assez d'espace pour collecter tout le butin de ce niveau.
+  - key: IDS_MULTI_INVITE
+    text: Votre ami vous a invité à rejoindre sa partie. Si vous acceptez, vous quitterez votre partie en cours.
+  - key: IDS_GAMECENTER_ME
+    text: Moi
+  - key: IDS_GAMECENTER_READY
+    text: Prêt
+  - key: IDS_GAMECENTER_WAITING_IN_LOBBY
+    text: Préparation du salon en cours...
+  - key: IDS_GAMECENTER_SELECT_TOWER
+    text: Sélection de la tour
+  - key: IDS_GAMECENTER_SELECT_FLOOR
+    text: Sélection du niveau
+  - key: IDS_GAMECENTER_CREATE_ROOM
+    text: Création du salon
+  - key: IDS_GAMECENTER_WAITING_ROOM
+    text: En attente dans le salon
+  - key: IDS_GAMECENTER_HOST_MASSAGE
+    text: Créez un salon pour commencer une partie avec un ami du Game Center !
+  - key: IDS_GAMECENTER_GUEST_MASSAGE
+    text: 'En attente : l''hôte doit créer la partie...'
+  - key: IDS_LOADING_REMIND_13
+    text: Continuez à maintenir le bouton Assaut pour avoir la charge maximale !
+  - key: IDS_BUFF_TITLE
+    text: Activez les potions de renforcement.
+  - key: IDS_BUFF_TIP
+    text: (actif que pour le niveau en cours.)
+  - key: IDS_BUFF_ATTACK_TIP
+    text: Les dégâts augmentent de {0} %
+  - key: IDS_BUFF_DEFEND_TIP
+    text: La défense augmente de {0} %
+  - key: IDS_BUFF_BUY
+    text: Activer
+  - key: IDS_BUFF_USED
+    text: Activée
+  - key: IDS_BUTTON_SWITCH_HOST
+    text: Changer d'hôte
+  - key: IDS_YOU
+    text: 'Vous :'
+  - key: IDS_YOUR_FRIEND
+    text: 'Votre équipier :'
+  - key: IDS_FRIEND_DEAD
+    text: Votre équipier a péri ! Vous pouvez le ressusciter !
+  - key: IDS_JOINING_ROOM
+    text: Accès au salon...
+  - key: IDS_FREE_IAP
+    text: '{0} GRATUITES !'
+  - key: IDS_ELEMENT_UPGRADE_BEFORE
+    text: '[#ffaf00]Combinez [#00ff00]{0} [#ffaf00]éléments pour [#00ff00]{1} [#ffaf00]élément du niveau suivant.'
+  - key: IDS_ELEMENT_UPGRADE_SUCCESS
+    text: Les éléments améliorés sont passés au niveau suivant avec succès.
+  - key: IDS_ELEMENT_UPGRADE_FAIL
+    text: L'amélioration des éléments a échoué et il ne reste que de la poussière.
+  - key: IDS_BUTTON_CONTINUE
+    text: Continuer
+  - key: IDS_GAMECENTER_CONNECTION_DISCONNECTED
+    text: Déconnectez-vous de Game Center.
+  - key: IDS_ANDROID_1
+    text: Pas assez de crédits Glu. Voulez-vous en acheter ?
+  - key: IDS_ANDROID_2
+    text: Voulez-vous acheter {0} crédits Glu ?
+  - key: IDS_ANDROID_3
+    text: Les crédits Glu payants garantissent une réussite à 100 %.
+  - key: IDS_ANDROID_4
+    text: Veuillez évaluer Eternity Warriors 2 pour gagner 5 crédits Glu gratuits ! Merci !
+  - key: IDS_ANDROID_5
+    text: Options
+  - key: IDS_ANDROID_6
+    text: Utilisez des crédits Glu pour déverrouiller des améliorations de compétences au-delà de votre niveau actuel.
+  - key: IDS_ANDROID_7
+    text: Utilisez des crédits Glu pour garantir le succès des améliorations des armes.
+  - key: IDS_ANDROID_8
+    text: '{0} crédits Glu'
+  - key: IDS_ANDROID_9
+    text: Pack de crédits Glu 1
+  - key: IDS_ANDROID_10
+    text: Pack de crédits Glu 2
+  - key: IDS_ANDROID_11
+    text: Pack de crédits Glu 3
+  - key: IDS_ANDROID_12
+    text: Crédits Glu gratuits
+  - key: IDS_ANDROID_13
+    text: Vous avez gagné des crédits Glu !!!
+  - key: IDS_ANDROID_14
+    text: Sac de crédits Glu
+  - key: IDS_ANDROID_15
+    text: Évaluez <GAME NAME> pour obtenir 5 crédits Glu.
+  - key: IDS_ANDROID_16
+    text: Récupérez {0} sacs de crédits Glu.
+  - key: IDS_ANDROID_17
+    text: Récupérez {0} sacs de crédits Glu.
+  - key: IDS_ANDROID_18
+    text: Crédits Glu +{0}
+  - key: IDS_ANDROID_19
+    text: Une nouvelle version est disponible ! Téléchargez-la maintenant depuis Google Play !
+  - key: IDS_ANDROID_20
+    text: Connexion en cours, veuillez patienter...
+  - key: IDS_ANDROID_21
+    text: Votre achat n'a pas abouti.
+  - key: IDS_ANDROID_22
+    text: Votre achat n'a pas abouti.
+  - key: IDS_ANDROID_23
+    text: ≥≤$¥£€
+  - key: IDS_ANDROID_24
+    text: Prenez un instant pour nous donner une bonne critique !
+  - key: IDS_ANDROID_25
+    text: Une nouvelle version est disponible ! Téléchargez-la maintenant depuis Marketplace Amazon !
+  - key: IDS_ANDROID_26
+    text: Notification
+  - key: IDS_ANDROID_27
+    text: Voulez-vous que <GAME NAME> vous envoie des messages importants ?
+  - key: IDS_ANDROID_28
+    text: Non, merci
+  - key: IDS_ANDROID_29
+    text: Quitter le jeu
+  - key: IDS_ANDROID_30
+    text: Voulez-vous vraiment quitter le jeu ?
+  - key: IDS_ANDROID_31
+    text: Quitter
+  - key: IDS_ANDROID_32
+    text: Non
+  - key: IDS_POPUP_FRIEND_QUIT_GAME
+    text: Votre ami a quitté la partie !
+  - key: IDS_ALL_LEVEL_CLEARED
+    text: Niveau terminé !
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_HALLOWEEN1
+    text: Balai de feu
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_HALLOWEEN2
+    text: Trident d'halloween
+  - key: IDS_NAME_DAS_WARRIOR_12MM
+    text: Citrouilles fracassantes
+  - key: IDS_NAME_DAS_WARRIOR_13MM
+    text: Masses d'halloween
+  - key: IDS_NAME_ARMOR_DA_WARRIOR10
+    text: Brassards d'halloween
+  - key: IDS_NAME_ARMOR_DB_WARRIOR10
+    text: Armure d'halloween
+  - key: IDS_NAME_ARMOR_DH_WARRIOR10
+    text: Heaume-citrouille
+  - key: IDS_NAME_ARMOR_DS_WARRIOR10
+    text: Épaulières d'halloween
+  - key: IDS_NAME_ARMOR_DH_WARRIOR11
+    text: 'Guerrier stylé '
+  - key: IDS_JIANGNAN_STYLE_WEAPON_CONPARE
+    text: Confère la compétence Danse (invincibilité temporaire).
+  - key: IDS_JIANGNAN_STYLE_DESCRIPTION
+    text: 'Ayez la classe : dansez sans subir de dégâts avec les lunettes « Guerrier stylé » !'
+  - key: IDS_BONUS_DOUBLE_COINS
+    text: Gagnez le double
+  - key: IDS_BONUS_DOUBLE_COINS_CHOOSE_TOWER
+    text: Jouez à n'importe quelle tour ou donjon et remportez le double de pièces.
+  - key: IDS_NAME_ARMOR_DL_WARRIOR10
+    text: Jambières d'halloween
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SWORD_DRAGON_D
+    text: Dragon Slayer
+  - key: IDS_NAME_ELEMENT_DRAGON
+    text: Dragon Element
+  - key: IDS_DRAGON_TITTLE_0
+    text: Cherche-écaille
+  - key: IDS_DRAGON_TITTLE_1
+    text: Chasse-écaille
+  - key: IDS_DRAGON_TITTLE_2
+    text: Brise-écaille
+  - key: IDS_DRAGON_TITTLE_3
+    text: Cherche-reptile
+  - key: IDS_DRAGON_TITTLE_4
+    text: Chasse-reptile
+  - key: IDS_DRAGON_TITTLE_5
+    text: Tue-reptile
+  - key: IDS_DRAGON_TITTLE_6
+    text: Chasse-dragon
+  - key: IDS_DRAGON_TITTLE_7
+    text: Tue-dragon
+  - key: IDS_DRAGON_TITTLE_8
+    text: Lord dragon
+  - key: IDS_DRAGON_TITTLE_9
+    text: Grand lord dragon
+  - key: IDS_DRAGON_POINT_TITLE
+    text: Points de renommée
+  - key: IDS_DRAGON_POINT_SUMMARY
+    text: 'Points de renommée:'
+  - key: IDS_DRAGON_LEVEL_INFO
+    text: Que viennent les dragons! Venez combattre avec les plus forts ennemis d'Udar !Tuez des dragons pour obtenir des éléments et points de renommée. L'armure recommandée est hautement résistante aux attaques d'élémentaires.
+  - key: IDS_LOADING_REMIND_13
+    text: Gagnez plus de points de renommée en mode multijoueur.
+  - key: IDS_LOADING_REMIND_14
+    text: Vous pouvez voir la puissance potentielle maximum de votre équipement.
+  - key: IDS_LOADING_REMIND_15
+    text: Lorsque vous essayez une amélioration, vous pouvez voir de combien elle pourrait être.
+  - key: IDS_MAP_TOWER5
+    text: L'antre du dragon
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV1
+    text: Dragon vert
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV2
+    text: Dragon bleu
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV3
+    text: Dragon rouge
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV4
+    text: Dragon blanc
+  - key: IDS_NAME_BOSS_D4_DRAGON_LV5
+    text: Dragon noir
+  - key: IDS_DRAGON_FIGHT_WARNING_1
+    text: Le dragon est désormais protégé ! Brisez tous les cristaux pour détruire la source de sa puissance !
+  - key: IDS_DRAGON_FIGHT_WARNING_2
+    text: Le dragon est affaibli ! Attaquez avant qu'il ne récupère !
+  - key: IDS_DRAGON_FIGHT_WARNING_3
+    text: Tuez tous les monstres avant le retour du dragon !
+  - key: IDS_DRAGON_FIGHT_WARNING_4
+    text: Le dragon est de retour ! Affrontez sa colère !
+  - key: IDS_QUEST_KILL_DRAGON_1
+    text: Tuer le dragon vert
+  - key: IDS_QUEST_KILL_DRAGON_2
+    text: Tuer le dragon bleu
+  - key: IDS_QUEST_KILL_DRAGON_3
+    text: Tuer le dragon rouge
+  - key: IDS_QUEST_KILL_DRAGON_4
+    text: Tuer le dragon blanc
+  - key: IDS_QUEST_KILL_DRAGON_5
+    text: Tuer le dragon noir
+  - key: IDS_NAME_ARMOR_DH_WARRIOR11_70
+    text: Casque tue-reptile
+  - key: IDS_NAME_ARMOR_DS_WARRIOR11
+    text: Épaulière tue-reptile
+  - key: IDS_NAME_ARMOR_DB_WARRIOR11
+    text: Ceinture tue-reptile
+  - key: IDS_NAME_ARMOR_DA_WARRIOR11
+    text: Brassard tue-reptile
+  - key: IDS_NAME_ARMOR_DL_WARRIOR11
+    text: Jambières tue-reptile
+  - key: IDS_NAME_DAS_WARRIOR_13SS
+    text: Brise-dragon
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_DRAGON_AXE1
+    text: Fléau des dragons
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_12_XMAS
+    text: Bonnet
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_XMAS_AXE1
+    text: Broyeur de bonbons
+  - key: IDS_NAME_DAS_WARRIOR_14rr
+    text: Cloches de l'Enfer
+  - key: IDS_RENOWN_UNLOCK_TITLE
+    text: Nouveau titre déverrouillé !
+  - key: IDS_RENOWN_UNLOCK_DESCRIPTION
+    text: Vous avez assez de points de renommée pour un nouveau titre et une récompense !
+  - key: IDS_RENOWN_CURRENT
+    text: 'Points de renommée actuels : '
+  - key: IDS_MAX
+    text: Max
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_AXE8
+    text: Hache verre sans cœur
+  - key: IDS_NAME_DAS_WARRIOR_12SS
+    text: Lames verre sans cœur
+  - key: IDS_SHOP_DRAGON_WEAPON_UNLOCK
+    text: Tuer\nle {0}
+  - key: IDS_RECOMMEND_ARMOR
+    text: Armure recommandée
+  - key: IDS_RECOMMEND_WEAPON_ENTER_STAGE
+    text: Obtenez une arme plus puissante pour battre vos ennemis !
+  - key: IDS_RECOMMEND_ARMOR_LEAVE_STAGE
+    text: Obtenez une nouvelle armure plus protectrice !
+  - key: IDS_RECOMMEND_HP_LEAVE_STAGE
+    text: Les potions de santé vous aideront en cas d'urgence !
+  - key: IDS_RECOMMEND_RP_LEAVE_STAGE
+    text: Portez plus de potions de rage pour remporter le combat !
+  - key: IDS_UPGRADE_ELEMENT_FREE
+    text: '& Éléments gratuits'
+  - key: IDS_UPGRADE_ALL
+    text: Tout améliorer
+  - key: IDS_RECOMMEND_USE_HC_UPGRADE
+    text: Utilisez des gemmes pour assurer la réussite totale d'une amélioration.
+  - key: IDS_THANK_FOR_PAYING
+    text: Merci de votre soutien !
+  - key: IDS_THANK_INTRODUCTION_FANCY_HAT
+    text: Ce casque spécial vous est destiné ! Il offre une chance de ressuscitation à chaque combat.
+  - key: IDS_INTRODUCTION_FANCY_HAT
+    text: Stellt einmal pro Kampf automatisch 10% LP nach einem Todesstoß wieder her.
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_13_FANCY_HAT
+    text: Ausdauerhelm
+  - key: IDS_CHEST_KEY
+    text: Clé de coffre
+  - key: IDS_CHEST_TUTORIAL
+    text: Ouvrez le coffre verrouillé !
+  - key: IDS_NAME_IAP_SPECIAL1
+    text: Pack de gemmes spéciales 1
+  - key: IDS_NAME_IAP_SPECIAL2
+    text: Pack de gemmes spéciales 2
+  - key: IDS_NAME_IAP_SPECIAL3
+    text: Pack de gemmes spéciales 3
+  - key: IDS_NAME_IAP_SPECIAL4
+    text: Pack de gemmes spéciales 4
+  - key: IDS_NAME_IAP_SPECIAL5
+    text: Pack de gemmes spéciales 5
+  - key: IDS_PRIVACY_BUTTON
+    text: Confid./T& C
+  - key: IDS_GIFT_POPUP_TEXT
+    text: 'Geschenk erhalten:'
+  - key: IDS_IAP_CARD_GIFT
+    text: "GRATIS\nBONUS"
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_FANCY_HAT_GENERAL
+    text: Casque de général
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_FANCY_HAT_JINGU
+    text: Tiare en or
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_FANCY_HAT_WHITEHAIR
+    text: Chevelure blanche
+  - key: IDS_INFO_FANCYHAT_WHITEHAIR
+    text: Récupérez 50 % de rage aux sanctuaires de soins.
+  - key: IDS_INFO_FANCYHAT_JINGU
+    text: Ajoute 30 % à la totalité de rage.
+  - key: IDS_INFO_FANCYHAT_GENERAL
+    text: Gagnez +1 en rage pour chaque coup critique.
+  - key: IDS_RECOMMEND_IAP_POPUP_TIME_LIMIT
+    text: Offre unique ! Pour une durée limitée, achetez maintenant et obtenez 20 % de gemmes GRATUITES en plus !
+  - key: IDS_QUEST_FINISH_FLOOR5
+    text: Terminez la Tombe oubliée.
+  - key: IDS_QUEST_FINISH_HINT
+    text: Vous avez terminé {0} quête(s).
+  - key: IDS_UPGRADE_RATE_LOW
+    text: .
+  - key: IDS_UPGRADE_RATE_FULL
+    text: .
+  - key: IDS_UPGRADE_RATE_ALL
+    text: .
+  - key: IDS_UPGRADE_ELEMENT_PROMPT
+    text: Il vous manque {0} éléments.
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_DRAGON_SPEAR
+    text: Lance du dragon
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SNAKE_SPEAR
+    text: Lance du serpent
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_SNAKE_SWORD
+    text: Épée du python
+  - key: IDS_NAME_IAP_SPECIAL6
+    text: Pack de gemmes spéciales 6
+  - key: IDS_NAME_IAP_SPECIAL7
+    text: Pack de gemmes spéciales 7
+  - key: IDS_NAME_IAP_SPECIAL8
+    text: Pack de gemmes spéciales 8
+  - key: IDS_NAME_BOSS_RUSH_WAVE_START
+    text: Début de la vague {0}
+  - key: IDS_NAME_BOSS_RUSH_REWARD
+    text: 'Récompense :'
+  - key: IDS_NAME_BOSS_RUSH_REMAIN
+    text: 'Entrées :'
+  - key: IDS_NAME_BOSS_RUSH_DESCRIPTION
+    text: 'Un défi pour les vrais guerriers ! Terminez les défis de chaque niveau pour remporter de grosses récompenses ! Vous avez deux chances par niveau chaque jour. '
+  - key: IDS_NAME_BOSS_RUSH_TIMER
+    text: 'Compte à rebours de la vague actuelle :'
+  - key: IDS_NAME_BOSS_RUSH_TIME_OVER
+    text: Terminé !
+  - key: IDS_NAME_BOSS_RUSH_LOOT
+    text: 'Vous perdrez :'
+  - key: IDS_NAME_BOSS_RUSH_ADD_TIME
+    text: Ajouter du temps
+  - key: IDS_NAME_SETTING_EQUIPMENT_DISPLAY
+    text: 'Affichage de l''équipement plus faible:'
+  - key: IDS_NAME_ARMOR_DS_WARRIOR12
+    text: Épaulière de général
+  - key: IDS_NAME_ARMOR_DB_WARRIOR12
+    text: Ceinture de général
+  - key: IDS_NAME_ARMOR_DA_WARRIOR12
+    text: Brassard de général
+  - key: IDS_NAME_ARMOR_DL_WARRIOR12
+    text: Jambières de général
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_12
+    text: Lance de général
+  - key: IDS_LOADING_REMIND_16
+    text: Relevez le défi du mode Ruée vers le boss pour remporter des bonus supplémentaires chaque jour !
+  - key: IDS_ARENA_FLOOR1
+    text: Ruée vers le boss ! 1
+  - key: IDS_ARENA_FLOOR2
+    text: Ruée vers le boss ! 2
+  - key: IDS_ARENA_FLOOR3
+    text: Ruée vers le boss ! 3
+  - key: IDS_ARENA_FLOOR4
+    text: Ruée vers le boss ! 4
+  - key: IDS_MBOX_NAME
+    text: Coffre mystère
+  - key: IDS_MBOX_DESCRIPTION
+    text: 'Vous avez une chance d''obtenir : '
+  - key: IDS_SHOP_AD_WARRIOR_AXE_MBOX_P_80
+    text: Hache mystère
+  - key: IDS_SHOP_DA_WARRIOR_MBOX_P_80
+    text: Brassard mystère
+  - key: IDS_SHOP_DB_WARRIOR_MBOX_P_80
+    text: Ceinture mystère
+  - key: IDS_SHOP_DH_WARRIOR_MBOX_P_80
+    text: Casque mystère
+  - key: IDS_SHOP_DL_WARRIOR_MBOX_P_80
+    text: Jambières mystère
+  - key: IDS_SHOP_DS_WARRIOR_MBOX_P_80
+    text: Épaulière mystère
+  - key: IDS_MBOX_IAP_HC
+    text: .
+  - key: IDS_MBOX_IAP_SC
+    text: .
+  - key: IDS_MBOX_OPEN1
+    text: Ouvrir 1x
+  - key: IDS_MBOX_OPEN5
+    text: Ouvrir 3x
+  - key: IDS_DAILY_QUEST
+    text: 'Quotidien :'
+  - key: IDS_MBOX_WAITING
+    text: Ouverture..
+  - key: IDS_REWARD_BOSS_RUSH
+    text: Récompense
+  - key: IDS_EXP
+    text: Exp.
+  - key: IDS_MBOX_NAME_2
+    text: .
+  - key: IDS_QUEST_FLOOR_CLEAR_BOSS_RUSH
+    text: Terminez {0} niveaux. (Ruée vers le boss !)
+  - key: IDS_NAME_COINS_PROMOTION
+    text: Pièces
+  - key: IDS_BUTTON_STORY
+    text: Histoire
+  - key: IDS_BUTTON_BATTLE
+    text: JcJ
+  - key: IDS_MBOX_GIVE_UP_INFO
+    text: "Voulez-vous échanger la récompense et réessayer \npour {0} gemmes ou conserver votre récompense ?"
+  - key: IDS_MBOX_GIVE_UP
+    text: "Réessayer\n{0} gemmes"
+  - key: IDS_MBOX_GET_REWARD
+    text: "Réclamer la\nrécompense"
+  - key: IDS_MBOX_OFF
+    text: -50 %
+  - key: IDS_MBOX_GET_REWARD_INFO
+    text: Vous obtenez maintenant
+  - key: IDS_RECOMMENDED_LEVEL
+    text: 'Niveau recommandé : +{0}'
+  - key: IDS_LEVEL_SELECT_NORMAL_MODE_NAME
+    text: Mode normal
+  - key: IDS_LEVEL_SELECT_HARD_MODE_NAME
+    text: Mode difficile
+  - key: IDS_LEVEL_SELECT_SWITCH_MODE
+    text: DIFFICILE
+  - key: IDS_LEVEL_SELECT_SWITCH_MODE_NORMAL
+    text: NORMAL
+  - key: IDS_LEVEL_SELECT_MULTIPLE_COINS
+    text: '{0}% pièces'
+  - key: IDS_LEVEL_SELECT_MULTIPLE_EXP
+    text: 'EXP : {0}%'
+  - key: IDS_LEVEL_SELECT_MULTIPLE_RENOWN
+    text: 'Renommée : {0}%'
+  - key: IDS_LEVEL_SELECT_MULTIPLE_GEMS
+    text: '{0}% gemmes'
+  - key: IDS_NAME_ARMOR_DA_WARRIOR18
+    text: Brassard du diable
+  - key: IDS_NAME_ARMOR_DB_WARRIOR18
+    text: Ceinture du diable
+  - key: IDS_NAME_ARMOR_DH_WARRIOR18
+    text: Casque du diable
+  - key: IDS_NAME_ARMOR_DL_WARRIOR18
+    text: Jambières du diable
+  - key: IDS_NAME_ARMOR_DS_WARRIOR18
+    text: Épaulière du diable
+  - key: IDS_QUEST_FINISH_FLOOR_HARD1
+    text: Terminez Tour des morts-vivants. (Mode difficile)
+  - key: IDS_QUEST_FINISH_FLOOR_HARD2
+    text: Terminez Refuge glacial. (Mode difficile)
+  - key: IDS_QUEST_FINISH_FLOOR_HARD3
+    text: Terminez Antre aux araignées. (Mode difficile)
+  - key: IDS_QUEST_FINISH_FLOOR_HARD4
+    text: Terminez Déluge de feu. (Mode difficile)
+  - key: IDS_QUEST_FINISH_FLOOR_HARD5
+    text: Terminez la Tombe oubliée. (Mode difficile)
+  - key: IDS_QUEST_FLOOR_CLEAR_HARD
+    text: Terminez {0} niveaux. (Mode difficile)
+  - key: IDS_HARD_MODE_UNLOCK
+    text: Vous avez déverrouillé le mode difficile !
+  - key: IDS_RECOMMENDED_LEVEL_IN_DUNGEON
+    text: "Niveau\nrecommandé +{0}"
+  - key: IDS_AIRPLAY_DIRECTION_KEY
+    text: Faites défiler le menu
+  - key: IDS_AIRPLAY_CONFIRM_KEY
+    text: Confirmer
+  - key: IDS_IAP_CARD_AMOUNT_HC
+    text: 'TOTAL : {0} gemmes'
+  - key: IDS_IAP_CARD_AMOUNT_SC
+    text: 'TOTAL : {0} pièces'
+  - key: IDS_CH
+    text: Chine
+  - key: IDS_SERVER_IN_MAINTENANCE
+    text: "Server in\nMaintenance"
+  - key: IDS_PVP_PERSONAL_RANK
+    text: Classement
+  - key: IDS_PVP_PERSONAL_RANK_POINTS
+    text: Points de combat
+  - key: IDS_PERSONAL_POWER_POINTS
+    text: Pts puissance
+  - key: IDS_PVP_REWARD_10_TIMES
+    text: Récompense quotidienne
+  - key: IDS_PVP_BATTLE_TIMES
+    text: Total combats JcJ
+  - key: IDS_PVP_WINNING_RATE
+    text: Taux de victoire
+  - key: IDS_PVP_BATTLE_START
+    text: COMBAT
+  - key: IDS_PVP_LOBBY
+    text: Tournoi
+  - key: IDS_PVP_PERSONAL_RANK_CHECK
+    text: Consulter
+  - key: IDS_PVP_GET_DAILY_REWARD
+    text: Récompense quotidienne
+  - key: IDS_PVP_CANCEL
+    text: ANNULER
+  - key: IDS_PVP_CONNECTING
+    text: Connexion en cours...
+  - key: IDS_PVP_SEARCHING
+    text: Recherche en cours...
+  - key: IDS_PVP_ROTTEN_POPUP
+    text: Bienvenue ! Voici vos points de combat quotidiens !
+  - key: IDS_POPUP_FREEGEMS
+    text: Obtenir des gemmes gratuites !
+  - key: IDS_BUTTON_OFFERS
+    text: Offres spéciales
+  - key: IDS_BUTTON_VIDEOS
+    text: Regarder la vidée
+  - key: IDS_PVP_ADD_ENERGY
+    text: +
+  - key: IDS_PVP_BATTLE_ENERGY
+    text: ÉNERGIE COMBAT
+  - key: IDS_PVP_ONE_ON_ONE
+    text: 1 contre 1
+  - key: IDS_PVP_LAST_WEEK
+    text: Semaine dernière
+  - key: IDS_PVP_THIS_WEEK
+    text: Cette semaine
+  - key: IDS_PVP_TOP_REWARD
+    text: 1er prix
+  - key: IDS_PVP_RESET_TIME
+    text: 'Fin du tournoi dans :'
+  - key: IDS_PVP_RANKING
+    text: Rang
+  - key: IDS_PVP_RANK_REWARD
+    text: Récompense
+  - key: IDS_PVP_MELEE4
+    text: Mêlée
+  - key: IDS_PVP_SERVER_DOWN
+    text: Serveur en cours de maintenance.
+  - key: IDS_PVP_NAME
+    text: Nom
+  - key: IDS_PVP_COUNT_DOWN_H_M
+    text: '{0:D2}H :{1:D2}MIN'
+  - key: IDS_PVP_COUNT_DOWN_M_S
+    text: '{0:D2}MIN :{1:D2}S'
+  - key: IDS_PVP_RANK_PERSENT
+    text: N°(top {0}%)
+  - key: IDS_PVP_REWARD_VALUE100
+    text: Les joueurs dans le top {0} gagneront {1}-{2} gemmes.
+  - key: IDS_PVP_REWARD_VALUE30
+    text: Les joueurs ayant un taux de {0} % gagneront {1} gemmes.
+  - key: IDS_PLAYER_NAME_GC_LOGIN
+    text: Vous devez être connecté à votre compte Game Center pour figurer au classement JcJ.
+  - key: IDS_PLAYER_NAME_GC_USED
+    text: Votre compte Game Center est différent de celui associé à votre partie. Changez de compte et réessayez.
+  - key: IDS_PLAYER_NAME_GC_CONFIRM
+    text: Votre compte Game Center actuel sera utilisé en permanence pour le classement JcJ. Continuer ?
+  - key: IDS_PVP_DAILY_REWARD_POPUP
+    text: Bonjour ! Vous recevrez 50 points de combat en récompense quotidienne !
+  - key: IDS_PVP_RANK_REWARD_POPUP
+    text: 'Voici votre récompense pour le dernier tournoi :'
+  - key: IDS_PVP_ADD_ENERGY_POPUP
+    text: Remplir votre jauge Énergie combat pour {0} gemmes ?
+  - key: IDS_PVP_LOBBY_CONNECTING
+    text: Connexion au salon...
+  - key: IDS_PVP_GET_RANK
+    text: Recherche des infos de rang
+  - key: IDS_PVP_GET_PLAYER_INFO
+    text: Recherche des infos de joueur
+  - key: IDS_PVP_GET_REWARD
+    text: Obtenir
+  - key: IDS_PVP_NEXT_LEVEL
+    text: Niveau suivant
+  - key: IDS_PVP_BATTLE_TIMES_REWARD
+    text: Récompense par combat
+  - key: IDS_PVP_TOURNAMENT_END
+    text: Le tournoi est terminé.
+  - key: IDS_PVP_TIMES
+    text: '{0} fois'
+  - key: IDS_PVP_COME_AG
+    text: Demain
+  - key: IDS_PVP_SUMMARY_ROUND
+    text: Manche {0}
+  - key: IDS_PVP_SUMMARY_ROUND_FINISH
+    text: Manche {0} terminée !
+  - key: IDS_PVPSUMMWIN
+    text: Victoire
+  - key: IDS_PVPSUMMLOSE
+    text: Défaite
+  - key: IDS_PVPSUMMDRAW
+    text: Égalité
+  - key: IDS_PVPSUMMTITLE
+    text: Résultat
+  - key: IDS_PVPSUMMRETURN
+    text: Continuer
+  - key: IDS_PVPSUMMNOTAVAILABLE
+    text: Indisponible
+  - key: IDS_PVPSUMMBATTLEFINISHED
+    text: Combat terminé
+  - key: IDS_PVPSUMMLBLRANKSCORE
+    text: Points de combat
+  - key: IDS_PVPSUMMLBLRANKSCORECHANGE
+    text: Points
+  - key: IDS_PVPSUMMLBLPOWERSCORE
+    text: Pts puissance
+  - key: IDS_PVPSUMMBANNERSTART
+    text: COMBAT COMMENCÉ !
+  - key: IDS_PVPSUMMBANNEREND
+    text: COMBAT TERMINÉ !
+  - key: IDS_PVP_TOP_REWARD_30
+    text: Meilleur {0} %
+  - key: IDS_PVP_PRACTICE_LOBBY
+    text: Entraînement
+  - key: IDS_PVP_PRACTICE_HINT_NOGC
+    text: Connectez-vous à Game Center et rejoignez les tournois pour tenter votre chance et gagner des récompenses exclusives !
+  - key: IDS_PVP_PRACTICE_HINT_JB
+    text: Les périphériques modifiés peuvent uniquement rejoindre les parties d'entraînement.
+  - key: IDS_PVP_PRACTICE_HINT_GC
+    text: Rejoignez les tournois hebdomadaires pour gagner des gemmes et des récompenses exclusives !
+  - key: IDS_PVP_GC_INVITE
+    text: Défier des amis
+  - key: IDS_PVP_NO_ENERGY
+    text: Vous n'avez pas assez d'énergie !
+  - key: IDS_YOUR_OPPONENT
+    text: Votre adversaire
+  - key: IDS_BUFF_ADD_HP
+    text: Recharge instantanément votre santé.
+  - key: IDS_BUFF_ADD_RP
+    text: Recharge instantanément votre rage.
+  - key: IDS_BUFF_ADD_ATT
+    text: Accroît temporairement votre puissance d'attaque.
+  - key: IDS_BUFF_ADD_DEF
+    text: Accroît temporairement votre défense.
+  - key: IDS_BUFF_DE_ATT
+    text: Réduit temporairement votre puissance d'attaque.
+  - key: IDS_BUFF_DE_DEF
+    text: Réduit temporairement vos défenses.
+  - key: IDS_BUFF_DE_SPEED
+    text: Réduit temporairement votre vitesse.
+  - key: IDS_BUFF_FAST
+    text: Accroît temporairement votre vitesse.
+  - key: IDS_BUFF_FIRE
+    text: Entraîne des dégâts de feu progressifs.
+  - key: IDS_BUFF_ADD_HP_DUR
+    text: Recharge progressivement votre santé.
+  - key: IDS_BUFF_ADD_RP_DUR
+    text: Recharge progressivement votre rage.
+  - key: IDS_BUFF_DE_RP_DUR
+    text: Décroît progressivement votre rage.
+  - key: IDS_BUFF_ICE
+    text: Vous immobilise temporairement.
+  - key: IDS_BUFF_AVATAR
+    text: Rend temporairement plus fort.
+  - key: IDS_POPUP_MAINMENUPVP
+    text: Si vous quittez, vous abandonnerez la partie et perdrez vos points de combat. Voulez-vous vraiment quitter ?
+  - key: IDS_POPUP_MAINMENUPVE
+    text: Voulez-vous vraiment abandonner ? Vous perdrez tout le butin accumulé.
+  - key: IDS_NAME_ARMOR_DH_WARRIOR1_FANCYHAT
+    text: Casque de champion 1
+  - key: IDS_NAME_ARMOR_DH_WARRIOR2_FANCYHAT
+    text: Casque de champion 2
+  - key: IDS_NAME_ARMOR_DH_WARRIOR3_FANCYHAT
+    text: Casque de champion 3
+  - key: IDS_NAME_ARMOR_DH_WARRIOR4_FANCYHAT
+    text: Casque de champion 4
+  - key: IDS_NAME_ARMOR_DH_WARRIOR6_FANCYHAT
+    text: Casque de champion 5
+  - key: IDS_NAME_ARMOR_DH_WARRIOR7_FANCYHAT
+    text: Casque de champion 6
+  - key: IDS_NAME_ARMOR_DH_WARRIOR8_FANCYHAT
+    text: Casque de champion 7
+  - key: IDS_NAME_ARMOR_DH_WARRIOR18_FANCYHAT
+    text: Casque de champion 8
+  - key: IDS_PVP_UNLOCK_GC
+    text: Voulez-vous désolidariser votre compte Game Center de votre partie en ligne ?
+  - key: IDS_PVP_UNLOCK_GC_BUTTON
+    text: Désolidariser ID GC
+  - key: IDS_PVP_DAILY_REWARD10_TIMES
+    text: fois
+  - key: IDS_PVP_GC_LOBBY
+    text: ' (PVP)'
+  - key: IDS_PVP_TOURNAMENT_START
+    text: 'Tournoi dans :'
+  - key: IDS_PVP_RANK_REWARD_POPUP_TITTLE
+    text: Bravo !
+  - key: IDS_PVP_RANK_REWARD_POPUP_CONTENT
+    text: 'Vous êtes #{0} du tournoi !'
+  - key: IDS_PVP_GC_UNBIND_SUCCESS
+    text: Succès désolidarisé !
+  - key: IDS_PVP_PRACTICE_QUIT_POPUP
+    text: Si vous quittez, vous abandonnerez la partie. Voulez-vous vraiment quitter ?
+  - key: IDS_BUFF_ADD_HP_IG
+    text: Effet [#7fff00]Récupération de santé[#ffffff] gagné !
+  - key: IDS_BUFF_ADD_RP_IG
+    text: Effet [#7fff00]Récupération de rage[#ffffff] gagné !
+  - key: IDS_BUFF_ADD_ATT_IG
+    text: Effet [#7fff00]Booster d'attaque[#ffffff] gagné !
+  - key: IDS_BUFF_ADD_DEF_IG
+    text: Effet [#7fff00]Booster de défense[#ffffff] gagné !
+  - key: IDS_BUFF_DE_ATT_IG
+    text: Effet [#ff0000]Puissance réduite[#ffffff] gagné !
+  - key: IDS_BUFF_DE_DEF_IG
+    text: Effet [#ff0000]Défense réduite[#ffffff] gagné !
+  - key: IDS_BUFF_DE_SPEED_IG
+    text: Effet [#ff0000]Ralenti[#ffffff] gagné !
+  - key: IDS_BUFF_FAST_IG
+    text: Effet [#7fff00]Accélération[#ffffff] gagné !
+  - key: IDS_BUFF_FIRE_IG
+    text: Effet [#ff0000]En feu[#ffffff] gagné !
+  - key: IDS_BUFF_ADD_HP_DUR_IG
+    text: Effet [#7fff00]Fontaine de PV[#ffffff] gagné !
+  - key: IDS_BUFF_ADD_RP_DUR_IG
+    text: Effet [#7fff00]Fontaine de rage[#ffffff] gagné !
+  - key: IDS_BUFF_ICE_IG
+    text: Effet [#ff0000]Gelé[#ffffff] gagné !
+  - key: IDS_BUFF_AVATAR_IG
+    text: Effet [#7fff00]Géant[#ffffff] gagné !
+  - key: IDS_PVP_SERVER_UNABLE
+    text: Impossible de se connecter au serveur du tournoi. Veuillez réessayer plus tard.
+  - key: IDS_RANK_BATTLE_TIMES
+    text: 'Combats du jour :'
+  - key: IDS_RANK_BATTLE_TOTAL
+    text: 'Total combats :'
+  - key: IDS_RANK_BATTLES_DES
+    text: Gagnez de meilleures récompenses avec plus de combats en tournoi !
+  - key: IDS_PVP_DAILY_REWARD_NEXT_LEVEL
+    text: 'Combats pour la prochaine récompense :'
+  - key: IDS_PVP_DAILY_REWARD_NEXT_REWARD
+    text: 'Récompense pour niveau suivant :'
+  - key: IDS_PVP_RANK_REWARD_BTN
+    text: Réclamer prix
+  - key: IDS_PVP_GC_NAME_ERROR
+    text: 'Erreur de nom          '
+  - key: IDS_PVPLOADTUTORIAL
+    text: "La compétence Esquive permet d’éviter toutes les attaques. \nUtilisez-la avec discernement pour éviter de perdre votre résistance trop vite."
+  - key: IDS_USER_ID
+    text: 'ID:'
+  - key: IDS_PVPSUMMWIN_INGAME
+    text: Victoire
+  - key: IDS_PVPSUMMLOSE_INGAME
+    text: Défaite
+  - key: IDS_PVP_SUMMARY_ROUND_INGAME
+    text: Manche {0}
+  - key: IDS_PVP_RANK_TOTAL
+    text: Total Rang
+  - key: IDS_PVP_RANK_MBOX_FREE
+    text: '{0} tour(s) gratuit(s)'
+  - key: IDS_PVP_RANK_MBOX_FREE_POPUP
+    text: '{0} tour(s) gratuit(s)'
+  - key: IDS_MBOX_FREE_BUTTON_LEFT
+    text: '{0} restant(s)'
+  - key: IDS_MBOX_FREE_BUTTON_FREE
+    text: Tour gratuit
+  - key: IDS_PVP_VERSION_UPDATE
+    text: Installez la dernière version pour affronter d'autres joueurs.
+  - key: IDS_ICLOUD_LOAD_CD
+    text: Vous devez attendre {0} heure(s) pour recharger votre record depuis le dernier chargement.
+  - key: IDS_BUTTON_MATCH
+    text: Affronter
+  - key: IDS_PVP_TOTAL_REQUIRE
+    text: 'Requis :'
+  - key: IDS_PVE_LOBBY_MATCH_INTRO
+    text: Vous pouvez affronter uniquement des joueurs de niveau similaire.
+  - key: IDS_PVP_GET_ALLTIMEREWARD
+    text: Récupération de la récompense...
+  - key: IDS_PVP_RECEIVED_ALLTIMEREWARD
+    text: Vous avez reçu votre récompense.
+  - key: IDS_PVP_GETFAILED_ALLTIMEREWARD
+    text: Vous n'avez pas reçu votre récompense.
+  - key: IDS_PVPSUMMLBLSTREAKBONUS
+    text: Bonus de série
+  - key: IDS_PVPSTREAKCOUNT
+    text: 'Série gagnante : {0}'
+  - key: IDS_DATA_INVALID_POPUP
+    text: Nous avons détecté des anomalies dans les données de votre personnage.
+  - key: IDS_LOADING_POWER_RATING
+    text: Vos Pts puissance sont basés sur votre niveau d'expérience, le niveau de vos compétences et la puissance totale de votre équipement.
+  - key: IDS_PVP_PERSONAL_RANK_LOBBY
+    text: Classement
+  - key: IDS_PVP_GETSERVERDATA
+    text: Connexion en cours, veuillez patienter...
+  - key: IDS_GET_SERVER_TIME_ERROR
+    text: Cette fonctionnalité nécessite une connexion à Internet.
+  - key: IDS_HC_FULL
+    text: Vous avez trop de gemmes. Commencez par acheter une nouvelle arme en magasin ou améliorer votre équipement.
+  - key: IDS_NAME_ARMOR_DA_WARRIOR16
+    text: Brassard de boucher
+  - key: IDS_NAME_ARMOR_DB_WARRIOR16
+    text: Ceinture de boucher
+  - key: IDS_NAME_ARMOR_DH_WARRIOR16
+    text: Casque de boucher
+  - key: IDS_NAME_ARMOR_DL_WARRIOR16
+    text: Jambières de boucher
+  - key: IDS_NAME_ARMOR_DS_WARRIOR16
+    text: Épaulière de boucher
+  - key: IDS_NAME_WEAPON_DAS_WARRIOR16
+    text: Les Destructrices
+  - key: IDS_NAME_WEAPON_AD_WARRIOR16
+    text: La Guillotine
+  - key: IDS_SHOP_PVPITEM_UNLOCK
+    text: "Rejoindre un JcJ\njeu à débloquer : {0}"
+  - key: IDS_INTRODUCTION_PVP_DAMAGE
+    text: La totalité de vos dégâts augmente de 15 % en parties JcJ.
+  - key: IDS_INTRODUCTION_PVP_DEFENSE
+    text: La totalité de vos dégâts augmente de 3 % en parties JcJ.
+  - key: IDS_SHOP_PVP_INFO
+    text:
+  - key: IDS_NAME_ARMOR_DA_WARRIOR17
+    text: Brassards d'halloween
+  - key: IDS_NAME_ARMOR_DB_WARRIOR17
+    text: Armure d'halloween
+  - key: IDS_NAME_ARMOR_DH_WARRIOR17
+    text: Heaume-citrouille
+  - key: IDS_NAME_ARMOR_DS_WARRIOR17
+    text: Épaulières d'halloween
+  - key: IDS_NAME_ARMOR_DL_WARRIOR17
+    text: Jambières d'halloween
+  - key: IDS_NAME_DAS_WARRIOR_12MM_76
+    text: Citrouilles fracassantes
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_HALLOWEEN1_76
+    text: Balai de feu
+  - key: IDS_NAME_DAS_WARRIOR_13MM_76
+    text: Masses d'halloween
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_HALLOWEEN2_76
+    text: Trident d'halloween
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT1
+    text: Casque de champion 1
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT2
+    text: Casque de champion 2
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT3
+    text: Casque de champion 3
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT4
+    text: Casque de champion 4
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT5
+    text: Casque de champion 5
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT6
+    text: Casque de champion 6
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT7
+    text: Casque de champion 7
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT8
+    text: Casque de champion 8
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT9
+    text: Casque de champion 9
+  - key: IDS_NAME_ARMOR_DS_WARRIOR_TOURNAMENT10
+    text: Casque de champion 10
+  - key: IDS_SALES_PACK_HC_FREE_SPINS1
+    text: 1
+  - key: IDS_SALES_PACK_HC_FREE_SPINS2
+    text: 2
+  - key: IDS_SALES_PACK_HC_FREE_SPINS3
+    text: 3
+  - key: IDS_SALES_PACK_HC_FREE_SPINS4
+    text: 4
+  - key: IDS_SALES_PACK_HC_FREE_SPINS5
+    text: 5
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE1
+    text: Hache de boxeur
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE2
+    text: Hache sanglante
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE3
+    text: Glaive du tsunami
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE4
+    text: Trident à pointes
+  - key: IDS_NAME_WEAPON_AD_TOURNAMENT_AXE5
+    text: Faux hurlante
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS1
+    text: Épées pourfendeuses célestes
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS2
+    text: Épées pourfendeuses terrestres
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS3
+    text: Épées du juste
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS4
+    text: Épées de l'abysse
+  - key: IDS_NAME_WEAPON_DAS_TOURNAMENT_SS5
+    text: Épées de l'ange
+  - key: IDS_PROMOTION_IAP_SPECIAL_EVENT
+    text: "Offre spéciale rien que pour vous ! Achetez un pack de gemmes et recevez des\ntours de coffre mystère gratuits pour bien commencer ! Offre à durée limitée."
+  - key: IDS_PROMOTION_IAP
+    text: "Offre spéciale à durée limitée ! Achetez un pack de gemmes\net recevez des tours de coffre mystère gratuits !"
+  - key: IDS_PROMOTION_IAP_FREE_SPIN_RECEIVE
+    text: Vous avez reçu {0} tours gratuits !
+  - key: IDS_PROMOTION_IAP_FREE_SPIN_ACTIVE
+    text: "Pour voir cette offre spéciale, \nrendez-vous dans le menu principal !"
+  - key: IDS_TUTORIAL_MOVE_FORWARD_CONTROLER
+    text: Utilisez les touches directionnelles pour vous déplacer.
+  - key: IDS_TUTORIAL_USE_SKILL_CONTROLER
+    text: 'Maintenez la touche (B) pour la compétence Choc. '
+  - key: IDS_TUTORIAL_CLEAR_YOUR_WAY_CONTROLER
+    text: Maintenez la touche (X) pour frapper.
+  - key: IDS_TUTORIAL_OPEN_INVENTORY_CONTROLER
+    text: Ouvrez votre inventaire pour voir votre équipement (A).
+  - key: IDS_TUTORIAL_UPGRADE_YOUR_WEAPON_CONTROLER
+    text: Améliorez votre arme pour la rendre plus puissante (A).
+  - key: IDS_BUTTON_BUY_HEALTH_POTION_CONTROLER
+    text: Achetez une potion (A).
+  - key: IDS_RAGE_TIP_CONTROLER
+    text: Utilisez des potions de rage pour récupérer de la rage (L).
+  - key: IDS_HP_TIP_CONTROLER
+    text: Utilisez des potions de soin pour récupérer de la santé (R).
+  - key: IDS_TUTORIAL_USE_BLOCK_CONTROLER
+    text: Contrez un ennemi au bon moment pour parer son attaque (A).
+  - key: IDS_TUTORIAL_USE_CHARGE_CONTROLER
+    text: 'Maintenez la touche (Y) pour utiliser la compétence Assaut. '
+  - key: IDS_CONTROLLER_BUTTON_DIRECTION_KEY
+    text: Déplacements
+  - key: IDS_CONTROLLER_BUTTON_LEFT_KEY
+    text: Potion de rage
+  - key: IDS_CONTROLLER_BUTTON_RIGHT_KEY_PVE
+    text: Potion de PV
+  - key: IDS_CONTROLLER_BUTTON_RIGHT_KEY_PVP
+    text: Esquive
+  - key: IDS_CONTROLLER_BUTTON_PAUSE_KEY
+    text: Pause
+  - key: IDS_CONTROLLER_BUTTON_A_KEY
+    text: Contre
+  - key: IDS_CONTROLLER_BUTTON_B_KEY
+    text: Choc
+  - key: IDS_CONTROLLER_BUTTON_X_KEY
+    text: Attaque
+  - key: IDS_CONTROLLER_BUTTON_Y_KEY
+    text: Assaut
+  - key: IDS_NAME_ARMOR_DH_WARRIOR_12_XMAS_76
+    text: Bonnet
+  - key: IDS_NAME_WEAPON_AD_WARRIOR_XMAS_AXE1_76
+    text: Broyeur de bonbons
+  - key: IDS_NAME_DAS_WARRIOR_14rr_76
+    text: Cloches de l'Enfer
+  - key: IDS_CONTROLLER_BUTTON_LEFT_KEY_MENU
+    text: Passez à l'onglet à gauche
+  - key: IDS_CONTROLLER_BUTTON_RIGHT_KEY_MENU
+    text: Passez à l'onglet droit
+  - key: IDS_CONTROLLER_BUTTON_A_KEY_MENU
+    text: Confirmer
+  - key: IDS_CONTROLLER_BUTTON_B_KEY_MENU
+    text: Retour
+  - key: IDS_CONTROLLER_BUTTON_X_KEY_MENU
+    text: N/A
+  - key: IDS_CONTROLLER_BUTTON_Y_KEY_MENU
+    text: Détail de l'article
+  - key: IDS_CONTROLLER_BUTTON_PAUSE_KEY_MENU
+    text: Options
+  - key: IDS_BUTTON_BUY_SOMETHING_CONTROLLER
+    text: Achetons une nouvelle potion de soins.(A)
+  - key: IDS_BUTTON_START_YOU_TRIP_CONTROLLER
+    text: Retournons au combat !(B)
+  - key: IDS_TUTORIAL_UNLOCK_ATTACK_SEQUENCE_CONTROLLER
+    text: Améliorez la compétence Choc pour déverrouiller un nouveau coup.(Y)
+  - key: IDS_TUTORIAL_SKILL_UPGRADE_CONTROLLER
+    text: Parfait, compétence améliorée. Essayons-la pendant un combat !(A)
+  - key: IDS_VIP_BRONZE
+    text: VIP BRONZE
+  - key: IDS_VIP_SILVER
+    text: VIP SILVER
+  - key: IDS_VIP_GOLD
+    text: VIP GOLD
+  - key: IDS_VIP_PLATINUM
+    text: VIP PLATINUM
+  - key: IDS_POPUP_BU_HC_ANDROID
+    text: Crédits Glu insuffisants. Acheter ?
+  - key: IDS_NAME_IAP_CREDITS_1
+    text: Crédits Glu, Pack 1
+  - key: IDS_NAME_IAP_CREDITS_2
+    text: Crédits Glu, Pack 2
+  - key: IDS_NAME_IAP_CREDITS_3
+    text: Crédits Glu, Pack 3
+  - key: IDS_NAME_IAP_CREDITS_4
+    text: Crédits Glu, Pack 4
+  - key: IDS_NAME_IAP_CREDITS_5
+    text: Crédits Glu, Pack 5
+  - key: IDS_NAME_IAP_CREDITS_6
+    text: Crédits Glu, Pack 6
+  - key: IDS_NAME_CREDITS
+    text: '{0} Glu crédits'
+  - key: IDS_IAP_BUY_GEMS_ANDROID
+    text: Voulez-vous acheter {0} Crédits Glu ?
+  - key: IDS_TUTORIAL_UPGRADE_WEAPON_HC_ANDROID
+    text: Utilisez les Crédits Glu pour garantir à 100% la réussite de la mise à niveau.
+  - key: IDS_FREE_GEMS_ANDROID
+    text: "Gratuit\nCrédits"
+  - key: IDS_RATE_ETERNITY_WARRIOR_2_ANDROID
+    text: Veuillez noter Eternity Warriors 2 et gagnez 5 Crédits Glu GRATUITS ! Merci
+  - key: IDS_ABOUT_CONTENT_ANDROID
+    text: "\n\n\n\n\nEternity Warriors 2\nv{0}\nGlu Mobile\n\n(C)2012 Glu Mobile Inc. All Rights Reserved.\nEternity Warriors 2, Glu and the \"Gman\" Logo are trademarks or registered trademarks of Glu Mobile Inc. in the U.S. and/or other countries.\nAll trademarks are the property of their respective owners.\nUse of this software is subject to Glu’s terms of use and privacy policy located at www.glu.com.\nFor questions or support: we are here to help, please visit our support site http://www.glu.com/support to contact us.\n\nCredits:\\nBaixue Cheng\\nBin Ye \\nBinbin Wei\\nBoyuan Sun\\nChun Xu\\nFubang Zhang\\nGregory Chapman\\nHaideng Zhang\\nJian Jin\\nJingsen Fang\\nKejie Wang\\nKevin DuPuy\\nLiqun He\\nMicah Russo\\nMing Tong\\nNan Li\\nNan Song\\nNan Yang\\nPeng Sun\\nPeng Zhang\\nQiang Wang\\nShengxin Liu\\nShuijing Zhao\\nWei Peng\\nWei Wu\\nWeifeng Song\\nWenjian Wang \\nWenkui Yang\\nXin Gao\\nXun Wu \\nYan Wang\\nYue Zhang\\n\\n\\nAndroid Team:\\nSourabh Ahuja\\nSrikanth Basappa\\nSkyler Bauermeister\\nJonathan Lalas\\nSumit Lonkar\\nNicholas Miyake\\nMichael Mok\\nAnthony Quezada\\nJitendra Rane\\nJoshua Ray\\nSwaroop Rayudu\\n\\nSpecial Thanks:\\nAlex Jones \\nBill Willis\\nBradly Bifulco\\nBrandon Stewart \\nCharles Barnard\\nEric Gross\\nGreg Chang\\nIsaac Stevenson\\nJack Brummet \\nJesse Taylor\\nJoseph Eckert\\nKun Wang\\nLeon Yao\\nLiang Liu\\nMartin Edelman\\nWeiye Yin\\nXinxin Wu\\nYi Qi\\nZehong Yin\\n\\n\\n"
+  - key: IDS_TAPJOY_AWARDED
+    text: Les crédits Glu ont été attribués
+  - key: IDS_EXIT_PROMPT
+    text: Êtes-vous certain de vouloir quitter le jeu ?
+  - key: IDS_EXIT_TITLE
+    text: Quitter
+  - key: IDS_SOUND_OPTIONS
+    text: Options
+  - key: IDS_TUTORIAL_GEMS_UPGRADE_SKILL_ANDROID
+    text: Utilisez les Crédits Glu pour débloquer des améliorations de compétences supérieures à votre niveau actuel
+  - key: IDS_LOADING_REMIND_6_ANDROID
+    text: Utilisez les Crédits Glu pour garantir la réussite de la mise à niveau des armes.
+  - key: IDS_NOTIFICATIONS
+    text: Notification
+  - key: IDS_NOTIFICATION_TEXT
+    text: Voulez-vous qu'Eternity Warriors 2 vous envoie des messages importants?
+  - key: IDS_BEST_VALUE
+    text: MEILLEUR PRIX
+  - key: IDS_VIEW_INVITES
+    text: Voir les invitations
+  - key: IDS_INVITES_FRIEND
+    text: Inviter amis
+  - key: IDS_LEADERBOARDS
+    text: Leaderboards
+  - key: IDS_ACHIEVEMENTS
+    text: Achievements
+  - key: IDS_SIGN_OUT
+    text: Déconnexion
+  - key: IDS_SIGN_IN
+    text: Connexion
+  - key: IDS_DISPLAY_NAME
+    text: L'affichage du nom n'est pas pas pris en compte sur Google+
+  - key: IDS_ROOM_INFO
+    text: Échange d'infos de salle
+  - key: IDS_PLAYER_INFO
+    text: Échange d'infos de joueur
+  - key: IDS_MULTIPLAYER_NOT_SUPPORTED
+    text: Multijoueur non pris en compte sur la version Google Play actuelle de votre appareil.
+  - key: IDS_LOCAL_DATA_SIZE
+    text: Taille des données locales
+  - key: IDS_BYTES
+    text: octets
+  - key: IDS_DATA_SIZE
+    text: Taille du serveur de données
+  - key: IDS_RESOLVE_USING
+    text: Résolution par
+  - key: IDS_ERROR_ROOM
+    text: Erreur lors de la création d'une salle
+  - key: IDS_GAME_NO_COMPATIBLE
+    text: Jeu non compatible avec l'autre joueur
+  - key: IDS_OP_LEVEL_NOT_UNLOCKED
+    text: L'autre joueur n'a pas débloqué le niveau
+  - key: IDS_LEVEL_NOT_UNLOCKED
+    text: Niveau non débloqué
+  - key: IDS_RESTART
+    text: Redémarrer
+  - key: IDS_ATTENSION
+    text: ATTENTION
+  - key: IDS_GAME_RESTARTED
+    text: Le jeu sera redémarré
+  - key: IDS_G_SI_REQUIRED
+    text: Connexion Google+ requise
+  - key: IDS_SI_GOOGLE_CLOUD
+    text: Voulez-vous vous connecter avec votre compte Google+ pour activer la sauvegarde Cloud ?
+  - key: IDS_ICLOUD_LOGIN_ANDROID
+    text: 'Conseil : pour pouvoir utiliser cette fonctionnalité, vous devez vous connecter à un compte Cloud dans Paramètres Google+.'
+  - key: IDS_ICLOUD_SERVICE_NOT_REACHED_ANDROID
+    text: 'Impossible d''atteindre le service Cloud. '
+  - key: IDS_ICLOUD_SAVE_OR_LOAD_ANDROID
+    text: Voulez-vous sauvegarder ou charger votre partie via votre compte Cloud ?
+  - key: IDS_ICLOUD_CONNECT_TIME_OUT_ANDROID
+    text: La connexion au service Cloud a été perdue avant de pouvoir charger vos données. Veuillez réessayer.
+  - key: IDS_ICLOUD_UNABLE_FIND_FILE_ANDROID
+    text: Fichier de sauvegarde introuvable sur le service Cloud.
+  - key: IDS_ICLOUD_SAVE_FILE_QUEUE_ANDROID
+    text: Votre fichier de sauvegarde a été mis en file d'attente pour être chargé sur le service Cloud.
+  - key: IDS_ICLOUD_SAVE_FILE_SUCCESSFULLY_LOADED_ANDROID
+    text: Votre fichier de sauvegarde a été chargé avec succès à partir du service Cloud.
+  - key: IDS_ICLOUD_REQUIRE_INTERNET_ANDROID
+    text: Cette fonctionnalité nécessite une connexion à Internet.
+  - key: IDS_ICLOUD_ANDROID
+    text: Cloud
+  - key: IDS_MBOX_GIVE_UP_INFO_ANDROID
+    text: "Voulez-vous échanger la récompense et réessayer \npour {0} crédits ou conserver votre récompense ?"
+  - key: IDS_MBOX_GIVE_UP_ANDROID
+    text: "Réessayer\n{0} crédits"
+  - key: IDS_MASSAGE_CREATING_ROOM_ANDROID
+    text: Création du salon
+  - key: IDS_IAP_CARD_AMOUNT_HC_ANDROID
+    text: 'TOTAL : {0} crédits'
+  - key: IDS_LEVEL_SELECT_MULTIPLE_GEMS_ANDROID
+    text: '{0}% Glu crédits'
+  - key: IDS_PVP_PRACTICE_HINT_GC_ANDROID
+    text: Rejoignez les tournois hebdomadaires pour gagner des gemmes et des récompenses exclusives !
+  - key: IDS_PVP_PRACTICE_HINT_NOGC_ANDROID
+    text: Connectez-vous à Game Center et rejoignez les tournois pour tenter votre chance et gagner des récompenses exclusives !
+  - key: IDS_PVP_UNLOCK_GC_BUTTON_ANDROID
+    text: Désolidariser ID Google+
+  - key: IDS_PVP_ADD_ENERGY_POPUP_ANDROID
+    text: Remplir votre jauge Énergie combat pour {0} gemmes ?
+  - key: IDS_PVP_UNLOCK_GC_ANDROID
+    text: Voulez-vous désolidariser votre compte Google+ de votre partie en ligne?
+  - key: IDS_PLAYER_NAME_GC_CONFIRM_ANDROID
+    text: Votre compte Google+ actuel sera utilisé en permanence pour le classement JcJ. Continuer ?
+  - key: IDS_PLAYER_NAME_GC_USED_ANDROID
+    text: Votre compte Google+ est différent de celui associé à votre partie. Changez de compte et réessayez.
+  - key: IDS_PLAYER_NAME_GC_LOGIN_ANDROID
+    text: Vous devez être connecté à votre compte Google+ pour figurer au classement JcJ.
+  - key: IDS_PLAYER_NAME_GC_CONFIRM_ANDROID
+    text: Votre compte Google+ actuel sera utilisé en permanence pour le classement JcJ. Continuer ?
+  - key: IDS_GAMECENTER_HOST_MASSAGE_ANDROID
+    text: Créez un salon pour commencer une partie avec un ami du Google+!
+  - key: IDS_GAMECENTER_ANDROID
+    text: Google+
+  - key: IDS_PLAYER_ANDROID
+    text: joueur
+  - key: IDS_NO_CONNECTION_WARNING_ANDROID
+    text: WARNING! Poor Connection.
+  - key: IDS_PVP_PRACTICE_HINT_JB_ANDROID
+    text: Les périphériques modifiés peuvent uniquement rejoindre les parties d'entraînement.
+  - key: IDS_TSTORE_PURCHASE_HC
+    text: Do you want to purchase {0} Glu Credits for {1}?
+  - key: IDS_TSTORE_PURCHASE_SC
+    text: Do you want to purchase {0} Coins for {1}?
+  - key: IDS_SKIP
+    text: Passer
+  - key: IDS_RECOMMEND_IAP_POPUP_TIME_LIMIT_ANDROID
+    text: Offre unique ! Pour une durée limitée, achetez maintenant et obtenez 20 % de Glu crédits GRATUITES en plus !
+  - key: IDS_PROMOTION_IAP_SPECIAL_EVENT_ANDROID
+    text: "Offre spéciale rien que pour vous ! Achetez un pack de Glu crédits et recevez des\ntours de coffre mystère gratuits pour bien commencer ! Offre à durée limitée."
+  - key: IDS_PROMOTION_IAP_ANDROID
+    text: "Offre spéciale à durée limitée ! Achetez un pack de Glu crédits\net recevez des tours de coffre mystère gratuits !"

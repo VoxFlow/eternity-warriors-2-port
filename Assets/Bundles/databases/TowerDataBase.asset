@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70224548ec650cd4514710541bc34cdd, type: 3}
+  m_Name: TowerDataBase
+  m_EditorClassIdentifier:
+  _dataTable:
+  - _towerId: tower_01
+    _index: 1
+    _towerName: IDS_MAP_TOWER1
+    _isDungeon: 0
+    _unlockLevel: 0
+    unlockDescStringId: IDS_TOWER_UNLOCK
+    preTowerId: 0
+    _recommendLevel: 0
+    _hardModeConf:
+      _enemyAttScale: 1.7
+      _enemyHpScale: 2
+  - _towerId: tower_02
+    _index: 2
+    _towerName: IDS_MAP_TOWER2
+    _isDungeon: 0
+    _unlockLevel: 0
+    unlockDescStringId: IDS_TOWER_UNLOCK
+    preTowerId: tower_01
+    _recommendLevel: 18
+    _hardModeConf:
+      _enemyAttScale: 1.7
+      _enemyHpScale: 2
+  - _towerId: dungeon_01
+    _index: 1
+    _towerName: IDS_MAP_DUNGEON1
+    _isDungeon: 1
+    _unlockLevel: 20
+    unlockDescStringId: IDS_DUNGEON_UNLOCK
+    preTowerId: 0
+    _recommendLevel: 25
+    _hardModeConf:
+      _enemyAttScale: 1.7
+      _enemyHpScale: 1.5
+  - _towerId: dungeon_02
+    _index: 2
+    _towerName: IDS_MAP_DUNGEON2
+    _isDungeon: 1
+    _unlockLevel: 30
+    unlockDescStringId: IDS_DUNGEON_UNLOCK
+    preTowerId: 0
+    _recommendLevel: 35
+    _hardModeConf:
+      _enemyAttScale: 1.7
+      _enemyHpScale: 1.5
+  - _towerId: dungeon_03
+    _index: 3
+    _towerName: IDS_MAP_DUNGEON3
+    _isDungeon: 1
+    _unlockLevel: 35
+    unlockDescStringId: IDS_DUNGEON_UNLOCK
+    preTowerId: 0
+    _recommendLevel: 40
+    _hardModeConf:
+      _enemyAttScale: 1.8
+      _enemyHpScale: 1.5
+  - _towerId: dungeon_04
+    _index: 4
+    _towerName: IDS_MAP_TOWER5
+    _isDungeon: 1
+    _unlockLevel: 10
+    unlockDescStringId: IDS_DUNGEON_UNLOCK
+    preTowerId: 0
+    _recommendLevel: 15
+    _hardModeConf:
+      _enemyAttScale: 1.55
+      _enemyHpScale: 3
+  - _towerId: dungeon_05
+    _index: 4
+    _towerName: IDS_MAP_DUNGEON5
+    _isDungeon: 1
+    _unlockLevel: 25
+    unlockDescStringId: IDS_DUNGEON_UNLOCK
+    preTowerId: 0
+    _recommendLevel: 30
+    _hardModeConf:
+      _enemyAttScale: 1.2
+      _enemyHpScale: 1.5

@@ -1,0 +1,6 @@
+public enum ARROW_TYPE
+{
+	NORMAL = 0,
+	PLAYER_INDICATOR = 1,
+	AVATAR_INDICATOR = 2
+}

@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41b211aebb1a77110fb23405f0fd20ed, type: 3}
+  m_Name: ChargeSkillUpgradeDataList
+  m_EditorClassIdentifier:
+  _chargeDamage:
+  - _skill_attr_lv: 0
+    _bulletDamageScale: 1.5
+  - _skill_attr_lv: 1
+    _bulletDamageScale: 2
+  - _skill_attr_lv: 2
+    _bulletDamageScale: 2.5
+  - _skill_attr_lv: 3
+    _bulletDamageScale: 3
+  - _skill_attr_lv: 4
+    _bulletDamageScale: 3.5
+  _chargeRage:
+  - _skill_attr_lv: 0
+    _rage: 33
+  - _skill_attr_lv: 1
+    _rage: 27
+  - _skill_attr_lv: 2
+    _rage: 22
+  - _skill_attr_lv: 3
+    _rage: 18
+  - _skill_attr_lv: 4
+    _rage: 12
+  _chargeSpecial:
+  - _skill_attr_lv: 0
+    _btIdxChargingLv: 0200000004000000
+    _bulletDamageTune: 1
+    _cdTime: 0
+    _holdTimeMS: e803000098080000
+    _releaseAnimID: 2
+  - _skill_attr_lv: 1
+    _btIdxChargingLv: 0200000005000000
+    _bulletDamageTune: 1
+    _cdTime: 10
+    _holdTimeMS: e803000098080000
+    _releaseAnimID: 2
+  - _skill_attr_lv: 2
+    _btIdxChargingLv: 0200000006000000
+    _bulletDamageTune: 0.6
+    _cdTime: 10
+    _holdTimeMS: e803000098080000
+    _releaseAnimID: 2
+  - _skill_attr_lv: 3
+    _btIdxChargingLv: 0200000006000000
+    _bulletDamageTune: 0.7
+    _cdTime: 8
+    _holdTimeMS: f4010000b0040000
+    _releaseAnimID: 2
+  - _skill_attr_lv: 4
+    _btIdxChargingLv: 0200000007000000
+    _bulletDamageTune: 0.44
+    _cdTime: 8
+    _holdTimeMS: f4010000b0040000
+    _releaseAnimID: 3

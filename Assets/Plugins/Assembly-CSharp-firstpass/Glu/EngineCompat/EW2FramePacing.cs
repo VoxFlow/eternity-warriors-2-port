@@ -23,6 +23,15 @@
 // FirstPass holds AI.RotateToTarget's first-frame test, so the probe runs the real line. Known and accepted (F8): the refresh check
 // re-applies only the 60 fps mode, so it overrides a rate set by hand (the cheat menu) only when the refresh rate changes, and
 // "-ew2fps display" (a harness mode) is not re-read.
+// v4.3 (2026-12-19, the user: "Switch screen to 60 Hz"; KB topic 27 L-PLAT-36, the design of Dragon Slayer's DSDesktopFramePacing
+// v5): Unity 6 rounds an Android targetFrameRate down to a divisor of the panel rate, so v4's target 60 gave 45 fps on tablet C's
+// 90 Hz panel (Reports/Release/PORT2, 2026-12-19). In the 60 fps mode on Android the port now asks the window for a display mode
+// whose rate is a multiple of 60 at the current physical resolution (Display.getSupportedModes, the lowest multiple first: 60, then
+// 120; WindowManager.LayoutParams.preferredDisplayModeId, on the UI thread through AndroidJavaObject, no Java plugin), at the first
+// Apply60, again on focus gain (Application.focusChanged) and when Screen.currentResolution changes; with no such mode an earlier
+// request is cleared (id 0). The target follows the panel (AndroidTarget): 60 on a multiple of 60 (or an unknown rate); a panel
+// that stays elsewhere (the request refused or not yet applied: OS rule, battery saver) runs at its own rate, never a value below
+// 60, as v3's display mode did (the user accepted 90 Hz play on tablet 1, 2026-12-01). The refresh check now runs on Android too.
 // Command line: "-ew2fps 30" = the shipped pacing and the exact original code path (fidelity comparisons); "-ew2fps 60" = v2's mode
 // (the v4 default); "-ew2fps display" = v3; any other "-ew2fps <n>" = a cap at n without VSync.
 // Gameplay rules that count frames instead of time are rescaled to the shipped 30 fps by EW2FrameRate (CD-033).
@@ -134,10 +143,21 @@ namespace Glu.EngineCompat
 		// once per real second: a changed refresh rate re-applies the 60 fps mode (PC; Android's mode does not depend on it)
 		static void CheckRefresh()
 		{
-			if (!s_Mode60 || Application.platform == RuntimePlatform.Android) return;
+			if (!s_Mode60) return;   // v4.3: Android too (its target follows the panel; a new resolution asks for a mode again)
 			float t = Time.realtimeSinceStartup;
 			if (t < s_NextCheck) return;
 			s_NextCheck = t + 1f;
+#if UNITY_ANDROID && !UNITY_EDITOR
+			if (Application.platform == RuntimePlatform.Android)
+			{
+				Resolution res = Screen.currentResolution;
+				if (res.width != s_ResW || res.height != s_ResH)
+				{
+					s_ResW = res.width; s_ResH = res.height;
+					RequestMode60("resolution " + res.width + "x" + res.height);
+				}
+			}
+#endif
 			double hz = Screen.currentResolution.refreshRateRatio.value;
 			if (hz != s_Hz)
 			{
@@ -145,6 +165,106 @@ namespace Glu.EngineCompat
 				LogMode();
 			}
 		}
+
+		// v4.3 (L-PLAT-36): Android's target in the 60 fps mode. 60 on a panel at a multiple of 60 (60 / 120 ...: an even 60 fps) or at
+		// an unknown rate; any other panel rate (90, 144 ...: the mode request refused or not applied yet) is followed, never below 60
+		public static int AndroidTarget(double hz)
+		{
+			if (!(hz > 1.0) || IsMultipleOf60(hz)) return 60;
+			return Math.Max(60, (int)Math.Round(hz));
+		}
+
+		// v4.3: a rate within 1 Hz of 60, 120, 180 ... (59.94 counts as 60)
+		public static bool IsMultipleOf60(double hz)
+		{
+			double k = Math.Round(hz / 60.0);
+			return k >= 1.0 && Math.Abs(hz - 60.0 * k) <= 1.0;
+		}
+
+		// v4.3: the display mode to ask for: at the current physical resolution, a rate that is a multiple of 60, the lowest multiple
+		// first (60, then 120 ...), the nearest to it on a tie, the first listed on an exact tie; 0 = none (Dragon Slayer's ChooseMode)
+		public static int ChooseMode(int[] ids, int[] widths, int[] heights, double[] rates, int curW, int curH)
+		{
+			int best = 0;
+			double bestK = 0.0, bestErr = 0.0;
+			for (int i = 0; i < ids.Length; i++)
+			{
+				if (widths[i] != curW || heights[i] != curH || !IsMultipleOf60(rates[i])) continue;
+				double k = Math.Round(rates[i] / 60.0), err = Math.Abs(rates[i] - 60.0 * k);
+				if (best == 0 || k < bestK || (k == bestK && err < bestErr)) { best = ids[i]; bestK = k; bestErr = err; }
+			}
+			return best;
+		}
+
+#if UNITY_ANDROID && !UNITY_EDITOR
+		static bool s_ModeHooked;             // the first request made and the focus hook installed (main thread)
+		static int s_ResW = -1, s_ResH = -1;  // the resolution the last request was made at (main thread)
+		static volatile int s_RequestedModeId; // the preferredDisplayModeId set (UI thread); 0 = none
+
+		static void HookMode60()
+		{
+			if (s_ModeHooked) return;
+			s_ModeHooked = true;
+			Resolution res = Screen.currentResolution;
+			s_ResW = res.width; s_ResH = res.height;
+			Application.focusChanged += OnFocus;
+			RequestMode60("start");
+		}
+
+		static void OnFocus(bool focused)
+		{
+			if (focused && s_Mode60) RequestMode60("focus");   // the window may have lost the request (resume, another window)
+		}
+
+		// posted to the UI thread; each request re-reads the mode list (a few JNI calls, at start, focus gain and resolution change)
+		static void RequestMode60(string why)
+		{
+			try
+			{
+				AndroidJavaClass up = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
+				AndroidJavaObject act = up.GetStatic<AndroidJavaObject>("currentActivity");
+				act.Call("runOnUiThread", new AndroidJavaRunnable(delegate { PickOnUiThread(act, why); }));
+			}
+			catch (Exception e) { Debug.Log("EW2FramePacing v4.3: mode request not posted (" + why + "): " + e.Message); }
+		}
+
+		static void PickOnUiThread(AndroidJavaObject act, string why)
+		{
+			try
+			{
+				System.Globalization.CultureInfo ic = System.Globalization.CultureInfo.InvariantCulture;
+				AndroidJavaObject window = act.Call<AndroidJavaObject>("getWindow");
+				AndroidJavaObject display = act.Call<AndroidJavaObject>("getWindowManager").Call<AndroidJavaObject>("getDefaultDisplay");
+				AndroidJavaObject cur = display.Call<AndroidJavaObject>("getMode");
+				int curW = cur.Call<int>("getPhysicalWidth"), curH = cur.Call<int>("getPhysicalHeight");
+				AndroidJavaObject[] modes = display.Call<AndroidJavaObject[]>("getSupportedModes");
+				int n = modes == null ? 0 : modes.Length;
+				int[] ids = new int[n], ws = new int[n], hs = new int[n];
+				double[] rates = new double[n];
+				string list = "";
+				for (int i = 0; i < n; i++)
+				{
+					ids[i] = modes[i].Call<int>("getModeId");
+					ws[i] = modes[i].Call<int>("getPhysicalWidth");
+					hs[i] = modes[i].Call<int>("getPhysicalHeight");
+					rates[i] = modes[i].Call<float>("getRefreshRate");
+					list += (i > 0 ? ", " : "") + ids[i] + ":" + ws[i] + "x" + hs[i] + "@" + rates[i].ToString("0.##", ic);
+				}
+				int id = ChooseMode(ids, ws, hs, rates, curW, curH);
+				if (id > 0 || s_RequestedModeId > 0)   // no fitting mode now: an earlier request is cleared, not left pulling another resolution
+				{
+					AndroidJavaObject lp = window.Call<AndroidJavaObject>("getAttributes");
+					lp.Set<int>("preferredDisplayModeId", id);
+					window.Call("setAttributes", lp);
+					s_RequestedModeId = id;
+				}
+				Debug.Log("EW2FramePacing v4.3: modes [" + list + "], current " + cur.Call<int>("getModeId") + " " + curW + "x" + curH + "@"
+					+ cur.Call<float>("getRefreshRate").ToString("0.##", ic) + " -> preferredDisplayModeId " + id + " (" + why + ")"
+					+ (id > 0 ? "" : " (no multiple-of-60 mode at this resolution: the panel rate is followed)"));
+			}
+			catch (Exception e) { Debug.Log("EW2FramePacing v4.3: mode request failed (" + why + "): " + e.Message); }
+		}
+#endif
 
 		// replaces the shipped Application.targetFrameRate = 30 (GameManager.Awake)
 		public static void Apply()
@@ -207,8 +327,12 @@ namespace Glu.EngineCompat
 			{
 				// v4.1 (M1): Android always paces by targetFrameRate, VSync count 0, whatever the panel reports
 				QualitySettings.vSyncCount = 0;
-				Application.targetFrameRate = 60;
-				Mode = "android target 60 (vsync 0, " + hz.ToString("0.##") + " Hz)";
+				int target = AndroidTarget(hz);   // v4.3: 60, or the panel's own rate while it stays off a multiple of 60
+				Application.targetFrameRate = target;
+				Mode = "android target " + target + " (vsync 0, " + hz.ToString("0.##") + " Hz)";
+#if UNITY_ANDROID && !UNITY_EDITOR
+				HookMode60();   // v4.3: ask the window for a multiple-of-60 mode (once; again on focus gain and resolution change)
+#endif
 				return;
 			}
 			int k = (int)Math.Round(hz / 60.0);

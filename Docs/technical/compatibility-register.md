@@ -526,6 +526,22 @@ data is not in this repository; [data sources](data-sources.md) names it.
 - **Evidence:** Supported: a player quit without either exception.
 - **Files:** `Assets/Scripts/Assembly-CSharp/LowEndDeviceTexture.cs`, `Assets/Scripts/Assembly-CSharp/OctMap.cs`.
 
+<a id="cd-085"></a>
+### CD-085 Crash refund at start-up
+
+- **The original did:** when the game was closed during a level after gems (Glu Coins) were spent there, the next start refunds
+  them in `GameManager.Awake`, before the wallet is set up in `Start`. The refund throws, the engine switches `GameManager` off,
+  and every later start stays on the loading screen. Unity 4.2.1 and Unity 6 both switch off a script whose `Awake` throws, so
+  this is the original game's own behaviour, not an engine difference.
+- **Change:** the same refund runs in `Start`, right after the wallet is set up; the refunded coins are credited and the start
+  continues.
+- **Class:** divergence (a shipped bug corrected). **Cost:** none.
+- **Evidence:** Proven: the same probe source in both editors gives the same result (an `Awake` that throws: no `OnEnable`,
+  `Start` or `Update`, the script switched off). The maintainer reproduced the hang with the original package on an Android
+  emulator. The v4.3.1-port.1 Windows player with a planted refund stays on the loading screen; the v4.3.1-port.2 player reaches
+  the game with the coins credited.
+- **Files:** `Assets/Scripts/Assembly-CSharp/GameManager.cs`.
+
 ## Audio
 
 <a id="cd-015"></a>

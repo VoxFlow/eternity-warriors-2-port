@@ -1,5 +1,13 @@
 # Release notes
 
+## v4.3.1-port.2
+
+- Fixed: after the game was closed during a level in which Glu Coins were spent, every later start stayed on the loading bar.
+  The original game does the same; the port now refunds those coins after the wallet is set up and starts normally. A save
+  stuck this way in v4.3.1-port.1 starts again with v4.3.1-port.2, and the coins are credited.
+  ([CD-085](../technical/compatibility-register.md#cd-085))
+- The release smoke checks now also require that the game finishes its start-up, and include a run with a planted refund.
+
 ## v4.3.1-port.1 (first public release)
 
 - Windows 64-bit player (Mono) and Android package (IL2CPP, 32-bit and 64-bit ARM), built from Unity 6000.3.8f1.

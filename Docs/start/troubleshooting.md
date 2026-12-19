@@ -3,6 +3,7 @@
 | Problem | What to do |
 |---|---|
 | Windows: the game closed right after loading, and started a new game the next time | The save in its folder was written on another platform, for example a save copied there from Unity's Editor Play. The original does the same: a save whose platform mark is not the running platform's starts a new game, and the game quits once. The player does not keep that save. |
+| Every start stays on the loading bar (v4.3.1-port.1) | The game was closed during a level after Glu Coins were spent there; the original game has the same fault. Install v4.3.1-port.2: it starts and credits the coins. |
 | Windows: Esc in the first tutorial fight shows an exit prompt | That is the original's exit prompt. After the tutorial, Esc in a fight pauses the game. |
 | Windows: the game does not react to keys | Keys are not read while a game pad is enabled. |
 | Online features (store purchases, offers, player-versus-player) do not work | Glu's servers are gone; the port answers their requests as the failure a phone sees today. |

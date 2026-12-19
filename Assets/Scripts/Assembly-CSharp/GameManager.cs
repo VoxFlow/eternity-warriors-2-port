@@ -1546,13 +1546,9 @@ public class GameManager : MonoBehaviour
 		_equipmentUpdateCostDataBase = new EquipmentUpdateCostDataBase(_equipmentUpdateCostDataList);
 		_armorEquipmentUpdateCostDataBase = new EquipmentUpdateCostDataBase(_armorEquipmentUpdateCostDataList);
 		Load();
-		int num = PlayerPrefs.GetInt("CrashHc", 0);
-		if (num > 0)
-		{
-			GWalletHelper.AddCurrency(num, "CREDIT_IN_GAME_AWARD", "Refund for crash");
-			PlayerPrefs.SetInt("CrashHc", 0);
-			PlayerPrefs.Save();
-		}
+		// PORT (CD-085, DEVIATED, the user 2026-12-18 "Fix it as deviation"): the shipped "Refund for crash" (CrashHc) ran here, before
+		// GWalletHelper.Init (Start), threw "GWalletHelper is not initialized", and the engine disabled GameManager (4.2.1 as Unity 6,
+		// Inventory/probes/awake_throw): every later launch stayed on the loading screen. Moved to Start, right after GWalletHelper.Init.
 		string machineName = DeviceNameChecker.GetMachineName();
 		int deviceLevelFromSetting = DeviceNameChecker.GetDeviceLevelFromSetting(_lodSettings);
 		if (SystemInfo.processorCount > 2)
@@ -1859,6 +1855,13 @@ public class GameManager : MonoBehaviour
 	{
 		yield return null;
 		GWalletHelper.Init(base.gameObject);
+		int num = PlayerPrefs.GetInt("CrashHc", 0); // PORT (CD-085): the shipped refund, moved here from Awake, unchanged
+		if (num > 0)
+		{
+			GWalletHelper.AddCurrency(num, "CREDIT_IN_GAME_AWARD", "Refund for crash");
+			PlayerPrefs.SetInt("CrashHc", 0);
+			PlayerPrefs.Save();
+		}
 		if (AJavaTools.Util.IsFirstLaunch() && Application.internetReachability != NetworkReachability.NotReachable && PlayGameServices.IsPlayServicesSupportedOnDevice() && !PlayGameServices.IsSignedIn)
 		{
 			if (!hasPromptUserToSignIn)

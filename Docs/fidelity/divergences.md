@@ -49,6 +49,10 @@ These ten were listed for the release.
 - **Editor only:** Editor Play keeps its saves apart from the Windows player's ("Yes, separate them"), and an editor guard refuses
   an interactive save over the committed project assets. Neither is in a player.
   ([CD-066](../technical/compatibility-register.md#cd-066), [CD-072](../technical/compatibility-register.md#cd-072))
+- **Crash refund at start-up.** The original refunds the Glu Coins spent in a level that was closed before it ended, but it
+  does so before its wallet is set up, so every later start stays on the loading screen (the maintainer reproduced it with the
+  original package). The port makes the same refund after the wallet is set up. The maintainer: "Fix it as deviation".
+  ([CD-085](../technical/compatibility-register.md#cd-085))
 
 ## Small engine differences recorded as divergences
 

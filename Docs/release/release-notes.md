@@ -7,6 +7,8 @@
   stuck this way in v4.3.1-port.1 starts again with v4.3.1-port.2, and the coins are credited.
   ([CD-085](../technical/compatibility-register.md#cd-085))
 - The release smoke checks now also require that the game finishes its start-up, and include a run with a planted refund.
+- Checked on Windows (see [build validation](build-validation.md)). The Android package has the same fix and is signed with the
+  same key, so it installs over v4.3.1-port.1 and keeps the save; it was not run on a phone for this release.
 
 ## v4.3.1-port.1 (first public release)
 

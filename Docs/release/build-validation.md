@@ -1,7 +1,24 @@
 # Build validation
 
-What was checked on the latest release candidate, built by the maintainer from the generated release tree, and what is still to
+What was checked for v4.3.1-port.2, then on the release candidate of v4.3.1-port.1, built by the maintainer from the generated release tree, and what is still to
 be checked on a fresh clone of this repository.
+
+## v4.3.1-port.2
+
+One change from v4.3.1-port.1: the crash refund at start-up
+([CD-085](../technical/compatibility-register.md#cd-085)). Checked on 2026-12-18 on a fresh clone of its source commit:
+
+| Check | Result |
+|---|---|
+| Release tree generated again from the development project | only `GameManager.cs` and the release stamp differ from v4.3.1-port.1 |
+| Opens in Unity 6000.3.8f1 with a fresh `Library`, Windows and Android targets | 0 compiler errors, 0 warnings; Editor Play to the first tutorial with only the expected messages; tree unchanged |
+| Both players built from the clone | succeeded; release-build check and shim census clean; clone unchanged after the builds |
+| Windows player, a refund planted (50 Glu Coins) on an existing save | v4.3.1-port.1 stayed on the loading screen (the start-up check fails, as expected); v4.3.1-port.2 reached the game, cleared the refund and wrote the wallet |
+| Windows player: new profile, own save, a save from an earlier build, the extracted zip | each passed, start-up check included |
+| Android package | signed with the same key as v4.3.1-port.1; not run on a phone for this release |
+
+The short runs now also require that the game finishes its start-up: a run that stays on the loading screen fails, even when the
+window answers and the save is kept.
 
 ## How the release tree is made
 

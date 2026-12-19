@@ -772,11 +772,12 @@ data is not in this repository; [data sources](data-sources.md) names it.
 - **Unity 6 changed:** nothing in the engine for the cap itself: the shipped game caps itself at 30 fps in code, and several game
   rules count frames.
 - **Adapter:** a 60 fps cap on every platform (on a PC display whose rate is a multiple of 60 through VSync, otherwise a cap;
-  on Android a 60 fps target); the frame-counting rules a player sees at 60 are converted to their per-1/30 s meaning. Hits
+  on Android a 60 fps target, with a request for the screen's 60 Hz mode, because Unity 6 rounds the target down to a
+  fraction of the screen's rate: 45 on a 90 Hz screen); the frame-counting rules a player sees at 60 are converted to their per-1/30 s meaning. Hits
   sampled at the physics step, animation events and input reads still run 60 times a second (recorded).
 - **Class:** divergence (the maintainer's decision). **Cost:** 95th-percentile frame 16.7 ms at 60 against 33.4 ms at 30.
 - **Evidence:** Supported: a rule harness on the real pacing file with planted faults (rated bare for the rule bodies); 60 fps
-  held on the maintainer's PC. The 30 Hz game-tick method is deferred; see [open questions](open-questions.md).
+  held on the maintainer's PC; 60.2 fps on tablet C's 90 Hz screen with the mode request (45 without it). The 30 Hz game-tick method is deferred; see [open questions](open-questions.md).
 - **Files:** `EngineCompat/EW2FramePacing.cs`.
 
 <a id="cd-046"></a>

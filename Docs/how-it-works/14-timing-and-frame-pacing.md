@@ -12,7 +12,10 @@ The maintainer set 60 frames per second as the minimum on every platform, phones
 
 - **Windows:** vertical sync every k refreshes on a display of k x 60 Hz, otherwise a 60 frames-per-second cap. The mode is applied
   again when the display's refresh rate changes.
-- **Android:** a target of 60 frames per second on every display.
+- **Android:** a target of 60 frames per second. Unity 6 rounds an Android target down to a whole fraction of the screen's
+  rate, so on a 90 Hz screen a target of 60 gives 45. The game therefore asks Android for the screen's 60 Hz mode (or
+  another multiple of 60) at the current resolution. It asks again when the app gets focus back and when the resolution
+  changes. A screen that stays at another rate is followed at its own rate, never below 60.
 
 This is a divergence the maintainer accepted. A release player always paces at 60. Running at the display's own rate is not in
 this release; the method for higher rates is decided later.
@@ -30,6 +33,9 @@ and critical-bar pops, and the block-input pauses. Some differences at 60 stay a
   17.078 ms at the 99th percentile. Six frames took over 100 ms, each at a one-time event such as a scene's first frames.
 - **Android:** on phone B with a 60 Hz panel, the release candidate ran at 59.9 frames per second in the idle
   tutorial room. The frame rate in a fight or during a level load was not measured on the release player.
+- **Android, 90 Hz screen:** on tablet C, v4.3.1-port.1 ran at 45 frames per second. With the 60 Hz mode request
+  (v4.3.1-port.2), the screen switched to 60 Hz and the game ran at 60.2 frames per second, 95th-percentile frame 16.70 ms,
+  with no slow frame in the idle tutorial room. After Home and back the screen was at 60 Hz again within 3 seconds.
 
 ## Coroutine waits
 

@@ -12,7 +12,7 @@ These ten were listed for the release.
 
 | Item | What differs | The maintainer's reason | Register |
 |---|---|---|---|
-| Frame rate | The shipped game ran at 30 frames per second. The port caps at 60 on every platform, phones included, and converts the per-frame rules that visibly change at 60. | "60 as the minimum even on mobile"; the frame-rate method is left for later (see below). | [CD-033](../technical/compatibility-register.md#cd-033) |
+| Frame rate | The shipped game ran at 30 frames per second. The port caps at 60 on every platform, phones included (on Android it asks the screen for its 60 Hz mode), and converts the per-frame rules that visibly change at 60. | "60 as the minimum even on mobile"; the frame-rate method is left for later (see below). | [CD-033](../technical/compatibility-register.md#cd-033) |
 | Loading hold | A level starts only after the loading screen has been up 2.5 seconds, on every platform. | On Windows a level loaded so fast that the loading tip only flashed; 2.5 s is about as long as a phone load took. "About 2.5 seconds is fine"; on the look: "Feels right". | [CD-046](../technical/compatibility-register.md#cd-046) |
 | Region lookups | The multiplayer region ping looks up its three server names off the main thread. The shipped first launch froze 120 to 191 ms per region. | "Move it off-thread" | [CD-022](../technical/compatibility-register.md#cd-022) |
 | Windows window | Borderless fullscreen instead of Unity 4.2.1's exclusive fullscreen. | "I want borderless window", for screen capture. | [CD-058](../technical/compatibility-register.md#cd-058) |

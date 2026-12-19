@@ -6,9 +6,12 @@
   The original game does the same; the port now refunds those coins after the wallet is set up and starts normally. A save
   stuck this way in v4.3.1-port.1 starts again with v4.3.1-port.2, and the coins are credited.
   ([CD-085](../technical/compatibility-register.md#cd-085))
+- Fixed: on a 90 Hz Android screen the game ran at 45 frames per second instead of 60. The game now asks Android for the
+  screen's 60 Hz mode, and again when it gets focus back. A screen that stays at another rate is followed, never below 60.
+  ([CD-033](../technical/compatibility-register.md#cd-033))
 - The release smoke checks now also require that the game finishes its start-up, and include a run with a planted refund.
-- Checked on Windows (see [build validation](build-validation.md)). The Android package has the same fix and is signed with the
-  same key, so it installs over v4.3.1-port.1 and keeps the save; it was not run on a phone for this release.
+- Checked on Windows and on tablet C (Android 15, 90 Hz screen), see [build validation](build-validation.md). The Android
+  package is signed with the same key, so it installs over v4.3.1-port.1 and keeps the save.
 
 ## v4.3.1-port.1 (first public release)
 

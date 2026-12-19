@@ -5,17 +5,20 @@ be checked on a fresh clone of this repository.
 
 ## v4.3.1-port.2
 
-One change from v4.3.1-port.1: the crash refund at start-up
-([CD-085](../technical/compatibility-register.md#cd-085)). Checked on 2026-12-18 on a fresh clone of its source commit:
+Two changes from v4.3.1-port.1: the crash refund at start-up
+([CD-085](../technical/compatibility-register.md#cd-085)) and the 60 Hz screen-mode request on Android
+([CD-033](../technical/compatibility-register.md#cd-033)). Checked on 2026-12-19 on a fresh clone of its source commit:
 
 | Check | Result |
 |---|---|
-| Release tree generated again from the development project | only `GameManager.cs` and the release stamp differ from v4.3.1-port.1 |
+| Release tree generated again from the development project | only `GameManager.cs`, `EW2FramePacing.cs`, the register and the release stamp differ from v4.3.1-port.1 |
 | Opens in Unity 6000.3.8f1 with a fresh `Library`, Windows and Android targets | 0 compiler errors, 0 warnings; Editor Play to the first tutorial with only the expected messages; tree unchanged |
 | Both players built from the clone | succeeded; release-build check and shim census clean; clone unchanged after the builds |
 | Windows player, a refund planted (50 Glu Coins) on an existing save | v4.3.1-port.1 stayed on the loading screen (the start-up check fails, as expected); v4.3.1-port.2 reached the game, cleared the refund and wrote the wallet |
 | Windows player: new profile, own save, a save from an earlier build, the extracted zip | each passed, start-up check included |
-| Android package | signed with the same key as v4.3.1-port.1; not run on a phone for this release |
+| Android package | signed with the same key as v4.3.1-port.1 |
+| Tablet C (Android 15, 90 Hz screen), installed over an earlier build with its save | install kept the save; two launches, one process each, start-up finished, log clean; the screen switched to 60 Hz and the game ran at 60.2 frames per second (95th percentile 16.70 ms, no slow frame); v4.3.1-port.1 ran at 45 there |
+| Tablet C, Home and back | the screen went to 90 Hz on the home screen and was at 60 Hz again within 3 seconds of returning; same process |
 
 The short runs now also require that the game finishes its start-up: a run that stays on the loading screen fails, even when the
 window answers and the save is kept.

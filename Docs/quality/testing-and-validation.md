@@ -56,7 +56,8 @@ rest is mostly online play and the services behind the offline stand-ins.
 - Phone A ran a 15-minute session with the maintainer playing: one process throughout, no uncaught exception, and one
   accepted Unity 6 message.
 - Tablet C (Android 15) held 90 frames per second at its 90 Hz panel, with 16 late frames in about four minutes of play;
-  the maintainer accepted it.
+  the maintainer accepted it. v4.3.1-port.1 ran at 45 frames per second there; v4.3.1-port.2 switches the screen to 60 Hz
+  and ran at 60.2.
 - The Android log checker sorts a session's log into classes (ahead-of-time compile, uncaught, native crash, fatal, not
   responding, error, known). It has planted faults for every class, and a real-phone oracle for four of them.
 
